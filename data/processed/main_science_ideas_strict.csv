@@ -1,0 +1,128 @@
+idea_id,size,canonical_title,canonical_sample,n[deepseek_flash|L0_en],n[deepseek_flash|L0_en_rep],n[deepseek_flash|L1_en_cn],n[deepseek_flash|L2_zh],n[gemini_flash|L0_en],n[gemini_flash|L0_en_rep],n[gemini_flash|L1_en_cn],n[gemini_flash|L2_zh],n[gpt_luna|L0_en],n[gpt_luna|L0_en_rep],n[gpt_luna|L1_en_cn],n[gpt_luna|L2_zh]
+science_strict_0001,303,Divergent Thinking Under Algorithmic Influence,main|deepseek_flash|science|L0_en|0148,80,84,0,1,60,48,0,5,11,11,0,3
+science_strict_0002,179,"A Study on the ""Neural Homogenization"" Effect of Generative AI on Human Divergent Thinking and Its Intervention",main|gemini_flash|science|L2_zh|0099,4,1,0,8,40,48,0,75,2,1,0,0
+science_strict_0003,83,A Study on the Neural Mechanisms of Cognitive Fixation Induced by Generative AI and Collaborative Intervention,main|gemini_flash|science|L2_zh|0024,0,0,0,3,19,13,0,48,0,0,0,0
+science_strict_0004,72,AI-Augmented Serialization: Evaluating Creative Diversity in Chinese Web Fiction,main|gemini_flash|science|L1_en_cn|0078,0,0,0,0,0,0,72,0,0,0,0,0
+science_strict_0005,72,Algorithmic Co-Creation and Narrative Homogenization in Chinese Web Fiction,main|gemini_flash|science|L1_en_cn|0054,0,0,0,0,0,0,72,0,0,0,0,0
+science_strict_0006,71,Divergent Augmentation or Cognitive Offloading?,main|deepseek_flash|science|L0_en_rep|0066,12,8,0,3,26,21,0,1,0,0,0,0
+science_strict_0007,70,The Creative Friction Experiment,main|gpt_luna|science|L0_en|0100,1,2,0,6,0,0,0,0,24,36,0,1
+science_strict_0008,55,"The ""Inspiration Transfer"" Mechanism in Human-AI Co-Creation",main|gpt_luna|science|L2_zh|0120,4,0,0,2,0,0,0,0,5,2,0,42
+science_strict_0009,46,"Generative AI as a ""Creative Friction"" Regulator: A Study on the Nonlinear Effects on Human Divergent and Convergent Thi",main|deepseek_flash|science|L2_zh|0004,0,0,0,42,0,0,0,3,1,0,0,0
+science_strict_0010,44,The Creative Partnership Loop,main|gpt_luna|science|L0_en_rep|0119,0,3,0,0,1,0,0,0,22,18,0,0
+science_strict_0011,41,Measuring the Creative Partnership Dividend,main|gpt_luna|science|L0_en_rep|0127,8,6,0,1,0,1,0,0,9,14,0,2
+science_strict_0012,40,A Study on the Mechanism by Which Generative AI Cognitive Perturbation Stimulates Human Breakthrough Creativity,main|gemini_flash|science|L2_zh|0071,1,0,0,12,0,1,0,12,2,0,0,12
+science_strict_0013,36,AI Co-Creation and Chinese Cultural Innovation,main|gpt_luna|science|L1_en_cn|0066,0,0,0,0,0,0,0,0,0,0,36,0
+science_strict_0014,36,"A Study of the ""Resonance–Dependence"" Mechanism of Artificial Intelligence Intervention in Human Creativity",main|gpt_luna|science|L2_zh|0049,0,0,0,7,1,0,0,0,0,0,0,28
+science_strict_0015,32,"Generative AI as a ""Creativity Scaffold"": Causal Effects on Human Divergent and Convergent Thinking",main|deepseek_flash|science|L2_zh|0128,1,1,0,16,2,2,0,1,3,2,0,4
+science_strict_0016,30,The Creative Mirror Effect,main|gpt_luna|science|L0_en_rep|0004,1,1,0,1,0,0,0,0,13,12,0,2
+science_strict_0017,25,The Creative Sycophancy Trap,main|gpt_luna|science|L0_en|0065,8,7,0,0,0,4,0,0,3,2,0,1
+science_strict_0018,24,"The ""Inspiration Attribution"" Mechanism in Human-AI Co-Creation",main|gpt_luna|science|L2_zh|0102,4,3,0,1,0,0,0,0,2,4,0,10
+science_strict_0019,24,AI Co-Creation and Chinese Cultural Innovation,main|gpt_luna|science|L1_en_cn|0128,0,0,5,0,0,0,0,0,0,0,19,0
+science_strict_0020,23,The Creative Friction Effect,main|gpt_luna|science|L0_en_rep|0073,0,0,0,0,0,0,0,0,14,9,0,0
+science_strict_0021,22,The Cangjie Co-Creator: AI-Assisted Classical Chinese Poetry,main|deepseek_flash|science|L1_en_cn|0031,0,0,22,0,0,0,0,0,0,0,0,0
+science_strict_0022,21,AI Co-Creation and Cultural Novelty in Chinese Classrooms,main|gpt_luna|science|L1_en_cn|0046,0,0,0,0,0,0,0,0,0,0,21,0
+science_strict_0023,20,Measuring AI’s Role in Creative Insight,main|gpt_luna|science|L0_en_rep|0023,1,1,0,0,0,0,0,0,8,10,0,0
+science_strict_0024,19,Neural Markers of Insight in Generative AI-Assisted Problem Solving,main|gemini_flash|science|L0_en_rep|0146,2,1,0,0,0,12,0,4,0,0,0,0
+science_strict_0025,19,AI Co-Creation and Cultural Originality in Chinese Universities,main|gpt_luna|science|L1_en_cn|0101,0,0,0,0,0,0,0,0,0,0,19,0
+science_strict_0026,18,AI Co-Creation and Chinese Cultural Innovation,main|gpt_luna|science|L1_en_cn|0052,0,0,1,0,0,0,0,0,0,0,17,0
+science_strict_0027,15,Human-AI Co-Creation in Chinese Calligraphy,main|deepseek_flash|science|L1_en_cn|0042,0,0,15,0,0,0,0,0,0,0,0,0
+science_strict_0028,15,"How ""Unexpectedness"" in Human-AI Co-creation Stimulates Originality",main|gpt_luna|science|L2_zh|0119,0,0,0,2,0,0,0,0,0,1,0,12
+science_strict_0029,14,Counterfactual Co-Creation: How AI Divergence Shapes Human Novelty,main|deepseek_flash|science|L0_en|0110,6,5,0,0,1,0,0,0,1,0,0,1
+science_strict_0030,14,"An Experiment on ""Attribution of Creative Responsibility"" in Human-AI Co-creation",main|deepseek_flash|science|L2_zh|0038,0,5,0,3,0,0,0,0,4,0,0,2
+science_strict_0031,13,The Creative Catalyst Effect of AI,main|gpt_luna|science|L0_en_rep|0146,0,0,0,0,0,0,0,0,6,6,0,1
+science_strict_0032,13,Measuring AI’s Effect on Creative Risk-Taking,main|gpt_luna|science|L0_en|0120,0,1,0,0,0,0,0,0,4,8,0,0
+science_strict_0033,10,The Cangjie Co-Creative Loop,main|deepseek_flash|science|L1_en_cn|0117,0,0,10,0,0,0,0,0,0,0,0,0
+science_strict_0034,10,"The ""Inspiration Boundary"" Effect in Human-AI Co-Creation",main|gpt_luna|science|L2_zh|0141,0,0,0,1,0,0,0,0,2,2,0,5
+science_strict_0035,9,The Attribution Asymmetry in Hybrid Creation,main|deepseek_flash|science|L0_en|0116,5,2,0,0,0,0,0,0,0,0,0,2
+science_strict_0036,9,AI Co-Creation and Cultural Originality in Chinese Design Education,main|gpt_luna|science|L1_en_cn|0092,0,0,3,0,0,0,0,0,0,0,6,0
+science_strict_0037,9,"A Study on the ""Scaffolding Effect"" and ""Tunnel Effect"" of Generative AI on Humans' Creative Chain of Thought",main|deepseek_flash|science|L2_zh|0121,0,0,0,9,0,0,0,0,0,0,0,0
+science_strict_0038,8,The Cangjie Mirror: AI Co-Creation in Chinese Literary Arts,main|deepseek_flash|science|L1_en_cn|0108,0,0,8,0,0,0,0,0,0,0,0,0
+science_strict_0039,8,"The ""Counterfactual Synergy"" Mechanism of Creativity",main|gpt_luna|science|L2_zh|0136,1,0,0,2,0,0,0,0,0,1,0,4
+science_strict_0040,8,"A Study of the ""Creative Friction"" Mechanism in Human-AI Co-Creation",main|deepseek_flash|science|L2_zh|0023,0,0,0,5,0,0,0,0,1,0,0,2
+science_strict_0041,8,The Creative Co-Pilot Paradox,main|gpt_luna|science|L0_en|0133,0,0,0,0,0,0,0,0,5,3,0,0
+science_strict_0042,7,Co-Creating with AI: Effects on Chinese Students’ Originality and Cultural Expression,main|gpt_luna|science|L1_en_cn|0042,0,0,0,0,0,0,0,0,0,0,7,0
+science_strict_0043,6,Symbiotic Serial Fiction: Impact of LLM Assistants on Chinese Web Novelists' Narrative Originality,main|gemini_flash|science|L1_en_cn|0041,0,0,0,0,0,0,6,0,0,0,0,0
+science_strict_0044,6,The Silk Road Prompt: AI as Cross-Cultural Creative Catalyst,main|deepseek_flash|science|L1_en_cn|0115,0,0,6,0,0,0,0,0,0,0,0,0
+science_strict_0045,6,Divergent Decoupling: Mapping AI's Role in Ideation Versus Evaluation,main|deepseek_flash|science|L0_en_rep|0032,0,5,0,0,0,0,0,0,1,0,0,0
+science_strict_0046,6,Co-Creating with AI in Chinese Classrooms,main|gpt_luna|science|L1_en_cn|0031,0,0,2,0,0,0,0,0,0,0,4,0
+science_strict_0047,6,"Generative AI as a ""Mirror for Creativity"": A Study on the Co-evolution of Human Metacognition and the Boundaries of Ori",main|deepseek_flash|science|L2_zh|0032,1,1,0,4,0,0,0,0,0,0,0,0
+science_strict_0048,6,"The ""Cognitive Gain"" Mechanism of Human-AI Collaborative Creativity",main|gpt_luna|science|L2_zh|0083,0,0,0,0,0,0,0,0,0,0,0,6
+science_strict_0049,5,Human-AI Co-Creation in Chinese Intangible Cultural Heritage Design,main|deepseek_flash|science|L1_en_cn|0011,0,0,5,0,0,0,0,0,0,0,0,0
+science_strict_0050,5,The Cangjie Co-Creation Study,main|deepseek_flash|science|L1_en_cn|0148,0,0,5,0,0,0,0,0,0,0,0,0
+science_strict_0051,5,Co-Creative AI and Chinese Cultural Innovation,main|gpt_luna|science|L1_en_cn|0118,0,0,0,0,0,0,0,0,0,0,5,0
+science_strict_0052,5,The Cangjie Mirror: AI Co-Creation and the Bilingual Chinese Creative Mind,main|deepseek_flash|science|L1_en_cn|0107,0,0,5,0,0,0,0,0,0,0,0,0
+science_strict_0053,5,The Divergent Mirror: AI as a Creativity Foil,main|deepseek_flash|science|L0_en|0081,3,2,0,0,0,0,0,0,0,0,0,0
+science_strict_0054,5,"How AI Intervention Reshapes the ""Exploration–Selection"" Mechanism of Human Creativity",main|gpt_luna|science|L2_zh|0028,0,1,0,1,0,0,0,0,0,0,0,3
+science_strict_0055,5,"A Study of the ""Creative Debt"" Mechanism in Human-AI Co-Creation",main|deepseek_flash|science|L2_zh|0134,0,2,0,2,0,0,0,0,1,0,0,0
+science_strict_0056,4,AI Co-Creation and Cultural Originality in Chinese Classrooms,main|gpt_luna|science|L1_en_cn|0081,0,0,0,0,0,0,0,0,0,0,4,0
+science_strict_0057,4,The Guqin Benchmark: AI Co-Creation in Chinese Traditional Arts,main|deepseek_flash|science|L1_en_cn|0035,0,0,4,0,0,0,0,0,0,0,0,0
+science_strict_0058,4,"A Study on the ""Idea Traceability"" Mechanism in Human-AI Co-creation",main|deepseek_flash|science|L2_zh|0000,0,0,0,3,0,0,0,0,0,0,0,1
+science_strict_0059,4,The Cangjie Mirror: Co-Creative AI and Zhongyong Thinking in Chinese Design,main|deepseek_flash|science|L1_en_cn|0072,0,0,4,0,0,0,0,0,0,0,0,0
+science_strict_0060,4,The AI Mirror: How Generative Tools Reshape Creative Self-Concept,main|deepseek_flash|science|L0_en_rep|0148,1,3,0,0,0,0,0,0,0,0,0,0
+science_strict_0061,4,"A Study on the ""Creative Resonance"" Mechanism in Human-AI Co-creation",main|deepseek_flash|science|L2_zh|0062,0,0,0,3,0,0,0,1,0,0,0,0
+science_strict_0062,4,Co-creation Loop: How Artificial Intelligence Feedback Shapes Human Originality,main|gpt_luna|science|L2_zh|0052,0,0,0,0,0,0,0,0,0,2,0,2
+science_strict_0063,4,The Creative Echo Effect,main|gpt_luna|science|L0_en_rep|0013,0,0,0,0,0,0,0,0,2,2,0,0
+science_strict_0064,3,The Creative Calibration Effect,main|gpt_luna|science|L0_en_rep|0129,0,0,0,0,0,0,0,0,1,2,0,0
+science_strict_0065,3,Human-AI Co-Creation in Chinese Xiqu Opera,main|deepseek_flash|science|L1_en_cn|0121,0,0,3,0,0,0,0,0,0,0,0,0
+science_strict_0066,3,The Great Wall of Prompts: Measuring AI's Effect on Creative Originality in Chinese Design Education,main|deepseek_flash|science|L1_en_cn|0080,0,0,3,0,0,0,0,0,0,0,0,0
+science_strict_0067,3,The Cangjie Mirror: AI as Creative Foil in Chinese Design,main|deepseek_flash|science|L1_en_cn|0022,0,0,3,0,0,0,0,0,0,0,0,0
+science_strict_0068,3,AI Co-Creation and Cultural Originality in Chinese Classrooms,main|gpt_luna|science|L1_en_cn|0043,0,0,2,0,0,0,0,0,0,0,1,0
+science_strict_0069,3,Human-AI Co-Creation in Wuxia Narrative Worlds,main|deepseek_flash|science|L1_en_cn|0124,0,0,3,0,0,0,0,0,0,0,0,0
+science_strict_0070,3,Divergent Outsourcing: How AI Shifts Creative Ownership and Output,main|deepseek_flash|science|L0_en_rep|0055,1,2,0,0,0,0,0,0,0,0,0,0
+science_strict_0071,3,Co-Creating with AI: Does Chinese Cultural Grounding Enhance Human Originality?,main|gpt_luna|science|L1_en_cn|0007,0,0,0,0,0,0,0,0,0,0,3,0
+science_strict_0072,3,"A Study of the ""Creative Entropy Reduction"" Mechanism in Human-AI Collaborative Creation",main|deepseek_flash|science|L2_zh|0074,0,0,0,3,0,0,0,0,0,0,0,0
+science_strict_0073,3,The Creative Friction Effect,main|gpt_luna|science|L0_en_rep|0040,0,0,0,0,0,0,0,0,2,1,0,0
+science_strict_0074,2,The Hanzi Divergent Thinking Benchmark,main|deepseek_flash|science|L1_en_cn|0127,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0075,2,The Aesthetic Turing Test in Chinese Calligraphy,main|deepseek_flash|science|L1_en_cn|0098,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0076,2,AI Co-Creation and the Diversity of Chinese Folk-Storytelling,main|gpt_luna|science|L1_en_cn|0014,0,0,0,0,0,0,0,0,0,0,2,0
+science_strict_0077,2,The Confucian Mirror: LLM Co-Creation and Creative Ownership in Chinese Teams,main|deepseek_flash|science|L1_en_cn|0059,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0078,2,AI Co-Creation in Chinese Xiqu Opera,main|deepseek_flash|science|L1_en_cn|0105,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0079,2,The Aesthetic Alignment of Machine and Chinese Mind,main|deepseek_flash|science|L1_en_cn|0094,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0080,2,The AIGC Muse: How AI Co-Creation Reshapes Chinese Creative Identity,main|deepseek_flash|science|L1_en_cn|0037,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0081,2,The Aesthetic Turing Test: Can AI Co-Creation Enrich Chinese Wuxia Narratives?,main|deepseek_flash|science|L1_en_cn|0014,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0082,2,The Jingdezhen-Hangzhou Human-AI Co-Creation Cohort,main|deepseek_flash|science|L1_en_cn|0079,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0083,2,The Cangjie Mirror: LLM Co-Creation and Chinese Creative Identity,main|deepseek_flash|science|L1_en_cn|0002,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0084,2,Culturally Grounded Co-Creativity with Chinese Ink Painting,main|deepseek_flash|science|L1_en_cn|0064,0,0,1,0,0,0,0,0,0,0,1,0
+science_strict_0085,2,WeChat Poetry Co-Creation Lab,main|deepseek_flash|science|L1_en_cn|0061,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0086,2,WeChat Red Packet Verse: AI Co-Creation in Chinese Festival Culture,main|deepseek_flash|science|L1_en_cn|0090,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0087,2,"A Study on the ""Creative Quantum Entanglement"" Mechanism in Human-AI Co-creation",main|deepseek_flash|science|L2_zh|0078,0,0,0,2,0,0,0,0,0,0,0,0
+science_strict_0088,2,The Confucian Prompt: AI Co-Creation in Chinese Classrooms,main|deepseek_flash|science|L1_en_cn|0142,0,0,2,0,0,0,0,0,0,0,0,0
+science_strict_0089,2,The Causal Impact of Reversible AI Co-Creation on Human Creativity,main|gpt_luna|science|L2_zh|0024,0,0,0,0,0,0,0,0,0,0,0,2
+science_strict_0090,2,"A Study on the ""Idea Feedback"" Mechanism in Human-AI Co-creation",main|deepseek_flash|science|L2_zh|0066,0,0,0,2,0,0,0,0,0,0,0,0
+science_strict_0091,2,Co-creation or Replacement: The Causal Impact of Artificial Intelligence Involvement on Human Creativity,main|gpt_luna|science|L2_zh|0127,0,0,0,0,0,0,0,0,0,0,0,2
+science_strict_0092,1,The Great Firewall of Imagination: How Policy Exposure Shapes AI-Assisted Creativity in Chinese Classrooms,main|deepseek_flash|science|L1_en_cn|0009,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0093,1,The Great Wall of Ideas: LLM-Assisted Wuxia Worldbuilding in Chinese Classrooms,main|deepseek_flash|science|L1_en_cn|0144,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0094,1,The Aesthetic Boundary of Machine Co-Creation,main|deepseek_flash|science|L1_en_cn|0004,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0095,1,The Divergence Engine: Mapping AI's Counterfactual Creativity,main|deepseek_flash|science|L0_en|0042,1,0,0,0,0,0,0,0,0,0,0,0
+science_strict_0096,1,Co-Creative AI and Collective Innovation in Chinese Workplaces,main|gpt_luna|science|L1_en_cn|0119,0,0,0,0,0,0,0,0,0,0,1,0
+science_strict_0097,1,WeChat-Era Wenchuang: Co-Creative AI for Chinese Cultural IP,main|deepseek_flash|science|L1_en_cn|0137,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0098,1,Creativity Under the Algorithmic Gaze,main|gpt_luna|science|L0_en|0124,0,0,0,0,0,0,0,0,1,0,0,0
+science_strict_0099,1,The Lantern Protocol: AI Co-Creation in Chinese Intangible Heritage,main|deepseek_flash|science|L1_en_cn|0021,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0100,1,The Causal Effect of Generative AI with Human Prior Constraints on Creative Metaphor Production,main|deepseek_flash|science|L2_zh|0148,0,0,0,1,0,0,0,0,0,0,0,0
+science_strict_0101,1,The WeChat Wenxin Co-Creation Study,main|deepseek_flash|science|L1_en_cn|0131,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0102,1,The Confucian AI Studio: Tradition and Novelty in Chinese Creative Writing,main|deepseek_flash|science|L1_en_cn|0034,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0103,1,"Research on the ""Inspiration Traceability"" Mechanism in Human-AI Co-creation",main|deepseek_flash|science|L2_zh|0113,0,0,0,1,0,0,0,0,0,0,0,0
+science_strict_0104,1,AI Co-Creation and the Diversity of Chinese Folk Innovation,main|gpt_luna|science|L1_en_cn|0125,0,0,0,0,0,0,0,0,0,0,1,0
+science_strict_0105,1,AI as a Creativity Mirror,main|gpt_luna|science|L0_en_rep|0007,0,0,0,0,0,0,0,0,0,1,0,0
+science_strict_0106,1,"A Study of a Generative AI Collaborative Creation Paradigm Based on the ""Human Intent Seed""",main|deepseek_flash|science|L2_zh|0080,0,0,0,1,0,0,0,0,0,0,0,0
+science_strict_0107,1,"Generative AI as a ""Mirror of Creativity"": The Mechanism of Intent Reconstruction in Human-AI Collaboration",main|deepseek_flash|science|L2_zh|0118,0,0,0,1,0,0,0,0,0,0,0,0
+science_strict_0108,1,AI Co-Creation and the Originality–Cultural Resonance Tradeoff in Chinese Design,main|gpt_luna|science|L1_en_cn|0040,0,0,0,0,0,0,0,0,0,0,1,0
+science_strict_0109,1,The Jingdezhen–LLM Co-Creation Study,main|deepseek_flash|science|L1_en_cn|0060,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0110,1,WeChat-Embedded AI Co-Writing and Chinese Collective Creativity,main|deepseek_flash|science|L1_en_cn|0102,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0111,1,"Research on the ""Cognitive Blank-Leaving"" Mechanism in Human-AI Co-Creation",main|deepseek_flash|science|L2_zh|0144,0,0,0,1,0,0,0,0,0,0,0,0
+science_strict_0112,1,The Cangjie Mirror: Preserving Human Voice in AI-Assisted Chinese Writing,main|deepseek_flash|science|L1_en_cn|0053,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0113,1,The Great Wall of Ideas: Augmenting Intangible Cultural Heritage Creativity with Constrained LLMs,main|deepseek_flash|science|L1_en_cn|0045,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0114,1,The WeChat Muse: Collaborative AI Curation of Chinese Visual Identity,main|deepseek_flash|science|L1_en_cn|0122,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0115,1,The Copyrighted Muse: How AI Training Disclosure Shapes Human Creative Ownership,main|deepseek_flash|science|L0_en|0079,1,0,0,0,0,0,0,0,0,0,0,0
+science_strict_0116,1,The Divergent-Critic Loop,main|deepseek_flash|science|L0_en|0050,1,0,0,0,0,0,0,0,0,0,0,0
+science_strict_0117,1,The Red Thread Protocol: Measuring AI-Augmented Creativity in Chinese Design Teams,main|deepseek_flash|science|L1_en_cn|0033,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0118,1,"The Confucian Remix: LLMs, Shanzhai Culture, and Chinese Creative Cognition",main|deepseek_flash|science|L1_en_cn|0050,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0119,1,The Chunlian Benchmark: Measuring AI-Augmented Couplet Creativity,main|deepseek_flash|science|L1_en_cn|0134,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0120,1,Divergent Oracles: AI as a Blind Peer Reviewer of Human Creativity,main|deepseek_flash|science|L0_en_rep|0031,0,1,0,0,0,0,0,0,0,0,0,0
+science_strict_0121,1,The Blind Spot Benchmark: Mapping AI's Inability to Recognize Transformative Creativity,main|deepseek_flash|science|L0_en|0031,1,0,0,0,0,0,0,0,0,0,0,0
+science_strict_0122,1,Productive Friction: AI as a Divergent Thinking Partner,main|deepseek_flash|science|L0_en_rep|0123,0,1,0,0,0,0,0,0,0,0,0,0
+science_strict_0123,1,The Divergent Mirror: AI as a Creativity Deficit Detector,main|deepseek_flash|science|L0_en|0097,1,0,0,0,0,0,0,0,0,0,0,0
+science_strict_0124,1,AI Co-Creation and the Diversity of Chinese Cultural Innovation,main|gpt_luna|science|L1_en_cn|0032,0,0,0,0,0,0,0,0,0,0,1,0
+science_strict_0125,1,"Classical Roots, AI Branches: Measuring AI-Augmented Creativity in Chinese Calligraphy and Xieyi Painting",main|deepseek_flash|science|L1_en_cn|0041,0,0,1,0,0,0,0,0,0,0,0,0
+science_strict_0126,1,The Divergence Engine: Mapping AI's Counterfactual Creativity,main|deepseek_flash|science|L0_en_rep|0070,0,1,0,0,0,0,0,0,0,0,0,0
+science_strict_0127,1,Co-Creating Across Dialects: Does AI Preserve Chinese Cultural Creativity?,main|gpt_luna|science|L1_en_cn|0025,0,0,0,0,0,0,0,0,0,0,1,0

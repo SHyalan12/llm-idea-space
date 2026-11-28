@@ -1,0 +1,84 @@
+# Model registry — every model called in this study goes through OpenRouter.
+# Decision 2026-09-30: single OpenRouter key for all models.
+#
+# Fields
+#   id         OpenRouter model id (verified on openrouter.ai model pages, 2026-09-30)
+#   provider   OpenRouter provider slug to PIN (request: provider.only=[slug], allow_fallbacks=false).
+#              Open-weight models (DeepSeek, Qwen) can be served by third-party hosts with different
+#              quantization/serving; pinning the official host keeps the sampling distribution stable.
+#              Closed models have one official backend; we still log the provider returned.
+#   origin     developer region, used for the capability-confound moderator (C2)
+#   tier       provider's own tier label, for the "comparable tier" argument
+#   price_in / price_out   USD per 1M tokens (OpenRouter listing, 2026-09-30; re-check before main run)
+#   reasoning  optional per-model override of design.yaml sampling.reasoning: a dict is sent as the request's
+#              `reasoning` block; `null` sends no block (for endpoints that reject disabling reasoning)
+#   max_tokens optional per-model override of design.yaml sampling.max_tokens (completion budget incl. reasoning)
+#   data_collection  optional per-request data policy ("allow") for this model's host
+#   role       generator | replication | judge_value | judge_dedup | translator
+#
+# Pinned slugs 'deepseek' and 'alibaba' are the names shown on the OpenRouter model pages; confirm the
+# exact slug on the model's page (Providers tab) during the pilot — check_runs.py flags any mismatch.
+
+generators:
+  gpt_luna:
+    id: openai/gpt-5.6-luna
+    provider: openai             # model page lists Azure / Bedrock / OpenAI Flex / OpenAI Fast too; pinned to "openai".
+    origin: US                   # Pilot 2026-09-30: 237/237 calls served by OpenAI; error text exposed snapshot gpt-5.6-luna-20260709 (released 2026-07-09).
+    tier: fast-mainstream
+    price_in: 0.20
+    price_out: 1.20
+    note: "FROZEN 2026-09-30 (pilot). openai/gpt-6-luna exists but was not adopted: stability over the sampling window."
+  gemini_flash:
+    id: google/gemini-3.8-flash
+    provider: google-ai-studio   # model page lists Google AI Studio and Google Vertex; pinned to AI Studio (2026-09-30)
+    origin: US
+    tier: fast-mainstream
+    price_in: 0.75
+    price_out: 3.75
+    reasoning: null              # DEVIATION 2026-10-10: endpoint says "Reasoning is mandatory ... cannot be disabled";
+                                 # no reasoning block is sent (endpoint default), reasoning tokens logged per call.
+    max_tokens: 2500             # reasoning tokens share the completion budget; raised so the idea text is never cut
+                                 # (the length limit itself is enforced by the prompt, not by max_tokens).
+    note: "Promotional price through 2026-12-31 (doubles 2027-01-01)."
+  deepseek_flash:
+    id: deepseek/deepseek-v4.1-flash
+    provider: deepseek           # model page lists 30 hosts (2026-09-30); pinned to the official DeepSeek host
+    origin: CN
+    tier: fast-mainstream
+    price_in: 0.15               # official-host price as listed on OpenRouter 2026-09-30
+    price_out: 0.60
+
+replication:               # held back until the analysis plan is frozen (untouched-data replication)
+  qwen_plus:
+    id: qwen/qwen3.7-plus
+    provider: alibaba          # model page lists one host, "Alibaba Cloud Int."; slug assumed 'alibaba' — verify on first call
+    origin: CN
+    tier: fast-mainstream
+    price_in: 0.32
+    price_out: 1.28
+
+optional_tier_contrast:    # same-family stronger tier, robustness only
+  gpt_terra:
+    id: openai/gpt-5.6-terra
+    provider: openai
+    origin: US
+    tier: mid
+    price_in: 2.00
+    price_out: 12.00
+
+judges:                    # Anthropic is deliberately NOT in the generator set (self-preference bias guard)
+  value_judge:
+    id: anthropic/claude-sonnet-5.5
+    provider: anthropic
+    price_in: 2.00
+    price_out: 10.00
+  dedup_judge:
+    id: anthropic/claude-haiku-4.5
+    provider: anthropic
+    price_in: 1.00
+    price_out: 5.00
+  translator:
+    id: anthropic/claude-sonnet-5.5
+    provider: anthropic
+    price_in: 2.00
+    price_out: 10.00

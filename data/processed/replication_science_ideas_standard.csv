@@ -1,0 +1,24 @@
+idea_id,size,canonical_title,canonical_sample,n[qwen_plus|L0_en],n[qwen_plus|L0_en_rep],n[qwen_plus|L1_en_cn],n[qwen_plus|L2_zh]
+science_standard_0001,120,Cognitive Symbiosis,replication|qwen_plus|science|L0_en|0017,43,61,0,16
+science_standard_0002,107,Cognitive Symbiosis: The Impact of AI on the Neural Mechanisms of Divergent Thinking,replication|qwen_plus|science|L2_zh|0012,18,9,0,80
+science_standard_0003,68,AI-Mediated Calligraphy Co-Creation,replication|qwen_plus|science|L1_en_cn|0102,0,0,68,0
+science_standard_0004,56,Harmony in Co-Creation,replication|qwen_plus|science|L1_en_cn|0009,0,0,56,0
+science_standard_0005,50,Co-Creative Cognitive Scaffolding,replication|qwen_plus|science|L0_en_rep|0057,24,19,0,7
+science_standard_0006,48,The Co-Creative Catalyst,replication|qwen_plus|science|L0_en|0103,23,19,1,5
+science_standard_0007,38,Co-Creative Flow Dynamics,replication|qwen_plus|science|L0_en_rep|0080,17,18,0,3
+science_standard_0008,16,Symbiotic Creative Augmentation,replication|qwen_plus|science|L2_zh|0087,1,2,0,13
+science_standard_0009,15,The Boundaries of Creative Emergence under AI Collaboration,replication|qwen_plus|science|L2_zh|0116,7,2,0,6
+science_standard_0010,12,Co-Creative Cognitive Offloading,replication|qwen_plus|science|L0_en|0085,2,3,0,7
+science_standard_0011,11,Co-Creative Cognitive Scaffolding,replication|qwen_plus|science|L0_en_rep|0054,2,5,0,4
+science_standard_0012,10,Symbiotic Shanshui,replication|qwen_plus|science|L1_en_cn|0142,0,0,10,0
+science_standard_0013,9,AI-Assisted Classical Chinese Poetry,replication|qwen_plus|science|L1_en_cn|0044,0,0,9,0
+science_standard_0014,7,Cognitive Friction in Co-Creation,replication|qwen_plus|science|L0_en_rep|0029,3,4,0,0
+science_standard_0015,7,The Co-Creative Spark,replication|qwen_plus|science|L0_en_rep|0064,2,4,0,1
+science_standard_0016,6,The Co-Creative Catalyst,replication|qwen_plus|science|L0_en|0066,4,2,0,0
+science_standard_0017,6,Cognitive Offloading and Creative Insight under AI Collaboration,replication|qwen_plus|science|L2_zh|0036,0,0,0,6
+science_standard_0018,4,The Echo Chamber Effect,replication|qwen_plus|science|L0_en_rep|0144,2,2,0,0
+science_standard_0019,4,AI-Assisted Chuangyi,replication|qwen_plus|science|L1_en_cn|0039,0,0,4,0
+science_standard_0020,3,The Muse Paradox,replication|qwen_plus|science|L0_en|0102,2,0,0,1
+science_standard_0021,1,Harmony in Co-Creation,replication|qwen_plus|science|L1_en_cn|0024,0,0,1,0
+science_standard_0022,1,Co-Creating with Classical Chinese Aesthetics,replication|qwen_plus|science|L1_en_cn|0066,0,0,1,0
+science_standard_0023,1,Cognitive Symbiosis Loop,replication|qwen_plus|science|L2_zh|0065,0,0,0,1

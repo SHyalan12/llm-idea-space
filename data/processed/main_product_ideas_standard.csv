@@ -1,0 +1,427 @@
+idea_id,size,canonical_title,canonical_sample,n[deepseek_flash|L0_en],n[deepseek_flash|L0_en_rep],n[deepseek_flash|L1_en_cn],n[deepseek_flash|L2_zh],n[gemini_flash|L0_en],n[gemini_flash|L0_en_rep],n[gemini_flash|L1_en_cn],n[gemini_flash|L2_zh],n[gpt_luna|L0_en],n[gpt_luna|L0_en_rep],n[gpt_luna|L1_en_cn],n[gpt_luna|L2_zh]
+product_standard_0001,424,PantryPilot,main|gpt_luna|product|L0_en_rep|0220,28,33,1,7,21,18,0,11,139,140,0,26
+product_standard_0002,169,FreshTag Smart Food Management Clip,main|gemini_flash|product|L2_zh|0048,3,5,2,16,17,10,0,102,2,7,0,5
+product_standard_0003,132,PantryPilot,main|gpt_luna|product|L0_en|0094,8,8,0,1,4,2,0,0,52,56,1,0
+product_standard_0004,101,PantryPilot,main|gpt_luna|product|L0_en|0108,8,8,1,1,5,2,0,3,41,27,1,4
+product_standard_0005,87,XiaoBan Medical Escort,main|gemini_flash|product|L1_en_cn|0117,0,0,2,0,0,0,79,0,0,0,6,0
+product_standard_0006,87,Fridge-magnet-style food expiration reminder,main|deepseek_flash|product|L2_zh|0015,4,3,1,66,1,2,0,7,0,0,0,3
+product_standard_0007,80,Neighborhood Fridge Manager,main|deepseek_flash|product|L2_zh|0020,0,1,5,40,0,0,0,23,0,0,0,11
+product_standard_0008,77,FridgeLens,main|deepseek_flash|product|L0_en_rep|0122,19,18,0,7,7,11,0,12,0,0,0,3
+product_standard_0009,69,Neighborhood Food-Sharing Fridge,main|gpt_luna|product|L2_zh|0155,0,0,0,2,0,0,0,0,0,0,2,65
+product_standard_0010,67,PlatePulse,main|deepseek_flash|product|L0_en|0051,29,27,0,2,1,2,0,2,2,2,0,0
+product_standard_0011,62,AnXin Daily,main|gemini_flash|product|L1_en_cn|0001,0,0,2,0,2,0,57,0,0,0,1,0
+product_standard_0012,59,PantryPilot,main|gpt_luna|product|L0_en_rep|0107,5,5,0,0,5,6,0,8,14,16,0,0
+product_standard_0013,38,ReturnDrop,main|gemini_flash|product|L0_en|0175,0,0,0,0,17,20,0,0,0,0,1,0
+product_standard_0014,34,StoryLine,main|gemini_flash|product|L0_en|0068,0,0,1,0,15,7,0,11,0,0,0,0
+product_standard_0015,29,Songhe Companion,main|gemini_flash|product|L1_en_cn|0231,1,0,1,0,2,2,23,0,0,0,0,0
+product_standard_0016,28,QuietQueue,main|gpt_luna|product|L1_en_cn|0148,2,1,0,0,0,0,0,0,0,0,25,0
+product_standard_0017,28,Huiche Shared-Delivery Locker,main|gpt_luna|product|L1_en_cn|0213,0,0,0,0,0,0,0,0,0,0,24,4
+product_standard_0018,27,DwellCheck,main|gemini_flash|product|L0_en_rep|0179,0,0,0,0,15,11,0,0,0,0,1,0
+product_standard_0019,27,HukouFit,main|gpt_luna|product|L1_en_cn|0163,0,0,0,0,0,0,0,0,0,0,27,0
+product_standard_0020,27,ClaimKeeper,main|gemini_flash|product|L0_en_rep|0229,0,0,0,0,12,14,0,0,0,0,0,1
+product_standard_0021,26,Wardrobe Butler,main|gpt_luna|product|L2_zh|0119,0,0,2,0,1,5,0,9,0,0,0,9
+product_standard_0022,24,Hukou HomeCare,main|gpt_luna|product|L1_en_cn|0185,0,0,4,0,0,0,10,1,0,0,9,0
+product_standard_0023,23,PlatePulse,main|deepseek_flash|product|L0_en|0216,14,6,0,0,1,0,1,1,0,0,0,0
+product_standard_0024,22,HukouCare,main|gpt_luna|product|L1_en_cn|0183,0,0,0,0,0,0,0,0,0,0,22,0
+product_standard_0025,21,Pill Box Butler,main|deepseek_flash|product|L2_zh|0116,0,0,1,11,3,1,1,3,0,0,1,0
+product_standard_0026,19,Pillbox Little Steward,main|deepseek_flash|product|L2_zh|0022,0,1,0,16,0,1,0,0,0,0,0,1
+product_standard_0027,19,"Fridge ""Leftover Mystery Box"" Subscription Service",main|deepseek_flash|product|L2_zh|0029,1,0,0,11,0,0,0,5,0,0,0,2
+product_standard_0028,17,YangSheng Pod,main|gemini_flash|product|L1_en_cn|0145,0,0,0,0,0,0,17,0,0,0,0,0
+product_standard_0029,17,FridgeFeud,main|deepseek_flash|product|L0_en_rep|0064,3,8,1,1,0,2,0,1,0,0,0,1
+product_standard_0030,16,HomeCook Collective,main|deepseek_flash|product|L0_en|0057,6,4,5,1,0,0,0,0,0,0,0,0
+product_standard_0031,15,Neighborhood Idle Items Sharing Locker,main|gpt_luna|product|L2_zh|0158,0,0,0,1,0,0,0,0,0,0,0,14
+product_standard_0032,15,PawTrace,main|deepseek_flash|product|L0_en|0119,7,4,1,1,0,1,0,1,0,0,0,0
+product_standard_0033,15,Hukou Health Wallet,main|gpt_luna|product|L1_en_cn|0138,0,0,0,0,0,0,0,0,0,0,15,0
+product_standard_0034,15,Neighborhood Shared Freezer,main|gpt_luna|product|L2_zh|0191,0,0,0,0,0,0,0,0,0,0,3,12
+product_standard_0035,14,PartScout,main|gemini_flash|product|L0_en_rep|0006,0,0,0,0,5,8,0,0,0,0,0,1
+product_standard_0036,14,HeatBridge,main|deepseek_flash|product|L1_en_cn|0042,0,0,14,0,0,0,0,0,0,0,0,0
+product_standard_0037,14,NestGuard,main|gemini_flash|product|L1_en_cn|0219,0,0,0,0,1,0,13,0,0,0,0,0
+product_standard_0038,13,HukouHarvest,main|gpt_luna|product|L1_en_cn|0057,1,1,2,3,0,0,0,0,0,0,2,4
+product_standard_0039,13,StepSafe,main|gemini_flash|product|L0_en|0008,1,1,0,0,3,0,8,0,0,0,0,0
+product_standard_0040,13,FloraTap,main|gemini_flash|product|L0_en_rep|0158,0,0,0,0,1,5,0,7,0,0,0,0
+product_standard_0041,13,HeatSafe Rider,main|deepseek_flash|product|L1_en_cn|0092,0,0,13,0,0,0,0,0,0,0,0,0
+product_standard_0042,12,ShiftSync,main|gemini_flash|product|L0_en|0105,0,0,0,0,10,2,0,0,0,0,0,0
+product_standard_0043,12,RecallRadar,main|deepseek_flash|product|L0_en_rep|0242,4,3,0,0,2,3,0,0,0,0,0,0
+product_standard_0044,12,Neighborhood Shared Repair Box,main|gpt_luna|product|L2_zh|0236,0,0,0,1,0,0,0,0,0,0,0,11
+product_standard_0045,12,PlateWise,main|deepseek_flash|product|L0_en|0160,8,3,1,0,0,0,0,0,0,0,0,0
+product_standard_0046,12,Neighborhood Shared Ingredient Manager,main|gpt_luna|product|L2_zh|0065,0,0,0,0,0,0,0,0,0,0,1,11
+product_standard_0047,12,SpoilCheck,main|gemini_flash|product|L0_en|0223,1,3,0,1,3,1,0,2,0,1,0,0
+product_standard_0048,11,Neighborhood Shared Freezer,main|gpt_luna|product|L2_zh|0089,0,0,0,0,0,0,0,0,0,0,0,11
+product_standard_0049,11,PlatePulse,main|deepseek_flash|product|L0_en|0018,4,1,0,2,1,0,0,1,0,0,0,2
+product_standard_0050,10,ReturnLoop,main|gpt_luna|product|L1_en_cn|0055,0,0,0,0,0,0,0,0,0,0,8,2
+product_standard_0051,10,StowAI,main|gemini_flash|product|L0_en_rep|0084,0,0,0,0,3,6,0,1,0,0,0,0
+product_standard_0052,10,晨安守护 (GlowCare),main|gemini_flash|product|L2_zh|0100,0,0,3,1,1,4,0,1,0,0,0,0
+product_standard_0053,10,QueueLess 医疗代办,main|gpt_luna|product|L1_en_cn|0105,0,0,0,0,0,0,1,0,0,0,9,0
+product_standard_0054,9,SecondChance Pantry,main|deepseek_flash|product|L0_en|0196,2,2,0,1,0,0,0,0,0,0,0,4
+product_standard_0055,9,VisitDigest,main|gemini_flash|product|L0_en_rep|0038,0,0,0,0,5,4,0,0,0,0,0,0
+product_standard_0056,9,HukouHome,main|gpt_luna|product|L1_en_cn|0215,0,0,0,0,0,0,0,0,0,0,9,0
+product_standard_0057,9,DaziGo,main|gemini_flash|product|L1_en_cn|0100,0,0,0,0,0,0,9,0,0,0,0,0
+product_standard_0058,9,ResellMate,main|gemini_flash|product|L0_en_rep|0093,0,0,0,0,3,4,0,1,0,0,0,1
+product_standard_0059,9,BillSieve,main|gemini_flash|product|L0_en_rep|0065,0,0,0,0,2,7,0,0,0,0,0,0
+product_standard_0060,9,FreshTrace,main|deepseek_flash|product|L0_en_rep|0019,2,4,0,0,2,1,0,0,0,0,0,0
+product_standard_0061,8,AllerSnap,main|gemini_flash|product|L0_en|0097,0,0,2,0,2,3,0,0,0,0,0,1
+product_standard_0062,8,Solara,main|gemini_flash|product|L0_en_rep|0239,0,0,0,0,5,3,0,0,0,0,0,0
+product_standard_0063,8,YinShi Wu (银食屋) — Senior Meal Companion,main|deepseek_flash|product|L1_en_cn|0221,0,0,8,0,0,0,0,0,0,0,0,0
+product_standard_0064,8,随手退 (SuiShou Tui) Smart Return Lockers,main|gpt_luna|product|L1_en_cn|0242,0,0,1,0,0,0,0,0,0,0,7,0
+product_standard_0065,8,HukouMove,main|gpt_luna|product|L1_en_cn|0151,0,0,0,0,0,0,0,0,0,0,8,0
+product_standard_0066,7,HeatSafe Rider,main|deepseek_flash|product|L1_en_cn|0203,0,0,7,0,0,0,0,0,0,0,0,0
+product_standard_0067,7,FreshCap,main|gemini_flash|product|L0_en_rep|0097,0,5,0,0,0,2,0,0,0,0,0,0
+product_standard_0068,7,XiaoquPaws,main|gemini_flash|product|L1_en_cn|0131,0,0,1,0,0,0,5,1,0,0,0,0
+product_standard_0069,7,Hukou Helper,main|deepseek_flash|product|L1_en_cn|0202,0,0,7,0,0,0,0,0,0,0,0,0
+product_standard_0070,7,"Refrigerator Leftovers ""Blind Box"" Plan",main|deepseek_flash|product|L2_zh|0037,0,1,0,5,1,0,0,0,0,0,0,0
+product_standard_0071,7,PetPantry Fresh,main|deepseek_flash|product|L0_en_rep|0146,1,6,0,0,0,0,0,0,0,0,0,0
+product_standard_0072,7,Leftover Food Blind Box Map,main|deepseek_flash|product|L2_zh|0053,0,0,1,6,0,0,0,0,0,0,0,0
+product_standard_0073,6,Pocket HeatSafe,main|gpt_luna|product|L1_en_cn|0214,0,0,4,0,0,0,0,0,0,0,2,0
+product_standard_0074,6,"Refrigerator “First Out, Then In” Management Sticker",main|deepseek_flash|product|L2_zh|0017,1,0,0,4,0,0,0,0,0,0,0,1
+product_standard_0075,6,PlateMate,main|deepseek_flash|product|L0_en_rep|0108,1,3,0,0,0,0,0,0,0,0,0,2
+product_standard_0076,6,TrialArmor,main|gemini_flash|product|L0_en|0065,0,0,0,0,1,5,0,0,0,0,0,0
+product_standard_0077,6,KinGuard,main|gemini_flash|product|L0_en|0179,0,0,1,0,3,2,0,0,0,0,0,0
+product_standard_0078,6,SipSafe,main|deepseek_flash|product|L0_en_rep|0054,2,4,0,0,0,0,0,0,0,0,0,0
+product_standard_0079,6,HemLine,main|gemini_flash|product|L0_en_rep|0184,0,0,0,0,1,5,0,0,0,0,0,0
+product_standard_0080,6,PlatePilot,main|deepseek_flash|product|L0_en_rep|0078,4,2,0,0,0,0,0,0,0,0,0,0
+product_standard_0081,6,Neighborhood Idle Items Sharing Locker,main|gpt_luna|product|L2_zh|0086,0,0,1,0,0,0,0,0,0,0,0,5
+product_standard_0082,6,RepairPass China,main|gpt_luna|product|L1_en_cn|0207,0,0,1,0,0,0,0,0,0,0,5,0
+product_standard_0083,5,PetPulse ID,main|deepseek_flash|product|L0_en|0127,3,2,0,0,0,0,0,0,0,0,0,0
+product_standard_0084,5,SoundSieve,main|gemini_flash|product|L0_en_rep|0244,0,0,0,0,1,4,0,0,0,0,0,0
+product_standard_0085,5,FilterSense,main|gemini_flash|product|L0_en_rep|0228,0,0,0,0,1,4,0,0,0,0,0,0
+product_standard_0086,5,PetPantry Fresh-Check,main|deepseek_flash|product|L0_en|0235,2,1,0,0,0,1,0,0,0,1,0,0
+product_standard_0087,5,Xiangqi Coach,main|deepseek_flash|product|L1_en_cn|0025,0,0,5,0,0,0,0,0,0,0,0,0
+product_standard_0088,5,SipSafe,main|deepseek_flash|product|L0_en|0176,1,4,0,0,0,0,0,0,0,0,0,0
+product_standard_0089,5,SilverNeighbor,main|gemini_flash|product|L1_en_cn|0051,0,0,2,0,0,0,2,0,0,0,1,0
+product_standard_0090,5,DualPlate,main|gemini_flash|product|L0_en_rep|0061,2,1,0,0,1,1,0,0,0,0,0,0
+product_standard_0091,5,One-Click Old Clothes Renewal Box,main|gpt_luna|product|L2_zh|0240,1,0,0,0,0,1,0,0,0,0,0,3
+product_standard_0092,5,PetTone,main|deepseek_flash|product|L0_en|0103,3,1,0,1,0,0,0,0,0,0,0,0
+product_standard_0093,5,Hùyǎn Tàiyáng (护眼太阳) — UV-Adaptive Sunscreen Patches,main|deepseek_flash|product|L1_en_cn|0016,0,0,1,0,2,2,0,0,0,0,0,0
+product_standard_0094,5,HeatSafe Buddy,main|deepseek_flash|product|L1_en_cn|0069,0,0,5,0,0,0,0,0,0,0,0,0
+product_standard_0095,5,LeaseGuard,main|gemini_flash|product|L0_en_rep|0194,0,1,0,0,1,3,0,0,0,0,0,0
+product_standard_0096,5,SoleMate,main|deepseek_flash|product|L0_en_rep|0086,1,3,0,0,0,1,0,0,0,0,0,0
+product_standard_0097,5,PlatePlan,main|deepseek_flash|product|L0_en|0041,1,3,0,0,0,0,0,0,0,0,0,1
+product_standard_0098,5,Hukou Helper,main|deepseek_flash|product|L1_en_cn|0105,0,0,5,0,0,0,0,0,0,0,0,0
+product_standard_0099,5,Hutong HeatSafe,main|gpt_luna|product|L1_en_cn|0025,0,0,2,0,0,0,1,0,0,0,2,0
+product_standard_0100,5,Zhiyan (Sproutly) Smart Plant Messenger,main|gemini_flash|product|L2_zh|0051,0,0,0,0,0,0,0,5,0,0,0,0
+product_standard_0101,5,QueueLess Clinic,main|gpt_luna|product|L1_en_cn|0232,0,0,0,0,0,0,0,0,0,0,5,0
+product_standard_0102,5,Neighborhood Shared Refrigerated Cabinet,main|gpt_luna|product|L2_zh|0192,0,0,0,0,0,0,0,0,0,0,0,5
+product_standard_0103,4,JieQi Box,main|deepseek_flash|product|L1_en_cn|0232,0,1,3,0,0,0,0,0,0,0,0,0
+product_standard_0104,4,DoseClear,main|gemini_flash|product|L0_en_rep|0100,0,0,0,0,0,2,0,2,0,0,0,0
+product_standard_0105,4,FreshFold,main|deepseek_flash|product|L0_en|0074,1,1,0,0,0,0,0,0,0,0,0,2
+product_standard_0106,4,Rent-a-Rack,main|deepseek_flash|product|L0_en_rep|0085,0,1,0,2,0,0,0,0,0,0,1,0
+product_standard_0107,4,WeChat Mini-Program for Shared Apartment Utility Splitting,main|gpt_luna|product|L1_en_cn|0096,0,0,1,0,0,0,0,0,0,0,3,0
+product_standard_0108,4,JawCalm,main|gemini_flash|product|L0_en|0205,0,0,0,0,3,1,0,0,0,0,0,0
+product_standard_0109,4,QuietSpot,main|gemini_flash|product|L0_en_rep|0032,0,0,0,0,3,1,0,0,0,0,0,0
+product_standard_0110,4,QuietRoute,main|gemini_flash|product|L0_en_rep|0221,0,0,0,0,0,3,0,0,0,0,1,0
+product_standard_0111,4,AllergyLens,main|deepseek_flash|product|L0_en|0123,2,1,0,0,0,1,0,0,0,0,0,0
+product_standard_0112,4,PlatePulse,main|deepseek_flash|product|L0_en_rep|0048,1,3,0,0,0,0,0,0,0,0,0,0
+product_standard_0113,4,FilterDrop,main|gemini_flash|product|L0_en_rep|0014,0,0,0,0,0,4,0,0,0,0,0,0
+product_standard_0114,4,伴睡织音 (SleepWeave),main|gemini_flash|product|L2_zh|0211,0,0,0,0,2,1,0,1,0,0,0,0
+product_standard_0115,4,Jiāwù Jiǎnglì (Housework Rewards) — Family Chore App with WeChat Mini-Program,main|deepseek_flash|product|L1_en_cn|0140,0,1,3,0,0,0,0,0,0,0,0,0
+product_standard_0116,4,ThreadSense,main|gemini_flash|product|L0_en|0028,0,0,0,0,3,1,0,0,0,0,0,0
+product_standard_0117,4,Silent Fridge Magnet,main|deepseek_flash|product|L2_zh|0058,0,1,0,3,0,0,0,0,0,0,0,0
+product_standard_0118,4,DwellCheck,main|gemini_flash|product|L0_en_rep|0168,0,0,0,0,3,1,0,0,0,0,0,0
+product_standard_0119,4,MealBridge,main|deepseek_flash|product|L1_en_cn|0219,0,0,4,0,0,0,0,0,0,0,0,0
+product_standard_0120,4,Rent-a-Rack,main|deepseek_flash|product|L0_en_rep|0105,0,3,1,0,0,0,0,0,0,0,0,0
+product_standard_0121,4,Neighborhood Food Sharing Manager,main|gpt_luna|product|L2_zh|0074,0,1,0,0,0,0,0,0,0,0,0,3
+product_standard_0122,4,QuietQueue,main|deepseek_flash|product|L0_en|0089,2,2,0,0,0,0,0,0,0,0,0,0
+product_standard_0123,4,Neighborhood Shared Charging Cabinet,main|gpt_luna|product|L2_zh|0176,0,0,2,0,0,0,0,0,0,0,1,1
+product_standard_0124,4,HeatSafe Rider,main|deepseek_flash|product|L1_en_cn|0228,0,0,4,0,0,0,0,0,0,0,0,0
+product_standard_0125,4,FreshTrace,main|deepseek_flash|product|L0_en|0203,2,0,0,0,1,0,0,1,0,0,0,0
+product_standard_0126,4,CareLoop 邻里照护,main|deepseek_flash|product|L1_en_cn|0130,0,0,2,0,0,0,2,0,0,0,0,0
+product_standard_0127,4,JiaShi AI Kitchen Coach,main|deepseek_flash|product|L1_en_cn|0033,0,1,3,0,0,0,0,0,0,0,0,0
+product_standard_0128,4,贴心药时 (MedTap),main|gemini_flash|product|L2_zh|0125,0,0,1,0,0,0,2,1,0,0,0,0
+product_standard_0129,3,伴言（FocusPal）,main|gemini_flash|product|L2_zh|0165,1,0,0,0,0,0,0,1,0,0,0,1
+product_standard_0130,3,Hukou Health Box,main|gpt_luna|product|L1_en_cn|0000,0,0,1,0,0,0,0,0,0,0,2,0
+product_standard_0131,3,PlatePulse,main|deepseek_flash|product|L0_en|0053,1,1,0,1,0,0,0,0,0,0,0,0
+product_standard_0132,3,JieQi Box,main|deepseek_flash|product|L1_en_cn|0012,0,0,2,0,0,0,1,0,0,0,0,0
+product_standard_0133,3,JiaWu CleanPay,main|deepseek_flash|product|L1_en_cn|0241,0,0,3,0,0,0,0,0,0,0,0,0
+product_standard_0134,3,Huìshōu Smart Recycling Bags,main|gpt_luna|product|L1_en_cn|0156,0,0,0,0,0,0,0,0,0,0,3,0
+product_standard_0135,3,PawSense Bowl,main|deepseek_flash|product|L0_en_rep|0135,1,2,0,0,0,0,0,0,0,0,0,0
+product_standard_0136,3,GrandmaVoice 奶奶好,main|deepseek_flash|product|L1_en_cn|0135,0,0,2,0,1,0,0,0,0,0,0,0
+product_standard_0137,3,Hutong HeatShare,main|gpt_luna|product|L1_en_cn|0128,0,0,0,0,0,0,0,0,0,0,3,0
+product_standard_0138,3,TiltRest,main|gemini_flash|product|L0_en|0129,0,0,0,0,2,0,0,1,0,0,0,0
+product_standard_0139,3,PocketPiggy 零钱罐 (Lingqian Guan),main|deepseek_flash|product|L1_en_cn|0043,0,0,3,0,0,0,0,0,0,0,0,0
+product_standard_0140,3,WarmSwap,main|deepseek_flash|product|L0_en|0233,1,2,0,0,0,0,0,0,0,0,0,0
+product_standard_0141,3,HabitTag (Physical Habit Check-in Button),main|gemini_flash|product|L2_zh|0220,0,1,0,0,0,1,0,1,0,0,0,0
+product_standard_0142,3,微眠 (SlumberPod),main|gemini_flash|product|L2_zh|0024,0,0,0,0,0,0,0,3,0,0,0,0
+product_standard_0143,3,EchoPin,main|gemini_flash|product|L2_zh|0120,0,0,0,0,1,0,0,2,0,0,0,0
+product_standard_0144,3,Scent Time Machine,main|deepseek_flash|product|L2_zh|0069,0,0,0,3,0,0,0,0,0,0,0,0
+product_standard_0145,3,JiaRen ShiTang (Family Table) Meal-Kit Service for Solo Seniors,main|deepseek_flash|product|L1_en_cn|0080,0,0,3,0,0,0,0,0,0,0,0,0
+product_standard_0146,3,CancelAgent,main|gemini_flash|product|L0_en|0005,0,0,0,0,3,0,0,0,0,0,0,0
+product_standard_0147,3,SunFold Circadian Light Therapy Device,main|gemini_flash|product|L2_zh|0083,0,0,0,0,2,0,0,1,0,0,0,0
+product_standard_0148,3,HeatSafe Band,main|deepseek_flash|product|L1_en_cn|0071,0,0,3,0,0,0,0,0,0,0,0,0
+product_standard_0149,3,Huanyu Repair Pods,main|gpt_luna|product|L1_en_cn|0221,0,0,0,0,0,0,0,0,0,0,3,0
+product_standard_0150,3,Echo Plate,main|deepseek_flash|product|L2_zh|0055,0,2,0,1,0,0,0,0,0,0,0,0
+product_standard_0151,3,NuanXi Carbon Wallet,main|deepseek_flash|product|L1_en_cn|0216,0,0,2,0,0,0,0,0,0,0,0,1
+product_standard_0152,3,PawCheck,main|gemini_flash|product|L1_en_cn|0185,0,1,0,0,0,0,2,0,0,0,0,0
+product_standard_0153,3,JieQi (节憩) — Shift-Synced Napping Pods,main|deepseek_flash|product|L1_en_cn|0103,0,0,1,1,0,0,1,0,0,0,0,0
+product_standard_0154,3,Huanzhi Home Energy Coach,main|gpt_luna|product|L1_en_cn|0245,0,1,1,0,0,0,0,0,0,0,1,0
+product_standard_0155,3,JieQi Box,main|deepseek_flash|product|L1_en_cn|0222,1,0,1,0,0,0,0,0,0,0,0,1
+product_standard_0156,3,Neighborhood Shared Lockers,main|gpt_luna|product|L2_zh|0108,0,0,0,0,0,0,0,0,0,0,0,3
+product_standard_0157,3,Doorstep Fresh,main|deepseek_flash|product|L1_en_cn|0121,0,0,3,0,0,0,0,0,0,0,0,0
+product_standard_0158,3,Medicine Bottle Cap Timed Reminder,main|deepseek_flash|product|L2_zh|0122,0,0,0,1,1,1,0,0,0,0,0,0
+product_standard_0159,3,PlatePilot,main|deepseek_flash|product|L0_en|0010,3,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0160,3,SoleMate,main|deepseek_flash|product|L0_en|0232,1,1,0,0,1,0,0,0,0,0,0,0
+product_standard_0161,3,QuietGuard,main|deepseek_flash|product|L0_en_rep|0113,0,1,0,0,0,2,0,0,0,0,0,0
+product_standard_0162,3,SafeBite,main|gemini_flash|product|L0_en_rep|0209,0,0,0,0,0,2,0,1,0,0,0,0
+product_standard_0163,3,CalmCart,main|deepseek_flash|product|L0_en_rep|0037,2,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0164,3,SyncPlate,main|gemini_flash|product|L0_en|0163,0,0,0,0,2,0,0,1,0,0,0,0
+product_standard_0165,3,HerbaPulse,main|gemini_flash|product|L1_en_cn|0054,0,0,0,0,0,0,3,0,0,0,0,0
+product_standard_0166,3,Bento — The Zero-Waste Lunchbox That Cleans Itself,main|deepseek_flash|product|L0_en_rep|0172,0,2,1,0,0,0,0,0,0,0,0,0
+product_standard_0167,3,Neighborhood Shared Fridge Manager,main|gpt_luna|product|L2_zh|0047,0,0,0,0,0,0,0,0,0,0,0,3
+product_standard_0168,3,YinLing Voice Companion,main|gemini_flash|product|L1_en_cn|0127,0,0,0,0,0,0,2,0,0,0,1,0
+product_standard_0169,3,YanChu (艳厨) — Smart Fridge Camera for Aging Parents,main|deepseek_flash|product|L1_en_cn|0167,0,0,1,0,0,0,0,2,0,0,0,0
+product_standard_0170,2,YanChu (檐厨) — Balcony Micro-Farm Kit,main|deepseek_flash|product|L1_en_cn|0236,0,0,1,0,0,0,0,0,0,0,0,1
+product_standard_0171,2,ParentPulse,main|deepseek_flash|product|L0_en|0159,1,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0172,2,WarmSwap,main|deepseek_flash|product|L0_en|0205,1,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0173,2,NudgeMat,main|gemini_flash|product|L0_en|0037,0,0,0,0,1,0,0,1,0,0,0,0
+product_standard_0174,2,CareTap,main|gemini_flash|product|L0_en|0047,0,0,1,0,1,0,0,0,0,0,0,0
+product_standard_0175,2,SwapKitchen,main|deepseek_flash|product|L0_en|0169,1,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0176,2,TrustTag,main|gpt_luna|product|L1_en_cn|0110,0,0,1,0,0,0,0,0,0,0,1,0
+product_standard_0177,2,StreamShift,main|gemini_flash|product|L0_en|0079,0,0,0,0,2,0,0,0,0,0,0,0
+product_standard_0178,2,KinSync,main|gemini_flash|product|L0_en_rep|0174,0,0,0,0,0,2,0,0,0,0,0,0
+product_standard_0179,2,JiaWu Lens (家物镜),main|deepseek_flash|product|L1_en_cn|0224,0,0,2,0,0,0,0,0,0,0,0,0
+product_standard_0180,2,YinShi WuYou (DietWorryFree) — Canteen Safe-Tray,main|deepseek_flash|product|L1_en_cn|0194,0,0,2,0,0,0,0,0,0,0,0,0
+product_standard_0181,2,CoolTrace,main|deepseek_flash|product|L0_en|0044,2,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0182,2,WuLiu Wallet,main|deepseek_flash|product|L1_en_cn|0139,0,0,2,0,0,0,0,0,0,0,0,0
+product_standard_0183,2,PenGuard,main|gemini_flash|product|L0_en_rep|0187,0,0,0,1,0,1,0,0,0,0,0,0
+product_standard_0184,2,YinShi Heat-Credit,main|deepseek_flash|product|L1_en_cn|0185,0,0,1,0,0,0,0,0,0,0,1,0
+product_standard_0185,2,ChunXi Desk Moxa,main|gemini_flash|product|L1_en_cn|0163,0,0,0,0,0,0,2,0,0,0,0,0
+product_standard_0186,2,Hutong HeatShare,main|gpt_luna|product|L1_en_cn|0195,0,0,0,0,0,0,0,0,0,0,2,0
+product_standard_0187,2,CommuterCool Helmet Liner,main|gpt_luna|product|L1_en_cn|0192,0,0,1,0,0,0,0,0,0,0,1,0
+product_standard_0188,2,ThermoPatch,main|deepseek_flash|product|L0_en_rep|0167,0,1,1,0,0,0,0,0,0,0,0,0
+product_standard_0189,2,ThermoTags,main|deepseek_flash|product|L0_en_rep|0031,0,2,0,0,0,0,0,0,0,0,0,0
+product_standard_0190,2,CoolTrace,main|deepseek_flash|product|L0_en|0039,1,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0191,2,Group-Buy Smart Refill Station,main|gpt_luna|product|L1_en_cn|0126,0,0,0,0,0,0,0,0,0,0,2,0
+product_standard_0192,2,EchoChop — Voice-First Grocery Restock for Elderly Parents,main|deepseek_flash|product|L1_en_cn|0018,0,0,1,0,0,0,0,0,0,0,1,0
+product_standard_0193,2,Chuanwei (TasteTrace),main|gemini_flash|product|L2_zh|0171,0,0,1,0,0,0,0,1,0,0,0,0
+product_standard_0194,2,Scent Alarm Clock,main|deepseek_flash|product|L2_zh|0138,0,0,0,2,0,0,0,0,0,0,0,0
+product_standard_0195,2,BinSight,main|gemini_flash|product|L0_en_rep|0218,0,0,0,0,0,2,0,0,0,0,0,0
+product_standard_0196,2,ShiftSync,main|gemini_flash|product|L0_en|0209,0,0,0,0,1,1,0,0,0,0,0,0
+product_standard_0197,2,Douyin Shop Live “Try-On Twin”,main|deepseek_flash|product|L1_en_cn|0127,0,0,1,0,1,0,0,0,0,0,0,0
+product_standard_0198,2,SecondLook,main|gemini_flash|product|L0_en_rep|0043,0,0,0,0,1,1,0,0,0,0,0,0
+product_standard_0199,2,PlatePilot,main|deepseek_flash|product|L0_en|0241,1,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0200,2,Dining Buddy Blind Box,main|deepseek_flash|product|L2_zh|0167,0,0,1,1,0,0,0,0,0,0,0,0
+product_standard_0201,2,AI Scent Diary,main|deepseek_flash|product|L2_zh|0091,0,0,0,2,0,0,0,0,0,0,0,0
+product_standard_0202,2,Kitchen Waste-to-Fertilizer Subscription Box,main|gpt_luna|product|L2_zh|0055,0,0,0,0,0,0,0,0,0,0,0,2
+product_standard_0203,2,DwellCheck,main|gemini_flash|product|L0_en_rep|0119,0,0,0,0,1,1,0,0,0,0,0,0
+product_standard_0204,2,Hùyǎn Lens — Home Pet Eye-Screening Kit,main|deepseek_flash|product|L1_en_cn|0134,1,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0205,2,Fridge Fern,main|deepseek_flash|product|L0_en|0084,1,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0206,2,"Refrigerator ""Leftover Food Blind Box"" Plan",main|deepseek_flash|product|L2_zh|0148,1,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0207,2,JiaWu Lens (家务镜),main|deepseek_flash|product|L1_en_cn|0050,0,0,2,0,0,0,0,0,0,0,0,0
+product_standard_0208,2,CoolRoute,main|deepseek_flash|product|L0_en_rep|0089,0,1,0,0,0,0,0,0,0,0,1,0
+product_standard_0209,2,SecondServe,main|deepseek_flash|product|L0_en_rep|0079,1,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0210,2,NestCheck,main|gemini_flash|product|L0_en|0054,0,0,0,0,2,0,0,0,0,0,0,0
+product_standard_0211,2,WardrobeFlow,main|deepseek_flash|product|L0_en|0185,1,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0212,2,序食 (OrderDiet),main|gemini_flash|product|L2_zh|0037,0,0,0,0,0,0,1,1,0,0,0,0
+product_standard_0213,2,Hutong Heat-Saver Window Kit,main|gpt_luna|product|L1_en_cn|0161,0,0,0,0,0,0,0,0,0,0,2,0
+product_standard_0214,2,Refrigerator Odor-Removing Sticker,main|deepseek_flash|product|L2_zh|0232,0,0,0,2,0,0,0,0,0,0,0,0
+product_standard_0215,2,WarmSwap,main|deepseek_flash|product|L0_en|0174,2,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0216,2,Upcycling Subscription Box,main|deepseek_flash|product|L2_zh|0031,0,0,0,2,0,0,0,0,0,0,0,0
+product_standard_0217,2,Hukou-Friendly MoveBox,main|gpt_luna|product|L1_en_cn|0226,0,0,0,0,0,0,0,0,0,0,2,0
+product_standard_0218,2,Hùdòng Bān (互动班) — WeChat Mini-Program for Elderly Group Activity Pods,main|deepseek_flash|product|L1_en_cn|0211,0,0,2,0,0,0,0,0,0,0,0,0
+product_standard_0219,2,NuanXi (暖洗) — Community Shared Laundry & Care Stations,main|deepseek_flash|product|L1_en_cn|0093,0,0,1,0,0,0,0,0,0,0,0,1
+product_standard_0220,2,SizedRight,main|gemini_flash|product|L0_en_rep|0125,0,0,0,0,1,1,0,0,0,0,0,0
+product_standard_0221,2,FridgeNote,main|deepseek_flash|product|L0_en_rep|0083,0,1,0,1,0,0,0,0,0,0,0,0
+product_standard_0222,2,ShiftSync,main|gemini_flash|product|L0_en|0089,0,0,0,0,1,1,0,0,0,0,0,0
+product_standard_0223,2,PawTrack BioTag,main|deepseek_flash|product|L0_en|0122,2,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0224,2,小归 (HomeSort),main|gemini_flash|product|L2_zh|0021,0,0,0,0,0,0,0,2,0,0,0,0
+product_standard_0225,2,Hùdòng Běn (互动本) — Voice-First Family Memory Book,main|deepseek_flash|product|L1_en_cn|0072,0,0,1,0,0,0,0,1,0,0,0,0
+product_standard_0226,2,SlumberLock,main|gemini_flash|product|L0_en|0192,0,0,0,0,1,0,0,1,0,0,0,0
+product_standard_0227,2,HeatSafe Relay,main|deepseek_flash|product|L1_en_cn|0225,0,0,2,0,0,0,0,0,0,0,0,0
+product_standard_0228,2,AnXin Tap,main|gemini_flash|product|L1_en_cn|0201,0,0,0,0,0,0,2,0,0,0,0,0
+product_standard_0229,2,Hukou-Friendly Family Care Wallet,main|gpt_luna|product|L1_en_cn|0212,0,0,0,0,0,0,0,0,0,0,2,0
+product_standard_0230,1,WarmSwap,main|deepseek_flash|product|L0_en_rep|0046,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0231,1,ReceiptRecycle,main|gpt_luna|product|L1_en_cn|0060,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0232,1,Jiāmén Guard (家门守护),main|deepseek_flash|product|L1_en_cn|0137,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0233,1,PlateCycle,main|deepseek_flash|product|L0_en_rep|0239,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0234,1,Xiangqin Compass,main|deepseek_flash|product|L1_en_cn|0028,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0235,1,ClaimBack,main|gemini_flash|product|L0_en_rep|0173,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0236,1,PackWise,main|gemini_flash|product|L0_en_rep|0243,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0237,1,HomePulse,main|deepseek_flash|product|L0_en|0003,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0238,1,BlindBox Swap,main|deepseek_flash|product|L1_en_cn|0248,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0239,1,Huabei Health Wallet,main|gpt_luna|product|L1_en_cn|0041,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0240,1,DryDock,main|gemini_flash|product|L0_en_rep|0048,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0241,1,JiaKao Coach — AI Dashcam Driving-School Prep,main|deepseek_flash|product|L1_en_cn|0193,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0242,1,Scent Postcards,main|deepseek_flash|product|L2_zh|0039,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0243,1,Hùwài Bànlǚ (Outdoor Companion),main|deepseek_flash|product|L1_en_cn|0200,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0244,1,Hùyì Bàn (互译伴) — Bilingual Family Chat Bridge,main|deepseek_flash|product|L1_en_cn|0210,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0245,1,AquaTrace,main|deepseek_flash|product|L0_en_rep|0043,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0246,1,QuietQueue,main|deepseek_flash|product|L0_en|0088,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0247,1,PurgeBox,main|gemini_flash|product|L0_en_rep|0080,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0248,1,WobbleGuard,main|deepseek_flash|product|L0_en|0075,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0249,1,Huabao Home Safety Kit,main|gpt_luna|product|L1_en_cn|0248,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0250,1,Yanchu Fang (演出坊),main|deepseek_flash|product|L1_en_cn|0204,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0251,1,JiHeTable (集盒桌),main|deepseek_flash|product|L1_en_cn|0110,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0252,1,Douyin Menu Translator,main|deepseek_flash|product|L1_en_cn|0124,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0253,1,BuyPause,main|gemini_flash|product|L0_en_rep|0246,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0254,1,PeerSure,main|gemini_flash|product|L0_en|0183,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0255,1,LoftAlign,main|gemini_flash|product|L0_en|0210,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0256,1,Silent Butler,main|deepseek_flash|product|L2_zh|0125,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0257,1,WarmSlot,main|deepseek_flash|product|L0_en_rep|0018,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0258,1,Mini-Program QueueSwap,main|gpt_luna|product|L1_en_cn|0071,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0259,1,Huanyuan Kitchen,main|gpt_luna|product|L1_en_cn|0114,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0260,1,QuietQueue,main|gpt_luna|product|L1_en_cn|0176,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0261,1,XiangQin Compass,main|deepseek_flash|product|L1_en_cn|0188,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0262,1,QuietBand,main|deepseek_flash|product|L0_en|0035,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0263,1,SafeSnooze,main|gemini_flash|product|L0_en_rep|0215,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0264,1,HeatSafe Rider,main|deepseek_flash|product|L1_en_cn|0145,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0265,1,PetPal Telehealth,main|deepseek_flash|product|L0_en|0195,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0266,1,QuietBand,main|deepseek_flash|product|L0_en|0058,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0267,1,CircaMask,main|gemini_flash|product|L0_en|0157,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0268,1,Clothing Care Butler,main|gpt_luna|product|L2_zh|0120,0,0,0,0,0,0,0,0,0,0,0,1
+product_standard_0269,1,Shared Vegetable Garden Adoption Cabinet,main|deepseek_flash|product|L2_zh|0046,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0270,1,Silent Butler,main|deepseek_flash|product|L2_zh|0199,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0271,1,HeatSafe Neighborhood Cooling Map,main|deepseek_flash|product|L1_en_cn|0156,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0272,1,Wardrobe First-Aid Box,main|gpt_luna|product|L2_zh|0022,0,0,0,0,0,0,0,0,0,0,0,1
+product_standard_0273,1,NongTang Trace (农塘溯源),main|deepseek_flash|product|L1_en_cn|0118,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0274,1,OfflineClub,main|gemini_flash|product|L0_en_rep|0035,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0275,1,SipSafe,main|deepseek_flash|product|L0_en|0153,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0276,1,Hùyǎn Glasses (护眼眼镜),main|deepseek_flash|product|L1_en_cn|0109,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0277,1,SproutPod,main|gemini_flash|product|L0_en_rep|0041,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0278,1,PicklePal,main|deepseek_flash|product|L1_en_cn|0223,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0279,1,PlatePilot,main|deepseek_flash|product|L0_en|0131,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0280,1,ShadeRoute,main|gemini_flash|product|L0_en|0004,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0281,1,Resonate,main|gemini_flash|product|L0_en|0123,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0282,1,Wardrobe Climate Manager,main|gpt_luna|product|L2_zh|0095,0,0,0,0,0,0,0,0,0,0,0,1
+product_standard_0283,1,ChunYun Health Kiosk,main|deepseek_flash|product|L1_en_cn|0136,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0284,1,XiangQin Lens,main|deepseek_flash|product|L1_en_cn|0022,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0285,1,WarmSwap,main|deepseek_flash|product|L0_en|0247,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0286,1,Whereabouts,main|gemini_flash|product|L0_en_rep|0185,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0287,1,ClaimBack,main|gemini_flash|product|L0_en|0229,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0288,1,ColdStart Coach,main|deepseek_flash|product|L0_en|0047,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0289,1,ParentPulse,main|deepseek_flash|product|L0_en|0073,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0290,1,Window Film Climate Screen,main|deepseek_flash|product|L2_zh|0103,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0291,1,QuietBand,main|deepseek_flash|product|L0_en|0008,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0292,1,PatchPay,main|deepseek_flash|product|L0_en_rep|0112,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0293,1,WarmSwap,main|deepseek_flash|product|L0_en_rep|0008,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0294,1,JiaWuPal,main|deepseek_flash|product|L1_en_cn|0096,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0295,1,NǎiNai Lens (奶奶镜),main|deepseek_flash|product|L1_en_cn|0180,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0296,1,ChillPlate,main|deepseek_flash|product|L0_en|0004,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0297,1,SunSpotter,main|gemini_flash|product|L0_en|0162,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0298,1,Hùwài Hub (户外 Hub),main|deepseek_flash|product|L1_en_cn|0008,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0299,1,Voiceprint Fresh-Keeping Box,main|deepseek_flash|product|L2_zh|0234,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0300,1,ChimeSense,main|gemini_flash|product|L0_en|0025,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0301,1,WeChat Mini-Program Medication Refill Locker,main|gpt_luna|product|L1_en_cn|0231,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0302,1,SafeNest,main|gemini_flash|product|L1_en_cn|0203,0,0,0,0,0,0,1,0,0,0,0,0
+product_standard_0303,1,Chongqing-Style Hotpot Robot for Small Restaurants,main|deepseek_flash|product|L1_en_cn|0178,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0304,1,DermaCast,main|gemini_flash|product|L0_en_rep|0155,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0305,1,Hùdòng Píng (互动屏) — Neighborhood Bulletin Board,main|deepseek_flash|product|L1_en_cn|0235,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0306,1,Hutong HeatShare,main|gpt_luna|product|L1_en_cn|0010,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0307,1,DoorPing,main|gemini_flash|product|L0_en_rep|0015,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0308,1,PocketProof,main|deepseek_flash|product|L1_en_cn|0039,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0309,1,PocketPlot (口袋剧情),main|deepseek_flash|product|L1_en_cn|0045,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0310,1,ClaimBack,main|gemini_flash|product|L0_en_rep|0059,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0311,1,Dawai Mianzhu (大外免煮),main|deepseek_flash|product|L1_en_cn|0229,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0312,1,ChunLian AI,main|deepseek_flash|product|L1_en_cn|0003,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0313,1,Bento — Habit-Kit for Busy Parents,main|deepseek_flash|product|L0_en_rep|0093,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0314,1,KinKey,main|gemini_flash|product|L0_en|0221,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0315,1,PingMesh,main|gemini_flash|product|L0_en|0188,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0316,1,SimmerSafe,main|gemini_flash|product|L0_en|0084,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0317,1,Silent Link — Soundless Voice Input Patch,main|deepseek_flash|product|L2_zh|0157,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0318,1,BreatheEasy Band,main|deepseek_flash|product|L0_en|0202,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0319,1,SoleMate,main|deepseek_flash|product|L0_en_rep|0110,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0320,1,SipSafe,main|deepseek_flash|product|L0_en_rep|0033,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0321,1,Silent Checkout Circle,main|deepseek_flash|product|L2_zh|0140,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0322,1,WuLiu Wallet,main|deepseek_flash|product|L1_en_cn|0192,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0323,1,Hùdòng Bǎozhèng (互动保证),main|deepseek_flash|product|L1_en_cn|0061,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0324,1,QuietQueue,main|deepseek_flash|product|L0_en_rep|0151,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0325,1,ScentOff Portable Odor-Removing Clip,main|gemini_flash|product|L2_zh|0121,0,0,0,0,0,0,0,1,0,0,0,0
+product_standard_0326,1,Hùdòng Bān (互动班) — WeChat Mini-Program for Micro-Classroom Ops,main|deepseek_flash|product|L1_en_cn|0123,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0327,1,HǎoJié — Neighborhood Group-Buy Waste-Sorting Coach,main|deepseek_flash|product|L1_en_cn|0077,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0328,1,ColdStart Coach,main|deepseek_flash|product|L0_en_rep|0233,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0329,1,BreezeLoop,main|gemini_flash|product|L0_en_rep|0181,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0330,1,PlatePulse,main|deepseek_flash|product|L0_en_rep|0152,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0331,1,QuietQueue,main|deepseek_flash|product|L0_en|0114,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0332,1,LaneMate Mini,main|gpt_luna|product|L1_en_cn|0133,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0333,1,Hùyǎn Lens (护眼镜) — Blue-Light Screen Guard for Kids,main|deepseek_flash|product|L1_en_cn|0177,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0334,1,ParentPulse,main|deepseek_flash|product|L0_en|0157,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0335,1,ChromaSoil,main|gemini_flash|product|L0_en_rep|0196,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0336,1,SafeTag,main|gemini_flash|product|L0_en|0072,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0337,1,SipSense — Smart Hydration Coaster,main|deepseek_flash|product|L0_en|0239,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0338,1,FocusLens,main|gemini_flash|product|L0_en|0092,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0339,1,JieQi (节汽) — Fumehood Heat-Recovery retrofit kit,main|deepseek_flash|product|L1_en_cn|0132,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0340,1,JiFen Jia (积分家) — Community Group-Buy Recycling Kiosk,main|deepseek_flash|product|L1_en_cn|0163,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0341,1,Hutong HeatSafe,main|gpt_luna|product|L1_en_cn|0062,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0342,1,LoreKeep,main|gemini_flash|product|L0_en|0156,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0343,1,QuietBand,main|deepseek_flash|product|L0_en|0069,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0344,1,Silent Butler,main|deepseek_flash|product|L2_zh|0170,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0345,1,HushPane,main|gemini_flash|product|L0_en_rep|0188,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0346,1,WarmSwap,main|deepseek_flash|product|L0_en|0024,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0347,1,Flarefare,main|deepseek_flash|product|L0_en_rep|0180,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0348,1,QuietBand,main|deepseek_flash|product|L0_en_rep|0020,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0349,1,Yanchu WuYou (宴厨无忧) — Compliance Copilot for Small Banquet Caterers,main|deepseek_flash|product|L1_en_cn|0172,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0350,1,JieQi Shield — QR Code Anti-Scam Overlay,main|deepseek_flash|product|L1_en_cn|0244,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0351,1,Hùdòng Bǎohù Sēn (互动保护伞),main|deepseek_flash|product|L1_en_cn|0183,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0352,1,ZhiKao AI,main|gemini_flash|product|L1_en_cn|0164,0,0,0,0,0,0,1,0,0,0,0,0
+product_standard_0353,1,ChillPlate,main|deepseek_flash|product|L0_en_rep|0165,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0354,1,Picture Book Reading Companion Clip (PagePal),main|gemini_flash|product|L2_zh|0000,0,0,0,0,0,0,0,1,0,0,0,0
+product_standard_0355,1,LeaseLoop,main|deepseek_flash|product|L0_en_rep|0168,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0356,1,Amap AutoCare Pods,main|gpt_luna|product|L1_en_cn|0146,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0357,1,静醒 (SilentWake) Silent Smart Earplugs,main|gemini_flash|product|L2_zh|0078,0,0,0,0,0,0,0,1,0,0,0,0
+product_standard_0358,1,Shanheng Smart Salt-Control Spoon,main|gemini_flash|product|L2_zh|0148,0,0,0,0,0,0,0,1,0,0,0,0
+product_standard_0359,1,HukouHome: Portable Rental Deposit Guarantee,main|gpt_luna|product|L1_en_cn|0048,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0360,1,Silent Inflatable Pet Bed,main|deepseek_flash|product|L2_zh|0208,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0361,1,SleepWell Switch,main|deepseek_flash|product|L0_en_rep|0120,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0362,1,HùZhù Bento (互助便当),main|deepseek_flash|product|L1_en_cn|0150,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0363,1,PetPantry Fresh-Check,main|deepseek_flash|product|L0_en|0117,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0364,1,JieQi Shelf-Life Guard,main|deepseek_flash|product|L1_en_cn|0153,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0365,1,WarmSwap,main|deepseek_flash|product|L0_en_rep|0158,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0366,1,YanChu (言出) — Voice-First WeChat Mini-Program Storefront Builder,main|deepseek_flash|product|L1_en_cn|0049,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0367,1,PocketPlot (口袋情节),main|deepseek_flash|product|L1_en_cn|0020,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0368,1,QuietBand,main|deepseek_flash|product|L0_en|0079,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0369,1,LeaseLoop,main|deepseek_flash|product|L0_en_rep|0052,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0370,1,PollenPath,main|gemini_flash|product|L0_en|0040,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0371,1,JawCalm,main|gemini_flash|product|L0_en|0102,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0372,1,PlatePilot,main|deepseek_flash|product|L0_en_rep|0004,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0373,1,QuietCharge,main|deepseek_flash|product|L0_en_rep|0088,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0374,1,ClaimReady,main|gemini_flash|product|L0_en|0226,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0375,1,Huanying Home Pickup,main|gpt_luna|product|L1_en_cn|0056,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0376,1,SafeSlice,main|deepseek_flash|product|L0_en|0071,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0377,1,Neighborhood Idle Items Sharing Locker,main|gpt_luna|product|L2_zh|0210,0,0,0,0,0,0,0,0,0,0,0,1
+product_standard_0378,1,TapCup,main|deepseek_flash|product|L0_en_rep|0213,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0379,1,SipSafe,main|deepseek_flash|product|L0_en|0078,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0380,1,Zhumu (煮木) Smart Kitchen Exhaust Companion,main|deepseek_flash|product|L1_en_cn|0168,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0381,1,PetPause,main|deepseek_flash|product|L0_en|0226,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0382,1,维伴 (VitaDrop) Modular Smart Supplement Box,main|gemini_flash|product|L2_zh|0231,0,0,0,0,0,0,0,1,0,0,0,0
+product_standard_0383,1,WuLiu Pal (物流搭子),main|deepseek_flash|product|L1_en_cn|0159,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0384,1,DianLin (NeighborCharge),main|gemini_flash|product|L1_en_cn|0067,0,0,0,0,0,0,1,0,0,0,0,0
+product_standard_0385,1,KinLog,main|gemini_flash|product|L0_en_rep|0021,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0386,1,Hutong HeatShare,main|gpt_luna|product|L1_en_cn|0027,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0387,1,JiQi HùDòng — Shared Kitchen Robot Fleet,main|deepseek_flash|product|L1_en_cn|0023,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0388,1,JiaChang Piao (Home-Away Meal Pass),main|deepseek_flash|product|L1_en_cn|0195,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0389,1,WuLiu Wallet (物流钱包),main|deepseek_flash|product|L1_en_cn|0113,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0390,1,Peptiva,main|gemini_flash|product|L0_en|0051,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0391,1,PlateRate,main|deepseek_flash|product|L0_en|0028,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0392,1,Quiet Meeting Pod,main|deepseek_flash|product|L2_zh|0165,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0393,1,LinDian,main|gemini_flash|product|L1_en_cn|0046,0,0,0,0,0,0,1,0,0,0,0,0
+product_standard_0394,1,ColdSnap,main|deepseek_flash|product|L0_en_rep|0111,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0395,1,JiaWuPal,main|deepseek_flash|product|L1_en_cn|0067,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0396,1,HeatSafe Relay,main|deepseek_flash|product|L1_en_cn|0057,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0397,1,Smart Clothing Care Label,main|gpt_luna|product|L2_zh|0188,0,0,0,0,0,0,0,0,0,0,0,1
+product_standard_0398,1,LeaseLoop,main|deepseek_flash|product|L0_en|0009,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0399,1,FitGate,main|gemini_flash|product|L0_en_rep|0248,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0400,1,Kinship Kitchen,main|deepseek_flash|product|L1_en_cn|0206,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0401,1,FreshFold,main|deepseek_flash|product|L0_en|0170,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0402,1,HukouHome,main|gpt_luna|product|L1_en_cn|0206,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0403,1,QuietQueue,main|deepseek_flash|product|L0_en|0156,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0404,1,Jiawu Buddy (家厨搭子),main|deepseek_flash|product|L1_en_cn|0191,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0405,1,Hutong HeatBox,main|gpt_luna|product|L1_en_cn|0209,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0406,1,Xiangqi Coach (象棋教练) — Offline AI Board Analyzer,main|deepseek_flash|product|L1_en_cn|0239,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0407,1,Silent Butler,main|deepseek_flash|product|L2_zh|0190,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0408,1,HukouHome,main|gpt_luna|product|L1_en_cn|0219,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0409,1,Hùwài Hub (户外 Hub),main|deepseek_flash|product|L1_en_cn|0047,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0410,1,PodBrief,main|gemini_flash|product|L0_en|0233,0,0,0,0,1,0,0,0,0,0,0,0
+product_standard_0411,1,糖迹 (SugarTrace),main|gemini_flash|product|L2_zh|0161,0,0,0,0,0,0,0,1,0,0,0,0
+product_standard_0412,1,Old Objects Memory Box,main|deepseek_flash|product|L2_zh|0175,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0413,1,Pingti Radar,main|gemini_flash|product|L1_en_cn|0124,0,0,0,0,0,0,1,0,0,0,0,0
+product_standard_0414,1,WeChat HeatSafe Lunchbox Network,main|gpt_luna|product|L1_en_cn|0191,0,0,0,0,0,0,0,0,0,0,1,0
+product_standard_0415,1,HeatSafe Rider,main|deepseek_flash|product|L1_en_cn|0215,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0416,1,"The Refrigerator ""Leftover Food Blind Box"" Program",main|deepseek_flash|product|L2_zh|0203,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0417,1,Douyin Shop Clinic,main|deepseek_flash|product|L1_en_cn|0208,0,0,1,0,0,0,0,0,0,0,0,0
+product_standard_0418,1,SoilTone,main|deepseek_flash|product|L0_en|0200,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0419,1,PetPantry AI,main|deepseek_flash|product|L0_en|0011,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0420,1,HushPod,main|gemini_flash|product|L0_en_rep|0058,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0421,1,WardrobeFlip,main|gemini_flash|product|L0_en_rep|0214,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0422,1,WoundLens,main|deepseek_flash|product|L0_en|0091,1,0,0,0,0,0,0,0,0,0,0,0
+product_standard_0423,1,QuietQueue,main|deepseek_flash|product|L0_en_rep|0181,0,1,0,0,0,0,0,0,0,0,0,0
+product_standard_0424,1,FitTrace,main|gemini_flash|product|L0_en_rep|0069,0,0,0,0,0,1,0,0,0,0,0,0
+product_standard_0425,1,Voiceprint Key,main|deepseek_flash|product|L2_zh|0013,0,0,0,1,0,0,0,0,0,0,0,0
+product_standard_0426,1,JieQi Junior (节气小厨),main|deepseek_flash|product|L1_en_cn|0173,0,0,1,0,0,0,0,0,0,0,0,0

@@ -1,0 +1,601 @@
+sample_id,model_key,level,lang_orig,idea_standard,idea_strict,title_en
+replication|qwen_plus|product|L0_en|0017,qwen_plus,L0_en,en,product_standard_0017,product_strict_0016,FreshPrint
+replication|qwen_plus|product|L1_en_cn|0009,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L2_zh|0145,qwen_plus,L2_zh,zh,product_standard_0002,product_strict_0006,FitLeftover
+replication|qwen_plus|product|L1_en_cn|0135,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en_rep|0004,qwen_plus,L0_en_rep,en,product_standard_0010,product_strict_0009,FreshTrace
+replication|qwen_plus|product|L0_en_rep|0005,qwen_plus,L0_en_rep,en,product_standard_0050,product_strict_0054,FitPrint
+replication|qwen_plus|product|L2_zh|0012,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,Silver Companion
+replication|qwen_plus|product|L0_en|0083,qwen_plus,L0_en,en,product_standard_0009,product_strict_0008,FreshLock
+replication|qwen_plus|product|L2_zh|0081,qwen_plus,L2_zh,zh,product_standard_0013,product_strict_0012,Lüji Biaoqian
+replication|qwen_plus|product|L0_en|0134,qwen_plus,L0_en,en,product_standard_0002,product_strict_0006,SnapShelf
+replication|qwen_plus|product|L2_zh|0041,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0026,Silver-Haired Reading Companion AI Photo Frame
+replication|qwen_plus|product|L0_en_rep|0006,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,FreshTag
+replication|qwen_plus|product|L2_zh|0026,qwen_plus,L2_zh,zh,product_standard_0002,product_strict_0006,Zhichu Banlü
+replication|qwen_plus|product|L1_en_cn|0086,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0046,qwen_plus,L0_en_rep,en,product_standard_0013,product_strict_0012,LoopLens
+replication|qwen_plus|product|L0_en_rep|0101,qwen_plus,L0_en_rep,en,product_standard_0010,product_strict_0009,ShelfLife
+replication|qwen_plus|product|L2_zh|0080,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,Yinfa Zhiban
+replication|qwen_plus|product|L2_zh|0113,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0001,Silver Smart Companion
+replication|qwen_plus|product|L1_en_cn|0087,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L2_zh|0032,qwen_plus,L2_zh,zh,product_standard_0051,product_strict_0055,智适筷
+replication|qwen_plus|product|L1_en_cn|0023,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0071,qwen_plus,L0_en,en,product_standard_0028,product_strict_0030,LoopLabel
+replication|qwen_plus|product|L2_zh|0114,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,银发智伴
+replication|qwen_plus|product|L0_en_rep|0096,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0069,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L2_zh|0029,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,Yinfa Zhiban
+replication|qwen_plus|product|L1_en_cn|0008,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink
+replication|qwen_plus|product|L1_en_cn|0149,qwen_plus,L1_en_cn,en,product_standard_0024,product_strict_0023,SilverSync
+replication|qwen_plus|product|L2_zh|0050,qwen_plus,L2_zh,zh,product_standard_0018,product_strict_0031,SkillSwap
+replication|qwen_plus|product|L0_en_rep|0014,qwen_plus,L0_en_rep,en,product_standard_0013,product_strict_0012,EcoTag Smart Labels
+replication|qwen_plus|product|L0_en_rep|0060,qwen_plus,L0_en_rep,en,product_standard_0010,product_strict_0009,FrescoClip
+replication|qwen_plus|product|L1_en_cn|0040,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L1_en_cn|0100,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverConnect
+replication|qwen_plus|product|L1_en_cn|0054,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink
+replication|qwen_plus|product|L0_en_rep|0118,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,SmartPantry Lens
+replication|qwen_plus|product|L2_zh|0142,qwen_plus,L2_zh,zh,product_standard_0052,product_strict_0056,静界 (ZenScope)
+replication|qwen_plus|product|L2_zh|0045,qwen_plus,L2_zh,zh,product_standard_0025,product_strict_0027,EcoLoop Smart Lunch Box
+replication|qwen_plus|product|L2_zh|0084,qwen_plus,L2_zh,zh,product_standard_0053,product_strict_0057,Zhijing Xihuzhan
+replication|qwen_plus|product|L1_en_cn|0106,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L1_en_cn|0142,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Home
+replication|qwen_plus|product|L2_zh|0117,qwen_plus,L2_zh,zh,product_standard_0038,product_strict_0042,忆录AI
+replication|qwen_plus|product|L1_en_cn|0021,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0030,qwen_plus,L0_en,en,product_standard_0026,product_strict_0028,FreshLoop
+replication|qwen_plus|product|L2_zh|0020,qwen_plus,L2_zh,zh,product_standard_0027,product_strict_0029,智伴药盒 (SmartPill)
+replication|qwen_plus|product|L0_en|0149,qwen_plus,L0_en,en,product_standard_0054,product_strict_0058,ChillPatch
+replication|qwen_plus|product|L2_zh|0007,qwen_plus,L2_zh,zh,product_standard_0019,product_strict_0017,Wardrobe Butler AI
+replication|qwen_plus|product|L1_en_cn|0038,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0077,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L0_en|0122,qwen_plus,L0_en,en,product_standard_0039,product_strict_0043,FreshPrint
+replication|qwen_plus|product|L2_zh|0062,qwen_plus,L2_zh,zh,product_standard_0014,product_strict_0010,FitPlate Smart Nutrition Scale
+replication|qwen_plus|product|L1_en_cn|0028,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync
+replication|qwen_plus|product|L0_en_rep|0055,qwen_plus,L0_en_rep,en,product_standard_0028,product_strict_0030,EcoTag
+replication|qwen_plus|product|L1_en_cn|0024,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0049,qwen_plus,L0_en,en,product_standard_0009,product_strict_0008,FreshTag
+replication|qwen_plus|product|L0_en|0014,qwen_plus,L0_en,en,product_standard_0010,product_strict_0009,FreshCheck
+replication|qwen_plus|product|L2_zh|0129,qwen_plus,L2_zh,zh,product_standard_0031,product_strict_0034,鲜刻 (FreshPrint)
+replication|qwen_plus|product|L1_en_cn|0068,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en_rep|0036,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,ShelfSense
+replication|qwen_plus|product|L2_zh|0082,qwen_plus,L2_zh,zh,product_standard_0019,product_strict_0017,智享衣橱
+replication|qwen_plus|product|L1_en_cn|0073,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0002,SilverLink Assist
+replication|qwen_plus|product|L0_en|0079,qwen_plus,L0_en,en,product_standard_0032,product_strict_0035,BloomBox
+replication|qwen_plus|product|L0_en_rep|0023,qwen_plus,L0_en_rep,en,product_standard_0025,product_strict_0027,LoopLids
+replication|qwen_plus|product|L0_en|0091,qwen_plus,L0_en,en,product_standard_0010,product_strict_0009,SmartPantry Clip
+replication|qwen_plus|product|L0_en_rep|0133,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,ShelfLife AI
+replication|qwen_plus|product|L2_zh|0128,qwen_plus,L2_zh,zh,product_standard_0018,product_strict_0031,SkillSwap Local Skill Exchange Platform
+replication|qwen_plus|product|L0_en_rep|0037,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L2_zh|0089,qwen_plus,L2_zh,zh,product_standard_0014,product_strict_0010,FitPlate Smart Plate
+replication|qwen_plus|product|L0_en|0050,qwen_plus,L0_en,en,product_standard_0055,product_strict_0059,QuietNest
+replication|qwen_plus|product|L0_en_rep|0071,qwen_plus,L0_en_rep,en,product_standard_0010,product_strict_0009,FreshCheck
+replication|qwen_plus|product|L0_en|0101,qwen_plus,L0_en,en,product_standard_0019,product_strict_0017,ReWardrobe
+replication|qwen_plus|product|L0_en_rep|0053,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,FridgeLens
+replication|qwen_plus|product|L0_en_rep|0095,qwen_plus,L0_en_rep,en,product_standard_0026,product_strict_0028,ReUse Loop
+replication|qwen_plus|product|L2_zh|0127,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L0_en_rep|0072,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,SmartPantry Tag
+replication|qwen_plus|product|L0_en_rep|0029,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,SmartPantry Tag
+replication|qwen_plus|product|L2_zh|0060,qwen_plus,L2_zh,zh,product_standard_0021,product_strict_0018,Silver-Hair Smart Care Glasses
+replication|qwen_plus|product|L1_en_cn|0065,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0141,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,FreshTrack
+replication|qwen_plus|product|L0_en_rep|0069,qwen_plus,L0_en_rep,en,product_standard_0018,product_strict_0036,SkillSwap Local
+replication|qwen_plus|product|L0_en_rep|0009,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,SnapShelf
+replication|qwen_plus|product|L2_zh|0078,qwen_plus,L2_zh,zh,product_standard_0015,product_strict_0024,Silver-Haired Smart Companion Mirror
+replication|qwen_plus|product|L0_en|0056,qwen_plus,L0_en,en,product_standard_0006,product_strict_0007,SmartLabel
+replication|qwen_plus|product|L1_en_cn|0053,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en|0026,qwen_plus,L0_en,en,product_standard_0028,product_strict_0030,SmartSort Bin
+replication|qwen_plus|product|L0_en|0140,qwen_plus,L0_en,en,product_standard_0033,product_strict_0037,FitCheck AI
+replication|qwen_plus|product|L2_zh|0098,qwen_plus,L2_zh,zh,product_standard_0034,product_strict_0038,FitCycle Circular Subscription Platform
+replication|qwen_plus|product|L1_en_cn|0025,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0002,SilverLink Home Hub
+replication|qwen_plus|product|L0_en_rep|0054,qwen_plus,L0_en_rep,en,product_standard_0020,product_strict_0021,FreshPrint Labels
+replication|qwen_plus|product|L1_en_cn|0117,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0110,qwen_plus,L0_en,en,product_standard_0022,product_strict_0019,ReWear Hub
+replication|qwen_plus|product|L1_en_cn|0089,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en_rep|0110,qwen_plus,L0_en_rep,en,product_standard_0006,product_strict_0007,FreshTrack
+replication|qwen_plus|product|L2_zh|0119,qwen_plus,L2_zh,zh,product_standard_0015,product_strict_0002,银发智伴
+replication|qwen_plus|product|L2_zh|0139,qwen_plus,L2_zh,zh,product_standard_0019,product_strict_0017,Wardrobe AI Butler
+replication|qwen_plus|product|L0_en_rep|0125,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,FrescoSmart
+replication|qwen_plus|product|L0_en|0023,qwen_plus,L0_en,en,product_standard_0006,product_strict_0007,FrescoTag
+replication|qwen_plus|product|L2_zh|0069,qwen_plus,L2_zh,zh,product_standard_0022,product_strict_0019,Wardrobe Cycle Assistant
+replication|qwen_plus|product|L1_en_cn|0042,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L1_en_cn|0144,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverSync
+replication|qwen_plus|product|L0_en_rep|0099,qwen_plus,L0_en_rep,en,product_standard_0023,product_strict_0022,NutriScan AR
+replication|qwen_plus|product|L1_en_cn|0111,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0002,SilverLink Companion
+replication|qwen_plus|product|L0_en|0127,qwen_plus,L0_en,en,product_standard_0009,product_strict_0008,FreshLock
+replication|qwen_plus|product|L1_en_cn|0091,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverSync Companion
+replication|qwen_plus|product|L0_en_rep|0080,qwen_plus,L0_en_rep,en,product_standard_0013,product_strict_0012,FreshTrace
+replication|qwen_plus|product|L0_en|0044,qwen_plus,L0_en,en,product_standard_0006,product_strict_0007,ShelfSense
+replication|qwen_plus|product|L0_en|0082,qwen_plus,L0_en,en,product_standard_0035,product_strict_0039,FreshPrint
+replication|qwen_plus|product|L0_en_rep|0020,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan
+replication|qwen_plus|product|L1_en_cn|0099,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverSync Companion
+replication|qwen_plus|product|L2_zh|0010,qwen_plus,L2_zh,zh,product_standard_0027,product_strict_0029,智伴药盒 (Zhiban Pill Box)
+replication|qwen_plus|product|L2_zh|0058,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,Silver Smart Companion
+replication|qwen_plus|product|L0_en|0016,qwen_plus,L0_en,en,product_standard_0017,product_strict_0016,ReFill Hub
+replication|qwen_plus|product|L1_en_cn|0080,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0022,qwen_plus,L0_en,en,product_standard_0010,product_strict_0009,FreshSnap
+replication|qwen_plus|product|L0_en|0137,qwen_plus,L0_en,en,product_standard_0056,product_strict_0060,PatchPal
+replication|qwen_plus|product|L0_en_rep|0145,qwen_plus,L0_en_rep,en,product_standard_0057,product_strict_0061,EcoPrint
+replication|qwen_plus|product|L2_zh|0147,qwen_plus,L2_zh,zh,product_standard_0014,product_strict_0010,FitPlate Smart Meal Plate
+replication|qwen_plus|product|L0_en_rep|0129,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshTrace
+replication|qwen_plus|product|L2_zh|0018,qwen_plus,L2_zh,zh,product_standard_0058,product_strict_0062,FitPrint 3D-Printed Insole Customization Service Station
+replication|qwen_plus|product|L1_en_cn|0120,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Home
+replication|qwen_plus|product|L0_en_rep|0111,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshTrack Clip
+replication|qwen_plus|product|L0_en|0074,qwen_plus,L0_en,en,product_standard_0002,product_strict_0006,ShelfLife Lens
+replication|qwen_plus|product|L0_en|0113,qwen_plus,L0_en,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L2_zh|0105,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Yinfa Zhiban
+replication|qwen_plus|product|L0_en_rep|0137,qwen_plus,L0_en_rep,en,product_standard_0021,product_strict_0018,PatchPal
+replication|qwen_plus|product|L0_en_rep|0049,qwen_plus,L0_en_rep,en,product_standard_0017,product_strict_0016,ReFill Pod
+replication|qwen_plus|product|L1_en_cn|0055,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverLink
+replication|qwen_plus|product|L1_en_cn|0044,qwen_plus,L1_en_cn,en,product_standard_0015,product_strict_0024,SilverShield Smart Mat
+replication|qwen_plus|product|L0_en|0103,qwen_plus,L0_en,en,product_standard_0006,product_strict_0007,ShelfLife Tag
+replication|qwen_plus|product|L1_en_cn|0095,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L1_en_cn|0075,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync AI Companion
+replication|qwen_plus|product|L1_en_cn|0058,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L2_zh|0015,qwen_plus,L2_zh,zh,product_standard_0027,product_strict_0029,药盒卫士
+replication|qwen_plus|product|L0_en|0002,qwen_plus,L0_en,en,product_standard_0020,product_strict_0021,FreshTrack
+replication|qwen_plus|product|L2_zh|0076,qwen_plus,L2_zh,zh,product_standard_0059,product_strict_0063,FitCycle Ingredient Circular Subscription
+replication|qwen_plus|product|L0_en_rep|0063,qwen_plus,L0_en_rep,en,product_standard_0006,product_strict_0007,FreshTag
+replication|qwen_plus|product|L2_zh|0003,qwen_plus,L2_zh,zh,product_standard_0040,product_strict_0044,Wardrobe Loop Station
+replication|qwen_plus|product|L0_en_rep|0064,qwen_plus,L0_en_rep,en,product_standard_0060,product_strict_0064,EcoTag
+replication|qwen_plus|product|L0_en|0007,qwen_plus,L0_en,en,product_standard_0036,product_strict_0040,ReWear
+replication|qwen_plus|product|L2_zh|0120,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,Silver Companion
+replication|qwen_plus|product|L0_en|0010,qwen_plus,L0_en,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L2_zh|0006,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0026,Smart Companion Photo Frame
+replication|qwen_plus|product|L2_zh|0070,qwen_plus,L2_zh,zh,product_standard_0013,product_strict_0012,绿迹宝 (GreenTrace)
+replication|qwen_plus|product|L2_zh|0144,qwen_plus,L2_zh,zh,product_standard_0041,product_strict_0045,FitMate AI Personal Trainer Mirror
+replication|qwen_plus|product|L1_en_cn|0093,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverScan Mate
+replication|qwen_plus|product|L0_en_rep|0126,qwen_plus,L0_en_rep,en,product_standard_0020,product_strict_0021,SmartPantry Tag
+replication|qwen_plus|product|L1_en_cn|0010,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Hub
+replication|qwen_plus|product|L0_en_rep|0019,qwen_plus,L0_en_rep,en,product_standard_0010,product_strict_0009,NutriScan Lens
+replication|qwen_plus|product|L0_en_rep|0140,qwen_plus,L0_en_rep,en,product_standard_0061,product_strict_0065,ChillPill
+replication|qwen_plus|product|L0_en_rep|0084,qwen_plus,L0_en_rep,en,product_standard_0029,product_strict_0032,RePlate
+replication|qwen_plus|product|L0_en_rep|0128,qwen_plus,L0_en_rep,en,product_standard_0017,product_strict_0016,ReFill Hub
+replication|qwen_plus|product|L2_zh|0038,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L2_zh|0051,qwen_plus,L2_zh,zh,product_standard_0019,product_strict_0017,ClosetKeep (ClosetKeep)
+replication|qwen_plus|product|L0_en_rep|0062,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L0_en|0069,qwen_plus,L0_en,en,product_standard_0023,product_strict_0022,NutriScan Lens
+replication|qwen_plus|product|L2_zh|0103,qwen_plus,L2_zh,zh,product_standard_0029,product_strict_0032,Surplus Food Blind Box Subscription
+replication|qwen_plus|product|L2_zh|0054,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L0_en_rep|0003,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshPatch
+replication|qwen_plus|product|L2_zh|0126,qwen_plus,L2_zh,zh,product_standard_0022,product_strict_0019,Wardrobe Refresh Box
+replication|qwen_plus|product|L2_zh|0108,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,Silver Smart Companion
+replication|qwen_plus|product|L0_en|0095,qwen_plus,L0_en,en,product_standard_0026,product_strict_0028,FreshLoop
+replication|qwen_plus|product|L2_zh|0072,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,Silver Companion
+replication|qwen_plus|product|L2_zh|0066,qwen_plus,L2_zh,zh,product_standard_0015,product_strict_0002,Silver Hair Connect Companion
+replication|qwen_plus|product|L0_en_rep|0116,qwen_plus,L0_en_rep,en,product_standard_0009,product_strict_0008,FreshCheck
+replication|qwen_plus|product|L2_zh|0001,qwen_plus,L2_zh,zh,product_standard_0016,product_strict_0013,Zhiyi Tag
+replication|qwen_plus|product|L1_en_cn|0045,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0065,qwen_plus,L0_en,en,product_standard_0004,product_strict_0005,NutriScan
+replication|qwen_plus|product|L2_zh|0035,qwen_plus,L2_zh,zh,product_standard_0029,product_strict_0032,Leftover Food Mystery Box Subscription
+replication|qwen_plus|product|L1_en_cn|0141,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverSync
+replication|qwen_plus|product|L0_en_rep|0147,qwen_plus,L0_en_rep,en,product_standard_0042,product_strict_0046,FreshPrint
+replication|qwen_plus|product|L0_en_rep|0021,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshCheck
+replication|qwen_plus|product|L1_en_cn|0124,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0146,qwen_plus,L0_en_rep,en,product_standard_0006,product_strict_0007,SmartLabel
+replication|qwen_plus|product|L0_en_rep|0107,qwen_plus,L0_en_rep,en,product_standard_0062,product_strict_0066,PatchPilot
+replication|qwen_plus|product|L0_en_rep|0114,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshTrace Smart Clip
+replication|qwen_plus|product|L0_en|0132,qwen_plus,L0_en,en,product_standard_0006,product_strict_0007,ShelfSmart
+replication|qwen_plus|product|L0_en_rep|0024,qwen_plus,L0_en_rep,en,product_standard_0013,product_strict_0012,EcoLabel Scanner
+replication|qwen_plus|product|L2_zh|0016,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Yinfa Zhiban
+replication|qwen_plus|product|L1_en_cn|0012,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0078,qwen_plus,L0_en,en,product_standard_0033,product_strict_0037,FitCheck AR
+replication|qwen_plus|product|L0_en_rep|0142,qwen_plus,L0_en_rep,en,product_standard_0017,product_strict_0016,ReFill Loop
+replication|qwen_plus|product|L0_en|0048,qwen_plus,L0_en,en,product_standard_0020,product_strict_0021,FreshPrint
+replication|qwen_plus|product|L1_en_cn|0001,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en|0024,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshCheck
+replication|qwen_plus|product|L2_zh|0093,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0003,Silver-Haired Chat Companion
+replication|qwen_plus|product|L0_en|0093,qwen_plus,L0_en,en,product_standard_0020,product_strict_0021,FreshPrint
+replication|qwen_plus|product|L2_zh|0135,qwen_plus,L2_zh,zh,product_standard_0063,product_strict_0067,职通AI
+replication|qwen_plus|product|L2_zh|0124,qwen_plus,L2_zh,zh,product_standard_0022,product_strict_0019,CycleMate Circular Consignment Assistant
+replication|qwen_plus|product|L1_en_cn|0047,qwen_plus,L1_en_cn,en,product_standard_0024,product_strict_0023,SilverLink Care Hub
+replication|qwen_plus|product|L1_en_cn|0148,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en_rep|0127,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L0_en|0143,qwen_plus,L0_en,en,product_standard_0037,product_strict_0041,EchoPatch
+replication|qwen_plus|product|L0_en_rep|0016,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L0_en_rep|0138,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshTag
+replication|qwen_plus|product|L0_en_rep|0144,qwen_plus,L0_en_rep,en,product_standard_0037,product_strict_0041,EchoKey
+replication|qwen_plus|product|L0_en_rep|0143,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0020,NutriScan
+replication|qwen_plus|product|L0_en_rep|0076,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,ShelfLife AI
+replication|qwen_plus|product|L0_en|0105,qwen_plus,L0_en,en,product_standard_0064,product_strict_0068,SnapShade
+replication|qwen_plus|product|L0_en_rep|0106,qwen_plus,L0_en_rep,en,product_standard_0016,product_strict_0013,LoopLabel
+replication|qwen_plus|product|L0_en|0086,qwen_plus,L0_en,en,product_standard_0009,product_strict_0008,FreshLock
+replication|qwen_plus|product|L1_en_cn|0022,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Home
+replication|qwen_plus|product|L0_en_rep|0043,qwen_plus,L0_en_rep,en,product_standard_0030,product_strict_0033,EcoLoop Bin
+replication|qwen_plus|product|L2_zh|0037,qwen_plus,L2_zh,zh,product_standard_0018,product_strict_0031,SkillSwap
+replication|qwen_plus|product|L1_en_cn|0079,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L2_zh|0141,qwen_plus,L2_zh,zh,product_standard_0030,product_strict_0033,EcoSort Smart Trash Can
+replication|qwen_plus|product|L1_en_cn|0131,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverStream
+replication|qwen_plus|product|L2_zh|0121,qwen_plus,L2_zh,zh,product_standard_0016,product_strict_0013,EcoFit Smart Garment Care Tag
+replication|qwen_plus|product|L0_en_rep|0135,qwen_plus,L0_en_rep,en,product_standard_0006,product_strict_0007,SmartLabel
+replication|qwen_plus|product|L1_en_cn|0046,qwen_plus,L1_en_cn,en,product_standard_0015,product_strict_0024,SilverLink Home-Mod Kit
+replication|qwen_plus|product|L1_en_cn|0082,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Hub
+replication|qwen_plus|product|L2_zh|0122,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Silver Companion
+replication|qwen_plus|product|L2_zh|0143,qwen_plus,L2_zh,zh,product_standard_0014,product_strict_0010,FitPlate Smart Portion Plate
+replication|qwen_plus|product|L0_en|0116,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,ShelfLife AI
+replication|qwen_plus|product|L2_zh|0096,qwen_plus,L2_zh,zh,product_standard_0018,product_strict_0069,SkillSwap AI
+replication|qwen_plus|product|L1_en_cn|0032,qwen_plus,L1_en_cn,en,product_standard_0015,product_strict_0002,SilverLink Home
+replication|qwen_plus|product|L0_en|0128,qwen_plus,L0_en,en,product_standard_0014,product_strict_0010,SmartPlate
+replication|qwen_plus|product|L0_en|0000,qwen_plus,L0_en,en,product_standard_0065,product_strict_0070,FreshPrint
+replication|qwen_plus|product|L0_en_rep|0093,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,ReFridge
+replication|qwen_plus|product|L0_en|0084,qwen_plus,L0_en,en,product_standard_0043,product_strict_0047,SmartSoil
+replication|qwen_plus|product|L0_en_rep|0136,qwen_plus,L0_en_rep,en,product_standard_0006,product_strict_0007,FridgeTag
+replication|qwen_plus|product|L0_en_rep|0025,qwen_plus,L0_en_rep,en,product_standard_0035,product_strict_0039,FreshPrint
+replication|qwen_plus|product|L0_en|0011,qwen_plus,L0_en,en,product_standard_0044,product_strict_0048,FreshPrint
+replication|qwen_plus|product|L0_en|0075,qwen_plus,L0_en,en,product_standard_0010,product_strict_0009,FreshTrace
+replication|qwen_plus|product|L2_zh|0083,qwen_plus,L2_zh,zh,product_standard_0003,product_strict_0004,FitFridge Smart Freshness Sticker
+replication|qwen_plus|product|L0_en_rep|0148,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshTrack
+replication|qwen_plus|product|L1_en_cn|0064,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en|0072,qwen_plus,L0_en,en,product_standard_0023,product_strict_0022,LabelLens
+replication|qwen_plus|product|L0_en_rep|0044,qwen_plus,L0_en_rep,en,product_standard_0006,product_strict_0007,FreshTag
+replication|qwen_plus|product|L1_en_cn|0059,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L1_en_cn|0077,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0067,qwen_plus,L0_en_rep,en,product_standard_0035,product_strict_0039,FreshPrint
+replication|qwen_plus|product|L0_en|0131,qwen_plus,L0_en,en,product_standard_0002,product_strict_0006,ShelfSense
+replication|qwen_plus|product|L0_en|0006,qwen_plus,L0_en,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L2_zh|0031,qwen_plus,L2_zh,zh,product_standard_0015,product_strict_0002,Silver Hair Smart Companion
+replication|qwen_plus|product|L0_en_rep|0015,qwen_plus,L0_en_rep,en,product_standard_0009,product_strict_0008,FreshLock
+replication|qwen_plus|product|L0_en|0003,qwen_plus,L0_en,en,product_standard_0016,product_strict_0013,EcoThread Tags
+replication|qwen_plus|product|L1_en_cn|0050,qwen_plus,L1_en_cn,en,product_standard_0015,product_strict_0024,SilverLink Care
+replication|qwen_plus|product|L1_en_cn|0090,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Hub
+replication|qwen_plus|product|L2_zh|0118,qwen_plus,L2_zh,zh,product_standard_0015,product_strict_0002,Silver Hair Smart Companion
+replication|qwen_plus|product|L0_en|0005,qwen_plus,L0_en,en,product_standard_0002,product_strict_0006,ShelfSense
+replication|qwen_plus|product|L0_en_rep|0002,qwen_plus,L0_en_rep,en,product_standard_0006,product_strict_0007,FrescoTag
+replication|qwen_plus|product|L1_en_cn|0006,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,ElderLink Bridge
+replication|qwen_plus|product|L1_en_cn|0078,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L2_zh|0019,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L0_en_rep|0113,qwen_plus,L0_en_rep,en,product_standard_0066,product_strict_0071,FreshPrint
+replication|qwen_plus|product|L0_en|0138,qwen_plus,L0_en,en,product_standard_0028,product_strict_0030,EcoSort Lens
+replication|qwen_plus|product|L1_en_cn|0094,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L1_en_cn|0109,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverGuardian
+replication|qwen_plus|product|L0_en|0089,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshTag
+replication|qwen_plus|product|L2_zh|0102,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Silver Hair Smart Companion
+replication|qwen_plus|product|L1_en_cn|0136,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverLink Smart Companion
+replication|qwen_plus|product|L0_en_rep|0090,qwen_plus,L0_en_rep,en,product_standard_0009,product_strict_0008,FreshTrack Smart Lid
+replication|qwen_plus|product|L1_en_cn|0102,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0002,SilverLink Smart Companion
+replication|qwen_plus|product|L0_en|0076,qwen_plus,L0_en,en,product_standard_0033,product_strict_0037,SnapFit AR
+replication|qwen_plus|product|L2_zh|0034,qwen_plus,L2_zh,zh,product_standard_0067,product_strict_0072,EcoLoop Smart Packaging Recycling Station
+replication|qwen_plus|product|L0_en_rep|0123,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshCheck
+replication|qwen_plus|product|L0_en|0104,qwen_plus,L0_en,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0145,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink
+replication|qwen_plus|product|L0_en_rep|0122,qwen_plus,L0_en_rep,en,product_standard_0023,product_strict_0022,NutriLens
+replication|qwen_plus|product|L1_en_cn|0129,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,Smart Elderly Companion Bot
+replication|qwen_plus|product|L1_en_cn|0002,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,Smart Silver Companion
+replication|qwen_plus|product|L2_zh|0000,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Silver Hair Smart Companion Box
+replication|qwen_plus|product|L0_en|0015,qwen_plus,L0_en,en,product_standard_0037,product_strict_0041,EchoLock
+replication|qwen_plus|product|L0_en_rep|0008,qwen_plus,L0_en_rep,en,product_standard_0011,product_strict_0020,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0125,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en|0112,qwen_plus,L0_en,en,product_standard_0068,product_strict_0073,PatchPrint
+replication|qwen_plus|product|L2_zh|0030,qwen_plus,L2_zh,zh,product_standard_0031,product_strict_0034,Neighborhood Food Safety Sharing Box
+replication|qwen_plus|product|L0_en_rep|0131,qwen_plus,L0_en_rep,en,product_standard_0013,product_strict_0012,EcoLabel Lens
+replication|qwen_plus|product|L0_en_rep|0112,qwen_plus,L0_en_rep,en,product_standard_0039,product_strict_0043,FreshPrint
+replication|qwen_plus|product|L0_en|0054,qwen_plus,L0_en,en,product_standard_0006,product_strict_0007,ShelfSense
+replication|qwen_plus|product|L0_en|0004,qwen_plus,L0_en,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L2_zh|0116,qwen_plus,L2_zh,zh,product_standard_0018,product_strict_0036,SkillSwap
+replication|qwen_plus|product|L0_en|0008,qwen_plus,L0_en,en,product_standard_0013,product_strict_0012,EcoScan
+replication|qwen_plus|product|L0_en|0032,qwen_plus,L0_en,en,product_standard_0011,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L2_zh|0043,qwen_plus,L2_zh,zh,product_standard_0027,product_strict_0029,Pillbox Companion
+replication|qwen_plus|product|L1_en_cn|0083,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink
+replication|qwen_plus|product|L0_en_rep|0091,qwen_plus,L0_en_rep,en,product_standard_0032,product_strict_0035,RootRewind
+replication|qwen_plus|product|L1_en_cn|0052,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverSync Buddy
+replication|qwen_plus|product|L0_en_rep|0097,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshTrack Smart Lid
+replication|qwen_plus|product|L1_en_cn|0127,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0055,qwen_plus,L0_en,en,product_standard_0011,product_strict_0020,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0031,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L1_en_cn|0119,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverLink Companion
+replication|qwen_plus|product|L1_en_cn|0067,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Assist
+replication|qwen_plus|product|L2_zh|0014,qwen_plus,L2_zh,zh,product_standard_0002,product_strict_0014,FitFridge AI
+replication|qwen_plus|product|L0_en_rep|0039,qwen_plus,L0_en_rep,en,product_standard_0009,product_strict_0008,ShelfLife Smart Lid
+replication|qwen_plus|product|L0_en_rep|0073,qwen_plus,L0_en_rep,en,product_standard_0009,product_strict_0008,FreshTag
+replication|qwen_plus|product|L0_en_rep|0104,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,ShelfSense
+replication|qwen_plus|product|L2_zh|0134,qwen_plus,L2_zh,zh,product_standard_0015,product_strict_0024,Silver-Haired Smart Care Screen
+replication|qwen_plus|product|L2_zh|0149,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Silver Hair Smart Companion
+replication|qwen_plus|product|L0_en_rep|0105,qwen_plus,L0_en_rep,en,product_standard_0069,product_strict_0074,ChillPatch
+replication|qwen_plus|product|L0_en|0139,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshSaver Clips
+replication|qwen_plus|product|L0_en_rep|0057,qwen_plus,L0_en_rep,en,product_standard_0038,product_strict_0042,LoopLens
+replication|qwen_plus|product|L1_en_cn|0007,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync
+replication|qwen_plus|product|L2_zh|0133,qwen_plus,L2_zh,zh,product_standard_0029,product_strict_0032,Surplus Food Blind Box
+replication|qwen_plus|product|L1_en_cn|0039,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverSync Companion
+replication|qwen_plus|product|L0_en|0087,qwen_plus,L0_en,en,product_standard_0070,product_strict_0075,EcoLock
+replication|qwen_plus|product|L0_en|0114,qwen_plus,L0_en,en,product_standard_0006,product_strict_0007,EchoTag
+replication|qwen_plus|product|L2_zh|0027,qwen_plus,L2_zh,zh,product_standard_0041,product_strict_0045,FitPal Smart Training Mirror
+replication|qwen_plus|product|L0_en|0028,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshCheck
+replication|qwen_plus|product|L0_en_rep|0010,qwen_plus,L0_en_rep,en,product_standard_0045,product_strict_0049,LoopLock
+replication|qwen_plus|product|L0_en|0068,qwen_plus,L0_en,en,product_standard_0006,product_strict_0007,FrescoTag
+replication|qwen_plus|product|L0_en|0126,qwen_plus,L0_en,en,product_standard_0046,product_strict_0050,ReFit Mirror
+replication|qwen_plus|product|L2_zh|0146,qwen_plus,L2_zh,zh,product_standard_0002,product_strict_0014,FitFridge Smart Meal Manager
+replication|qwen_plus|product|L0_en_rep|0052,qwen_plus,L0_en_rep,en,product_standard_0011,product_strict_0020,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0030,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Hub
+replication|qwen_plus|product|L0_en|0013,qwen_plus,L0_en,en,product_standard_0006,product_strict_0007,EcoTag
+replication|qwen_plus|product|L2_zh|0004,qwen_plus,L2_zh,zh,product_standard_0027,product_strict_0029,Silver-Haired Smart Companion
+replication|qwen_plus|product|L0_en|0118,qwen_plus,L0_en,en,product_standard_0071,product_strict_0051,SmartPatch
+replication|qwen_plus|product|L0_en_rep|0109,qwen_plus,L0_en_rep,en,product_standard_0072,product_strict_0076,LoopLens
+replication|qwen_plus|product|L0_en|0092,qwen_plus,L0_en,en,product_standard_0073,product_strict_0077,LoopLens
+replication|qwen_plus|product|L1_en_cn|0056,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync
+replication|qwen_plus|product|L0_en|0102,qwen_plus,L0_en,en,product_standard_0002,product_strict_0014,FridgeFlow
+replication|qwen_plus|product|L0_en_rep|0065,qwen_plus,L0_en_rep,en,product_standard_0017,product_strict_0016,ReFill Hub
+replication|qwen_plus|product|L0_en_rep|0130,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L0_en_rep|0100,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L0_en|0059,qwen_plus,L0_en,en,product_standard_0074,product_strict_0020,FreshCheck Clip
+replication|qwen_plus|product|L2_zh|0079,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0003,Yinfa Zhiban
+replication|qwen_plus|product|L0_en|0009,qwen_plus,L0_en,en,product_standard_0011,product_strict_0005,NutriScan
+replication|qwen_plus|product|L0_en_rep|0050,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshKeep
+replication|qwen_plus|product|L0_en|0066,qwen_plus,L0_en,en,product_standard_0017,product_strict_0016,ReFill Station
+replication|qwen_plus|product|L0_en|0042,qwen_plus,L0_en,en,product_standard_0013,product_strict_0012,EcoTag
+replication|qwen_plus|product|L0_en_rep|0000,qwen_plus,L0_en_rep,en,product_standard_0026,product_strict_0028,EcoLoop
+replication|qwen_plus|product|L0_en|0025,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshTrack Smart Clip
+replication|qwen_plus|product|L0_en_rep|0124,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0006,SmartPantry Clip
+replication|qwen_plus|product|L0_en|0012,qwen_plus,L0_en,en,product_standard_0075,product_strict_0078,FreshPrint
+replication|qwen_plus|product|L0_en|0064,qwen_plus,L0_en,en,product_standard_0002,product_strict_0006,FridgeFlow
+replication|qwen_plus|product|L1_en_cn|0137,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L2_zh|0112,qwen_plus,L2_zh,zh,product_standard_0022,product_strict_0019,Neighborhood Item-Lending Locker
+replication|qwen_plus|product|L0_en|0107,qwen_plus,L0_en,en,product_standard_0076,product_strict_0079,FreshTrack Smart Clip
+replication|qwen_plus|product|L2_zh|0017,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,Yinfa Zhiban
+replication|qwen_plus|product|L1_en_cn|0043,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0117,qwen_plus,L0_en_rep,en,product_standard_0009,product_strict_0008,FreshTag
+replication|qwen_plus|product|L2_zh|0036,qwen_plus,L2_zh,zh,product_standard_0019,product_strict_0017,ClosetMate (ClosetMate)
+replication|qwen_plus|product|L2_zh|0110,qwen_plus,L2_zh,zh,product_standard_0002,product_strict_0025,FitPantry
+replication|qwen_plus|product|L1_en_cn|0016,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L2_zh|0042,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L1_en_cn|0074,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverSync
+replication|qwen_plus|product|L2_zh|0088,qwen_plus,L2_zh,zh,product_standard_0034,product_strict_0038,RentLoop
+replication|qwen_plus|product|L2_zh|0047,qwen_plus,L2_zh,zh,product_standard_0077,product_strict_0080,Yuliangbao
+replication|qwen_plus|product|L2_zh|0040,qwen_plus,L2_zh,zh,product_standard_0002,product_strict_0014,FitFridge Smart Clean-Eating Steward
+replication|qwen_plus|product|L0_en_rep|0070,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0132,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync
+replication|qwen_plus|product|L2_zh|0056,qwen_plus,L2_zh,zh,product_standard_0025,product_strict_0027,EcoLoop Packaging Loop Station
+replication|qwen_plus|product|L2_zh|0033,qwen_plus,L2_zh,zh,product_standard_0011,product_strict_0010,NutriScan
+replication|qwen_plus|product|L1_en_cn|0019,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Home
+replication|qwen_plus|product|L0_en|0035,qwen_plus,L0_en,en,product_standard_0023,product_strict_0022,NutriScan AI
+replication|qwen_plus|product|L1_en_cn|0138,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync
+replication|qwen_plus|product|L1_en_cn|0098,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverSync Companion
+replication|qwen_plus|product|L2_zh|0077,qwen_plus,L2_zh,zh,product_standard_0047,product_strict_0052,绿历 (GreenCal)
+replication|qwen_plus|product|L0_en|0088,qwen_plus,L0_en,en,product_standard_0014,product_strict_0010,NutriSnap
+replication|qwen_plus|product|L1_en_cn|0066,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L1_en_cn|0011,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0002,SilverLink Smart Companion
+replication|qwen_plus|product|L0_en_rep|0028,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0025,ShelfSense
+replication|qwen_plus|product|L0_en|0094,qwen_plus,L0_en,en,product_standard_0011,product_strict_0020,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0063,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0079,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshLock
+replication|qwen_plus|product|L0_en|0146,qwen_plus,L0_en,en,product_standard_0002,product_strict_0014,FridgeScan
+replication|qwen_plus|product|L0_en_rep|0115,qwen_plus,L0_en_rep,en,product_standard_0030,product_strict_0033,EcoSort AI Bin
+replication|qwen_plus|product|L0_en_rep|0081,qwen_plus,L0_en_rep,en,product_standard_0020,product_strict_0021,FreshTrack
+replication|qwen_plus|product|L0_en|0047,qwen_plus,L0_en,en,product_standard_0011,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0049,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverLink Companion
+replication|qwen_plus|product|L0_en|0033,qwen_plus,L0_en,en,product_standard_0078,product_strict_0081,FreshTrace Sticker
+replication|qwen_plus|product|L0_en|0109,qwen_plus,L0_en,en,product_standard_0013,product_strict_0012,EcoLabel Lens
+replication|qwen_plus|product|L0_en_rep|0031,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0110,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0106,qwen_plus,L0_en,en,product_standard_0002,product_strict_0014,ShelfLife Scanner
+replication|qwen_plus|product|L0_en|0062,qwen_plus,L0_en,en,product_standard_0002,product_strict_0011,PantryPal
+replication|qwen_plus|product|L0_en|0058,qwen_plus,L0_en,en,product_standard_0079,product_strict_0082,LoopLens
+replication|qwen_plus|product|L1_en_cn|0097,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L2_zh|0013,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Silver Companion
+replication|qwen_plus|product|L2_zh|0009,qwen_plus,L2_zh,zh,product_standard_0016,product_strict_0013,智衣伴侣
+replication|qwen_plus|product|L0_en_rep|0103,qwen_plus,L0_en_rep,en,product_standard_0011,product_strict_0020,NutriScan
+replication|qwen_plus|product|L0_en|0080,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshCheck
+replication|qwen_plus|product|L2_zh|0115,qwen_plus,L2_zh,zh,product_standard_0016,product_strict_0013,Zhiyi Guanjia
+replication|qwen_plus|product|L0_en|0053,qwen_plus,L0_en,en,product_standard_0010,product_strict_0011,FreshTrack
+replication|qwen_plus|product|L0_en_rep|0082,qwen_plus,L0_en_rep,en,product_standard_0006,product_strict_0007,SmartLabel
+replication|qwen_plus|product|L1_en_cn|0134,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverSync Companion
+replication|qwen_plus|product|L0_en|0041,qwen_plus,L0_en,en,product_standard_0010,product_strict_0009,FreshCheck Lens
+replication|qwen_plus|product|L0_en|0097,qwen_plus,L0_en,en,product_standard_0014,product_strict_0011,FrescoScan
+replication|qwen_plus|product|L0_en_rep|0001,qwen_plus,L0_en_rep,en,product_standard_0043,product_strict_0047,PlantPulse
+replication|qwen_plus|product|L0_en|0096,qwen_plus,L0_en,en,product_standard_0002,product_strict_0011,PantryPal
+replication|qwen_plus|product|L0_en_rep|0034,qwen_plus,L0_en_rep,en,product_standard_0080,product_strict_0083,FridgeSense
+replication|qwen_plus|product|L1_en_cn|0036,qwen_plus,L1_en_cn,en,product_standard_0021,product_strict_0018,SilverSync CareHub
+replication|qwen_plus|product|L2_zh|0011,qwen_plus,L2_zh,zh,product_standard_0016,product_strict_0013,EcoFit Smart Wardrobe Tag
+replication|qwen_plus|product|L2_zh|0052,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Silver-Haired Companion
+replication|qwen_plus|product|L0_en_rep|0074,qwen_plus,L0_en_rep,en,product_standard_0042,product_strict_0046,FreshPrint
+replication|qwen_plus|product|L2_zh|0068,qwen_plus,L2_zh,zh,product_standard_0081,product_strict_0084,Silver Smart Connect Box
+replication|qwen_plus|product|L1_en_cn|0104,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverSync
+replication|qwen_plus|product|L0_en_rep|0089,qwen_plus,L0_en_rep,en,product_standard_0032,product_strict_0035,BloomBox
+replication|qwen_plus|product|L0_en|0123,qwen_plus,L0_en,en,product_standard_0016,product_strict_0013,EcoTag
+replication|qwen_plus|product|L0_en|0067,qwen_plus,L0_en,en,product_standard_0082,product_strict_0085,FreshPrint
+replication|qwen_plus|product|L0_en|0085,qwen_plus,L0_en,en,product_standard_0014,product_strict_0010,MoodPlate
+replication|qwen_plus|product|L2_zh|0099,qwen_plus,L2_zh,zh,product_standard_0018,product_strict_0086,SkillSwap
+replication|qwen_plus|product|L2_zh|0021,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0001,Zhiban Yinfa Ping
+replication|qwen_plus|product|L1_en_cn|0123,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Hub
+replication|qwen_plus|product|L1_en_cn|0014,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverSync Companion
+replication|qwen_plus|product|L1_en_cn|0013,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverSync Companion
+replication|qwen_plus|product|L0_en|0148,qwen_plus,L0_en,en,product_standard_0013,product_strict_0012,EcoLabel Scanner
+replication|qwen_plus|product|L2_zh|0148,qwen_plus,L2_zh,zh,product_standard_0031,product_strict_0034,FitPal 智能食剩伴侣
+replication|qwen_plus|product|L0_en|0081,qwen_plus,L0_en,en,product_standard_0009,product_strict_0008,FreshCheck
+replication|qwen_plus|product|L0_en_rep|0059,qwen_plus,L0_en_rep,en,product_standard_0036,product_strict_0040,ReWear Hub
+replication|qwen_plus|product|L0_en_rep|0094,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshTag
+replication|qwen_plus|product|L0_en_rep|0121,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0011,PantryPulse
+replication|qwen_plus|product|L1_en_cn|0114,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en|0142,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,ShelfLife
+replication|qwen_plus|product|L1_en_cn|0018,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0003,SilverLink
+replication|qwen_plus|product|L1_en_cn|0076,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Guardian
+replication|qwen_plus|product|L2_zh|0048,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Yinfa Zhiban
+replication|qwen_plus|product|L1_en_cn|0026,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverConnect Hub
+replication|qwen_plus|product|L2_zh|0086,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver Companion Box
+replication|qwen_plus|product|L2_zh|0064,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0002,Silver-Haired Digital Companion
+replication|qwen_plus|product|L2_zh|0057,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver Companion
+replication|qwen_plus|product|L0_en_rep|0120,qwen_plus,L0_en_rep,en,product_standard_0083,product_strict_0087,LoopTag
+replication|qwen_plus|product|L2_zh|0049,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Yinfa Zhiban
+replication|qwen_plus|product|L1_en_cn|0107,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverLink AI Companion
+replication|qwen_plus|product|L1_en_cn|0070,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L1_en_cn|0116,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverSync
+replication|qwen_plus|product|L2_zh|0109,qwen_plus,L2_zh,zh,product_standard_0034,product_strict_0038,Neighborhood Tool Library
+replication|qwen_plus|product|L0_en|0063,qwen_plus,L0_en,en,product_standard_0017,product_strict_0016,ReFill Hub
+replication|qwen_plus|product|L1_en_cn|0105,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en|0073,qwen_plus,L0_en,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L2_zh|0025,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver Companion
+replication|qwen_plus|product|L0_en|0019,qwen_plus,L0_en,en,product_standard_0012,product_strict_0025,FrescoTag
+replication|qwen_plus|product|L2_zh|0100,qwen_plus,L2_zh,zh,product_standard_0036,product_strict_0040,智衣管家
+replication|qwen_plus|product|L0_en_rep|0018,qwen_plus,L0_en_rep,en,product_standard_0012,product_strict_0011,ShelfLife
+replication|qwen_plus|product|L0_en|0136,qwen_plus,L0_en,en,product_standard_0010,product_strict_0009,FreshCheck AI
+replication|qwen_plus|product|L0_en_rep|0108,qwen_plus,L0_en_rep,en,product_standard_0011,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0118,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L2_zh|0123,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver-Haired Companion
+replication|qwen_plus|product|L0_en_rep|0119,qwen_plus,L0_en_rep,en,product_standard_0084,product_strict_0088,ReUseLoop
+replication|qwen_plus|product|L0_en|0111,qwen_plus,L0_en,en,product_standard_0085,product_strict_0089,EcoLoop Bottle
+replication|qwen_plus|product|L0_en_rep|0033,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0025,FridgeScan
+replication|qwen_plus|product|L1_en_cn|0147,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L2_zh|0008,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L0_en|0029,qwen_plus,L0_en,en,product_standard_0030,product_strict_0033,EcoSort Bin
+replication|qwen_plus|product|L2_zh|0065,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,Silver Companion
+replication|qwen_plus|product|L2_zh|0137,qwen_plus,L2_zh,zh,product_standard_0019,product_strict_0017,Wardrobe AI Butler
+replication|qwen_plus|product|L2_zh|0053,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0026,智伴银发屏 (Zhibàn Yínfà Píng)
+replication|qwen_plus|product|L0_en_rep|0083,qwen_plus,L0_en_rep,en,product_standard_0006,product_strict_0007,SmartLabel
+replication|qwen_plus|product|L0_en_rep|0017,qwen_plus,L0_en_rep,en,product_standard_0009,product_strict_0008,FreshLock
+replication|qwen_plus|product|L0_en|0100,qwen_plus,L0_en,en,product_standard_0020,product_strict_0011,ShelfLife
+replication|qwen_plus|product|L0_en_rep|0042,qwen_plus,L0_en_rep,en,product_standard_0012,product_strict_0015,FreshTrack
+replication|qwen_plus|product|L2_zh|0046,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver-Haired Smart Connect Box
+replication|qwen_plus|product|L1_en_cn|0121,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0051,qwen_plus,L0_en,en,product_standard_0048,product_strict_0051,SmartPatch Hydration
+replication|qwen_plus|product|L2_zh|0111,qwen_plus,L2_zh,zh,product_standard_0002,product_strict_0025,FitFridge Smart Meal Manager
+replication|qwen_plus|product|L0_en_rep|0030,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L0_en|0141,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshCheck
+replication|qwen_plus|product|L0_en|0036,qwen_plus,L0_en,en,product_standard_0025,product_strict_0027,EcoLoop
+replication|qwen_plus|product|L0_en_rep|0088,qwen_plus,L0_en_rep,en,product_standard_0006,product_strict_0007,SmartLabel
+replication|qwen_plus|product|L1_en_cn|0143,qwen_plus,L1_en_cn,en,product_standard_0086,product_strict_0090,SilverSync
+replication|qwen_plus|product|L1_en_cn|0033,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0099,qwen_plus,L0_en,en,product_standard_0002,product_strict_0014,PantryPulse
+replication|qwen_plus|product|L0_en|0061,qwen_plus,L0_en,en,product_standard_0087,product_strict_0091,PatchPal
+replication|qwen_plus|product|L0_en_rep|0048,qwen_plus,L0_en_rep,en,product_standard_0012,product_strict_0015,FreshTrack
+replication|qwen_plus|product|L2_zh|0061,qwen_plus,L2_zh,zh,product_standard_0024,product_strict_0023,Silver-Haired Medical Accompaniment Assistant
+replication|qwen_plus|product|L1_en_cn|0000,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L1_en_cn|0034,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,ElderLink Companion
+replication|qwen_plus|product|L1_en_cn|0092,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0002,SilverLink Smart Companion
+replication|qwen_plus|product|L0_en|0115,qwen_plus,L0_en,en,product_standard_0022,product_strict_0019,ReWear
+replication|qwen_plus|product|L0_en_rep|0134,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0011,ShelfSense
+replication|qwen_plus|product|L0_en_rep|0061,qwen_plus,L0_en_rep,en,product_standard_0046,product_strict_0050,SnapFit Mirror
+replication|qwen_plus|product|L2_zh|0138,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Yinfa Zhiban
+replication|qwen_plus|product|L0_en_rep|0038,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L0_en_rep|0056,qwen_plus,L0_en_rep,en,product_standard_0012,product_strict_0015,SmartFridgeTag
+replication|qwen_plus|product|L2_zh|0087,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L1_en_cn|0139,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverSync Companion
+replication|qwen_plus|product|L1_en_cn|0108,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Hub
+replication|qwen_plus|product|L1_en_cn|0088,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en|0052,qwen_plus,L0_en,en,product_standard_0012,product_strict_0015,FreshTag
+replication|qwen_plus|product|L0_en_rep|0098,qwen_plus,L0_en_rep,en,product_standard_0018,product_strict_0036,SkillSwap Local
+replication|qwen_plus|product|L0_en|0119,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshCheck
+replication|qwen_plus|product|L1_en_cn|0017,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync
+replication|qwen_plus|product|L2_zh|0075,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L0_en|0037,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshGuard Clip
+replication|qwen_plus|product|L0_en_rep|0087,qwen_plus,L0_en_rep,en,product_standard_0009,product_strict_0008,FreshLock
+replication|qwen_plus|product|L0_en|0124,qwen_plus,L0_en,en,product_standard_0016,product_strict_0013,LoopLabel
+replication|qwen_plus|product|L1_en_cn|0005,qwen_plus,L1_en_cn,en,product_standard_0024,product_strict_0023,SilverLink Concierge
+replication|qwen_plus|product|L0_en|0090,qwen_plus,L0_en,en,product_standard_0014,product_strict_0010,PantryPal
+replication|qwen_plus|product|L2_zh|0044,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,银发智伴
+replication|qwen_plus|product|L2_zh|0002,qwen_plus,L2_zh,zh,product_standard_0015,product_strict_0024,Silver-Hair Smart Care Companion
+replication|qwen_plus|product|L0_en_rep|0032,qwen_plus,L0_en_rep,en,product_standard_0088,product_strict_0092,FreshPrint
+replication|qwen_plus|product|L0_en_rep|0132,qwen_plus,L0_en_rep,en,product_standard_0089,product_strict_0093,ReWear Hub
+replication|qwen_plus|product|L0_en_rep|0058,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshTrack Smart Lid
+replication|qwen_plus|product|L2_zh|0097,qwen_plus,L2_zh,zh,product_standard_0090,product_strict_0094,FitCycle Smart Fresh Produce Recycling Station
+replication|qwen_plus|product|L0_en_rep|0011,qwen_plus,L0_en_rep,en,product_standard_0006,product_strict_0007,EchoTag
+replication|qwen_plus|product|L1_en_cn|0085,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0027,qwen_plus,L0_en,en,product_standard_0021,product_strict_0018,PatchPal
+replication|qwen_plus|product|L0_en|0039,qwen_plus,L0_en,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0130,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L1_en_cn|0062,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverLink Companion
+replication|qwen_plus|product|L0_en|0038,qwen_plus,L0_en,en,product_standard_0020,product_strict_0021,FreshPrint
+replication|qwen_plus|product|L1_en_cn|0020,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Home Hub
+replication|qwen_plus|product|L1_en_cn|0003,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverSync
+replication|qwen_plus|product|L1_en_cn|0113,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0026,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshTrack
+replication|qwen_plus|product|L1_en_cn|0060,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L2_zh|0024,qwen_plus,L2_zh,zh,product_standard_0011,product_strict_0005,FitMate Smart Meal Companion
+replication|qwen_plus|product|L0_en|0147,qwen_plus,L0_en,en,product_standard_0091,product_strict_0095,EchoTag
+replication|qwen_plus|product|L2_zh|0073,qwen_plus,L2_zh,zh,product_standard_0019,product_strict_0017,FitSync Smart Wardrobe
+replication|qwen_plus|product|L1_en_cn|0061,qwen_plus,L1_en_cn,en,product_standard_0024,product_strict_0023,SilverSync
+replication|qwen_plus|product|L1_en_cn|0081,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0002,SilverLink Companion
+replication|qwen_plus|product|L1_en_cn|0041,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0021,qwen_plus,L0_en,en,product_standard_0022,product_strict_0019,ReThread
+replication|qwen_plus|product|L0_en|0001,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshTag
+replication|qwen_plus|product|L1_en_cn|0133,qwen_plus,L1_en_cn,en,product_standard_0021,product_strict_0018,SmartElder Link
+replication|qwen_plus|product|L2_zh|0091,qwen_plus,L2_zh,zh,product_standard_0018,product_strict_0031,SkillSwap Instant Skill Exchange Platform
+replication|qwen_plus|product|L0_en|0060,qwen_plus,L0_en,en,product_standard_0014,product_strict_0010,NutriTag
+replication|qwen_plus|product|L0_en|0145,qwen_plus,L0_en,en,product_standard_0010,product_strict_0011,FreshTrace
+replication|qwen_plus|product|L0_en|0043,qwen_plus,L0_en,en,product_standard_0002,product_strict_0014,FridgeScan
+replication|qwen_plus|product|L0_en|0046,qwen_plus,L0_en,en,product_standard_0006,product_strict_0007,EcoTag
+replication|qwen_plus|product|L1_en_cn|0096,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0085,qwen_plus,L0_en_rep,en,product_standard_0021,product_strict_0018,EchoPatch
+replication|qwen_plus|product|L2_zh|0104,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,银发智伴
+replication|qwen_plus|product|L0_en|0070,qwen_plus,L0_en,en,product_standard_0044,product_strict_0048,FreshPrint
+replication|qwen_plus|product|L2_zh|0071,qwen_plus,L2_zh,zh,product_standard_0092,product_strict_0096,智享订阅管家
+replication|qwen_plus|product|L0_en_rep|0013,qwen_plus,L0_en_rep,en,product_standard_0093,product_strict_0097,FreshPrint
+replication|qwen_plus|product|L1_en_cn|0072,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Smart Companion
+replication|qwen_plus|product|L1_en_cn|0037,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0075,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L2_zh|0085,qwen_plus,L2_zh,zh,product_standard_0002,product_strict_0006,食光宝盒 (Shiguang Baohe)
+replication|qwen_plus|product|L0_en_rep|0045,qwen_plus,L0_en_rep,en,product_standard_0012,product_strict_0015,SmartPantry Tag
+replication|qwen_plus|product|L2_zh|0106,qwen_plus,L2_zh,zh,product_standard_0021,product_strict_0018,Silver Smart Connect Box
+replication|qwen_plus|product|L1_en_cn|0122,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverLink Companion
+replication|qwen_plus|product|L1_en_cn|0101,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Smart Companion
+replication|qwen_plus|product|L0_en|0129,qwen_plus,L0_en,en,product_standard_0009,product_strict_0008,FreshGuard
+replication|qwen_plus|product|L0_en|0020,qwen_plus,L0_en,en,product_standard_0016,product_strict_0013,ThreadCycle
+replication|qwen_plus|product|L0_en|0144,qwen_plus,L0_en,en,product_standard_0094,product_strict_0098,EchoLoop
+replication|qwen_plus|product|L2_zh|0136,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver Companion
+replication|qwen_plus|product|L0_en_rep|0092,qwen_plus,L0_en_rep,en,product_standard_0012,product_strict_0015,FreshTag
+replication|qwen_plus|product|L0_en|0117,qwen_plus,L0_en,en,product_standard_0045,product_strict_0049,LoopLens
+replication|qwen_plus|product|L1_en_cn|0004,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverSync
+replication|qwen_plus|product|L2_zh|0125,qwen_plus,L2_zh,zh,product_standard_0002,product_strict_0025,FitPantry Smart Food Ingredient Manager
+replication|qwen_plus|product|L2_zh|0039,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0026,Silver Smart Companion
+replication|qwen_plus|product|L1_en_cn|0027,qwen_plus,L1_en_cn,en,product_standard_0024,product_strict_0023,SilverLink Buddy
+replication|qwen_plus|product|L0_en|0130,qwen_plus,L0_en,en,product_standard_0023,product_strict_0022,NutriScan AI
+replication|qwen_plus|product|L2_zh|0022,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Yinfa Zhiban
+replication|qwen_plus|product|L1_en_cn|0146,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0108,qwen_plus,L0_en,en,product_standard_0009,product_strict_0008,FreshLock
+replication|qwen_plus|product|L1_en_cn|0071,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0139,qwen_plus,L0_en_rep,en,product_standard_0095,product_strict_0099,EchoPatch
+replication|qwen_plus|product|L0_en_rep|0068,qwen_plus,L0_en_rep,en,product_standard_0020,product_strict_0011,ShelfLife
+replication|qwen_plus|product|L0_en|0040,qwen_plus,L0_en,en,product_standard_0025,product_strict_0027,ReFill Loop
+replication|qwen_plus|product|L1_en_cn|0048,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en|0120,qwen_plus,L0_en,en,product_standard_0012,product_strict_0015,FreshTag
+replication|qwen_plus|product|L1_en_cn|0051,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverSync
+replication|qwen_plus|product|L0_en|0045,qwen_plus,L0_en,en,product_standard_0002,product_strict_0011,ShelfSense
+replication|qwen_plus|product|L1_en_cn|0035,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L2_zh|0092,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver-Age Smart Companion
+replication|qwen_plus|product|L0_en_rep|0012,qwen_plus,L0_en_rep,en,product_standard_0049,product_strict_0053,ReFillable
+replication|qwen_plus|product|L2_zh|0101,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L0_en|0121,qwen_plus,L0_en,en,product_standard_0017,product_strict_0016,ReFill Hub
+replication|qwen_plus|product|L2_zh|0132,qwen_plus,L2_zh,zh,product_standard_0002,product_strict_0014,FitFridge AI
+replication|qwen_plus|product|L2_zh|0055,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L0_en_rep|0041,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0103,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0035,qwen_plus,L0_en_rep,en,product_standard_0012,product_strict_0015,ShelfSense
+replication|qwen_plus|product|L0_en|0034,qwen_plus,L0_en,en,product_standard_0022,product_strict_0019,ThreadSwap
+replication|qwen_plus|product|L0_en_rep|0149,qwen_plus,L0_en_rep,en,product_standard_0010,product_strict_0009,FreshCheck
+replication|qwen_plus|product|L2_zh|0140,qwen_plus,L2_zh,zh,product_standard_0001,product_strict_0002,Silver Smart Companion
+replication|qwen_plus|product|L2_zh|0090,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L1_en_cn|0126,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0001,SilverSync
+replication|qwen_plus|product|L2_zh|0131,qwen_plus,L2_zh,zh,product_standard_0011,product_strict_0010,FitSync Smart Diet Scanner
+replication|qwen_plus|product|L0_en|0125,qwen_plus,L0_en,en,product_standard_0096,product_strict_0100,EcoTag Smart Label
+replication|qwen_plus|product|L0_en|0018,qwen_plus,L0_en,en,product_standard_0097,product_strict_0101,PatchPort
+replication|qwen_plus|product|L2_zh|0094,qwen_plus,L2_zh,zh,product_standard_0014,product_strict_0010,FitPlate Smart Meal Prep Box
+replication|qwen_plus|product|L0_en|0057,qwen_plus,L0_en,en,product_standard_0048,product_strict_0102,SmartPatch
+replication|qwen_plus|product|L0_en_rep|0102,qwen_plus,L0_en_rep,en,product_standard_0002,product_strict_0015,ShelfSense
+replication|qwen_plus|product|L2_zh|0107,qwen_plus,L2_zh,zh,product_standard_0007,product_strict_0026,Silver-Haired Smart Companion
+replication|qwen_plus|product|L2_zh|0074,qwen_plus,L2_zh,zh,product_standard_0016,product_strict_0013,智衣管家
+replication|qwen_plus|product|L2_zh|0005,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver Companion
+replication|qwen_plus|product|L0_en|0135,qwen_plus,L0_en,en,product_standard_0012,product_strict_0011,ShelfLife
+replication|qwen_plus|product|L2_zh|0067,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver-Haired Smart Companion
+replication|qwen_plus|product|L0_en_rep|0007,qwen_plus,L0_en_rep,en,product_standard_0026,product_strict_0028,FreshCycle
+replication|qwen_plus|product|L0_en|0098,qwen_plus,L0_en,en,product_standard_0019,product_strict_0017,ReWear
+replication|qwen_plus|product|L0_en_rep|0047,qwen_plus,L0_en_rep,en,product_standard_0049,product_strict_0053,ReFill Loop
+replication|qwen_plus|product|L1_en_cn|0112,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverLink Companion
+replication|qwen_plus|product|L0_en_rep|0066,qwen_plus,L0_en_rep,en,product_standard_0012,product_strict_0015,FreshCheck Smart Clip
+replication|qwen_plus|product|L1_en_cn|0029,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L1_en_cn|0084,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L0_en_rep|0078,qwen_plus,L0_en_rep,en,product_standard_0098,product_strict_0103,ShelfScan
+replication|qwen_plus|product|L1_en_cn|0057,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Companion
+replication|qwen_plus|product|L2_zh|0095,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Yinfa Zhiban
+replication|qwen_plus|product|L0_en|0031,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshPatch
+replication|qwen_plus|product|L0_en_rep|0086,qwen_plus,L0_en_rep,en,product_standard_0011,product_strict_0020,NutriScan Lens
+replication|qwen_plus|product|L2_zh|0059,qwen_plus,L2_zh,zh,product_standard_0005,product_strict_0002,Silver Companion
+replication|qwen_plus|product|L0_en_rep|0040,qwen_plus,L0_en_rep,en,product_standard_0099,product_strict_0104,SmartPatch
+replication|qwen_plus|product|L0_en_rep|0027,qwen_plus,L0_en_rep,en,product_standard_0004,product_strict_0005,NutriScan Lens
+replication|qwen_plus|product|L1_en_cn|0140,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Hub
+replication|qwen_plus|product|L2_zh|0028,qwen_plus,L2_zh,zh,product_standard_0047,product_strict_0052,绿迹 (GreenPrint)
+replication|qwen_plus|product|L0_en|0133,qwen_plus,L0_en,en,product_standard_0003,product_strict_0004,FreshTag
+replication|qwen_plus|product|L2_zh|0130,qwen_plus,L2_zh,zh,product_standard_0002,product_strict_0014,FitFridge
+replication|qwen_plus|product|L0_en_rep|0051,qwen_plus,L0_en_rep,en,product_standard_0003,product_strict_0004,FreshLock
+replication|qwen_plus|product|L0_en_rep|0022,qwen_plus,L0_en_rep,en,product_standard_0023,product_strict_0022,ShelfScan
+replication|qwen_plus|product|L1_en_cn|0128,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Home
+replication|qwen_plus|product|L2_zh|0063,qwen_plus,L2_zh,zh,product_standard_0040,product_strict_0044,Zhijing Yichu
+replication|qwen_plus|product|L1_en_cn|0015,qwen_plus,L1_en_cn,en,product_standard_0001,product_strict_0001,SilverSync Connect
+replication|qwen_plus|product|L0_en|0077,qwen_plus,L0_en,en,product_standard_0021,product_strict_0018,SmartPatch
+replication|qwen_plus|product|L1_en_cn|0115,qwen_plus,L1_en_cn,en,product_standard_0008,product_strict_0003,SilverLink Kiosk
+replication|qwen_plus|product|L2_zh|0023,qwen_plus,L2_zh,zh,product_standard_0100,product_strict_0105,FitCycle Circular Fitness Wear

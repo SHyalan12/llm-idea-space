@@ -1,0 +1,19 @@
+idea_id,canonical_title,size,n_models,models,levels,zh_origin_share,value_mean,valuable,x,y,nearest_idea,nearest_cosine,n[qwen_plus|L0_en],n[qwen_plus|L0_en_rep],n[qwen_plus|L1_en_cn],n[qwen_plus|L2_zh],pi[qwen_plus|L0_en],pi[qwen_plus|L0_en_rep],pi[qwen_plus|L1_en_cn],pi[qwen_plus|L2_zh]
+science_standard_0001,Cognitive Symbiosis,126,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.175,3.804,0,-0.2442,-0.0029,science_standard_0005,0.978,43,61,0,22,0.2867,0.4067,0.0,0.1447
+science_standard_0003,AI-Mediated Calligraphy Co-Creation,68,1,qwen_plus,L1_en_cn,0.0,3.443,0,0.4432,0.0476,science_standard_0004,0.9982,0,0,68,0,0.0,0.0,0.4443,0.0
+science_standard_0004,Harmony in Co-Creation,56,1,qwen_plus,L1_en_cn,0.0,3.43,0,0.4374,0.0619,science_standard_0003,0.9982,0,0,56,0,0.0,0.0,0.3659,0.0
+science_standard_0005,Co-Creative Cognitive Scaffolding,50,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.14,3.708,0,-0.2851,-0.0015,science_standard_0001,0.978,24,19,0,7,0.16,0.1267,0.0,0.046
+science_standard_0006,The Co-Creative Catalyst,48,1,qwen_plus,L0_en+L0_en_rep+L1_en_cn+L2_zh,0.104,3.852,0,-0.3066,-0.017,science_standard_0001,0.9775,23,19,1,5,0.1533,0.1267,0.0065,0.0329
+science_standard_0007,Co-Creative Flow Dynamics,38,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.079,3.576,0,-0.2156,0.0959,science_standard_0009,0.9257,17,18,0,3,0.1133,0.12,0.0,0.0197
+science_standard_0009,The Boundaries of Creative Emergence under AI Collaboration,16,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.438,3.735,0,-0.3093,0.0438,science_standard_0006,0.9676,7,2,0,7,0.0467,0.0133,0.0,0.046
+science_standard_0011,Cognitive Symbiosis: The Impact of AI on the Neural Mechanisms of Divergent Thinking,146,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.712,3.583,0,-0.3251,0.0222,science_standard_0001,0.9745,23,19,0,104,0.1533,0.1267,0.0,0.6841
+science_standard_0012,Symbiotic Shanshui,10,1,qwen_plus,L1_en_cn,0.0,3.404,0,0.4457,0.1014,science_standard_0004,0.9466,0,0,10,0,0.0,0.0,0.0653,0.0
+science_standard_0013,AI-Assisted Classical Chinese Poetry,9,1,qwen_plus,L1_en_cn,0.0,3.858,0,0.4031,-0.3952,science_standard_0019,0.8246,0,0,9,0,0.0,0.0,0.0588,0.0
+science_standard_0014,Cognitive Friction in Co-Creation,7,1,qwen_plus,L0_en+L0_en_rep,0.0,3.904,0,-0.2079,0.0686,science_standard_0009,0.9218,3,4,0,0,0.02,0.0267,0.0,0.0
+science_standard_0015,The Co-Creative Spark,7,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.143,3.904,0,-0.2616,-0.067,science_standard_0016,0.9744,2,4,0,1,0.0133,0.0267,0.0,0.0066
+science_standard_0016,The Co-Creative Catalyst,6,1,qwen_plus,L0_en+L0_en_rep,0.0,3.986,0,-0.3067,-0.0779,science_standard_0015,0.9744,4,2,0,0,0.0267,0.0133,0.0,0.0
+science_standard_0018,The Echo Chamber Effect,4,1,qwen_plus,L0_en+L0_en_rep,0.0,4.184,1,-0.0822,-0.2944,science_standard_0001,0.8799,2,2,0,0,0.0133,0.0133,0.0,0.0
+science_standard_0019,AI-Assisted Chuangyi,4,1,qwen_plus,L1_en_cn,0.0,3.843,0,0.3115,-0.0819,science_standard_0004,0.9347,0,0,4,0,0.0,0.0,0.0261,0.0
+science_standard_0020,The Muse Paradox,3,1,qwen_plus,L0_en+L2_zh,0.333,3.192,0,-0.0694,0.1732,science_standard_0001,0.8851,2,0,0,1,0.0133,0.0,0.0,0.0066
+science_standard_0021,Harmony in Co-Creation,1,1,qwen_plus,L1_en_cn,0.0,3.413,0,0.2061,0.1947,science_standard_0019,0.784,0,0,1,0,0.0,0.0,0.0065,0.0
+science_standard_0022,Co-Creating with Classical Chinese Aesthetics,1,1,qwen_plus,L1_en_cn,0.0,3.986,0,0.3669,0.1284,science_standard_0012,0.8382,0,0,1,0,0.0,0.0,0.0065,0.0

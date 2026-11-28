@@ -1,0 +1,23 @@
+# secrets — the OpenRouter key lives only in .env
+.env
+.env.*
+!.env.example
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+
+# scratch, packaging, archives
+data/processed/_staging/
+_to_delete/
+release-assets/
+*.zip
+
+# large intermediate files (about 115 MB) — distributed as the release asset
+# llm-idea-space-data-v1.0.zip (see README "Repository layout"); regenerable from data/raw/
+data/processed/*_ideas.jsonl
+!data/processed/pilot_ideas.jsonl
+data/processed/*_pairs_v3.jsonl
+data/processed/*_emb.npy
+data/processed/main_values_*.jsonl

@@ -1,0 +1,7 @@
+idea_id,count,pi_hat,rank,q_detect,valuable,pi_within_valuable,x,y
+product_standard_0001,139,0.556,1,1.0,0,,-0.0369,0.4849
+product_standard_0003,52,0.208,2,1.0,0,,-0.0468,0.4844
+product_standard_0004,41,0.164,3,1.0,0,,-0.0581,0.4894
+product_standard_0012,14,0.056,4,0.999999446651707,0,,-0.0771,0.5104
+product_standard_0002,2,0.008,5,0.8657488425885607,0,,-0.1064,0.4794
+product_standard_0010,2,0.008,6,0.8657488425885607,0,,-0.1018,0.5242

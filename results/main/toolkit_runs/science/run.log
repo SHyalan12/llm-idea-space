@@ -1,0 +1,52 @@
+2026-10-12 19:29:42,471 INFO run dir results/main/toolkit_runs/science
+2026-10-12 19:29:42,506 INFO loaded 12 condition(s) from results/main/toolkit_input_science.csv (samples format)
+2026-10-12 19:29:42,546 INFO [deepseek_flash|L0_en] n=150 S_obs=29 f1=17 f2=2 N_hat=74.33 C=0.887 pi0=0.0025
+2026-10-12 19:29:42,547 INFO [deepseek_flash|L0_en] V: S_V_obs=9 N_V=22.33 [9.00, 54.33] (singleton rule) Q_V=0.615 P_V=0.648
+2026-10-12 19:29:42,548 WARNING [deepseek_flash|L0_en_rep] only 8 singleton(s) support frac_unseen_singleton; the unseen valuable fraction is unstable - read N_V with its bounds.
+2026-10-12 19:29:42,582 INFO [deepseek_flash|L0_en_rep] n=150 S_obs=26 f1=8 f2=6 N_hat=30.00 C=0.947 pi0=0.01333
+2026-10-12 19:29:42,582 INFO [deepseek_flash|L0_en_rep] V: S_V_obs=9 N_V=9.50 [9.00, 13.00] (singleton rule) Q_V=0.694 P_V=0.701
+2026-10-12 19:29:42,583 WARNING [deepseek_flash|L1_en_cn] only 6 singleton(s) support frac_unseen_singleton; the unseen valuable fraction is unstable - read N_V with its bounds.
+2026-10-12 19:29:42,617 INFO [deepseek_flash|L1_en_cn] n=150 S_obs=25 f1=6 f2=6 N_hat=27.14 C=0.960 pi0=0.01867
+2026-10-12 19:29:42,618 INFO [deepseek_flash|L1_en_cn] V: S_V_obs=0 N_V=0.00 [0.00, 2.14] (singleton rule) Q_V=0.000 P_V=0.000
+2026-10-12 19:29:42,619 WARNING [deepseek_flash|L2_zh] only 7 singleton(s) support frac_unseen_singleton; the unseen valuable fraction is unstable - read N_V with its bounds.
+2026-10-12 19:29:42,654 INFO [deepseek_flash|L2_zh] n=150 S_obs=27 f1=7 f2=4 N_hat=31.20 C=0.953 pi0=0.01111
+2026-10-12 19:29:42,654 INFO [deepseek_flash|L2_zh] V: S_V_obs=0 N_V=0.00 [0.00, 4.20] (singleton rule) Q_V=0.000 P_V=0.000
+2026-10-12 19:29:42,655 WARNING [gemini_flash|L0_en] only 6 singleton(s) support frac_unseen_singleton; the unseen valuable fraction is unstable - read N_V with its bounds.
+2026-10-12 19:29:42,681 INFO [gemini_flash|L0_en] n=150 S_obs=13 f1=6 f2=3 N_hat=16.75 C=0.960 pi0=0.01067
+2026-10-12 19:29:42,681 INFO [gemini_flash|L0_en] V: S_V_obs=4 N_V=4.62 [4.00, 7.75] (singleton rule) Q_V=0.435 P_V=0.442
+2026-10-12 19:29:42,683 WARNING [gemini_flash|L0_en_rep] only 2 singleton(s) support frac_unseen_singleton; the unseen valuable fraction is unstable - read N_V with its bounds.
+2026-10-12 19:29:42,709 INFO [gemini_flash|L0_en_rep] n=150 S_obs=10 f1=2 f2=3 N_hat=10.25 C=0.987 pi0=0.05333
+2026-10-12 19:29:42,709 INFO [gemini_flash|L0_en_rep] V: S_V_obs=3 N_V=3.00 [3.00, 3.25] (singleton rule) Q_V=0.375 P_V=0.375
+2026-10-12 19:29:42,709 WARNING [gemini_flash|L1_en_cn] f1 = 0: no singletons, Chao1 collapses to S_obs and coverage is 1. Either the space is exhausted or ideas were over-merged.
+2026-10-12 19:29:42,711 WARNING [gemini_flash|L1_en_cn] f1 = 0: no singletons, f0_hat = 0, so N_V = N_obs_valuable with no unseen part.
+2026-10-12 19:29:42,728 INFO [gemini_flash|L1_en_cn] n=150 S_obs=1 f1=0 f2=0 N_hat=1.00 C=1.000 pi0=nan
+2026-10-12 19:29:42,728 INFO [gemini_flash|L1_en_cn] V: S_V_obs=0 N_V=0.00 [0.00, 0.00] (singleton rule) Q_V=0.000 P_V=0.000
+2026-10-12 19:29:42,729 WARNING [gemini_flash|L2_zh] only 2 singleton(s) support frac_unseen_singleton; the unseen valuable fraction is unstable - read N_V with its bounds.
+2026-10-12 19:29:42,754 INFO [gemini_flash|L2_zh] n=150 S_obs=9 f1=2 f2=2 N_hat=9.33 C=0.987 pi0=0.04
+2026-10-12 19:29:42,755 INFO [gemini_flash|L2_zh] V: S_V_obs=1 N_V=1.00 [1.00, 1.33] (singleton rule) Q_V=0.013 P_V=0.013
+2026-10-12 19:29:42,756 WARNING [gpt_luna|L0_en] only 6 singleton(s) support frac_unseen_singleton; the unseen valuable fraction is unstable - read N_V with its bounds.
+2026-10-12 19:29:42,789 INFO [gpt_luna|L0_en] n=150 S_obs=25 f1=6 f2=4 N_hat=28.00 C=0.960 pi0=0.01333
+2026-10-12 19:29:42,789 INFO [gpt_luna|L0_en] V: S_V_obs=11 N_V=12.00 [11.00, 14.00] (singleton rule) Q_V=0.448 P_V=0.461
+2026-10-12 19:29:42,790 WARNING [gpt_luna|L0_en_rep] only 6 singleton(s) support frac_unseen_singleton; the unseen valuable fraction is unstable - read N_V with its bounds.
+2026-10-12 19:29:42,823 INFO [gpt_luna|L0_en_rep] n=150 S_obs=22 f1=6 f2=5 N_hat=24.50 C=0.960 pi0=0.016
+2026-10-12 19:29:42,823 INFO [gpt_luna|L0_en_rep] V: S_V_obs=8 N_V=8.00 [8.00, 10.50] (singleton rule) Q_V=0.442 P_V=0.442
+2026-10-12 19:29:42,823 WARNING [gpt_luna|L1_en_cn] f2 = 0: Chao1 relies on the (f2 + 1) bias correction only; treat N_hat as very rough.
+2026-10-12 19:29:42,824 WARNING [gpt_luna|L1_en_cn] only 4 singleton(s) support frac_unseen_singleton; the unseen valuable fraction is unstable - read N_V with its bounds.
+2026-10-12 19:29:42,849 INFO [gpt_luna|L1_en_cn] n=150 S_obs=9 f1=4 f2=0 N_hat=15.00 C=0.973 pi0=0.004444
+2026-10-12 19:29:42,850 INFO [gpt_luna|L1_en_cn] V: S_V_obs=0 N_V=0.00 [0.00, 6.00] (singleton rule) Q_V=0.000 P_V=0.000
+2026-10-12 19:29:42,851 WARNING [gpt_luna|L2_zh] only 8 singleton(s) support frac_unseen_singleton; the unseen valuable fraction is unstable - read N_V with its bounds.
+2026-10-12 19:29:42,884 INFO [gpt_luna|L2_zh] n=150 S_obs=24 f1=8 f2=7 N_hat=27.50 C=0.947 pi0=0.01524
+2026-10-12 19:29:42,884 INFO [gpt_luna|L2_zh] V: S_V_obs=4 N_V=4.88 [4.00, 7.50] (singleton rule) Q_V=0.038 P_V=0.051
+2026-10-12 19:29:42,959 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:42,966 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:42,973 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:42,980 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:43,521 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:43,524 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:43,527 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:43,530 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:44,303 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:44,329 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:44,342 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:44,368 WARNING more than 8 conditions: extra series drawn in gray
+2026-10-12 19:29:46,311 INFO wrote 12 condition(s); summary.csv sorted by N_hat ascending (worst first)

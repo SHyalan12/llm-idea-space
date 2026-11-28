@@ -1,0 +1,30 @@
+{
+  "input": "results/main/toolkit_input_product.csv",
+  "format": "samples",
+  "idea_col": "idea_id",
+  "count_col": "count",
+  "condition_cols": [
+    "model",
+    "level"
+  ],
+  "valuable_col": "valuable",
+  "coord_cols": [
+    "x",
+    "y"
+  ],
+  "unseen_rule": "singleton",
+  "top_k": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "extrapolate_to": null,
+  "n_boot": 200,
+  "n_perm": 50,
+  "seed": 0,
+  "out_root": "results/main/toolkit_runs",
+  "run_name": "product",
+  "toolkit_version": "0.1.0",
+  "started": "2026-10-12T19:29:16.661262"
+}

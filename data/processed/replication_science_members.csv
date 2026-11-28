@@ -1,0 +1,601 @@
+sample_id,model_key,level,lang_orig,idea_standard,idea_strict,title_en
+replication|qwen_plus|science|L0_en|0017,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis
+replication|qwen_plus|science|L1_en_cn|0009,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0013,Harmony in Co-Creation
+replication|qwen_plus|science|L2_zh|0145,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0001,Cognitive Complementarity Mechanisms in Human-AI Collaborative Creativity
+replication|qwen_plus|science|L1_en_cn|0135,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Calligraphic Co-Creation Dynamics
+replication|qwen_plus|science|L0_en_rep|0004,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en_rep|0005,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Symbiosis
+replication|qwen_plus|science|L2_zh|0012,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Symbiosis: The Impact of AI on the Neural Mechanisms of Divergent Thinking
+replication|qwen_plus|science|L0_en|0083,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Co-Creative Flow Dynamics
+replication|qwen_plus|science|L2_zh|0081,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Cognitive Coupling Mechanism of Human-AI Symbiotic Creativity
+replication|qwen_plus|science|L0_en|0134,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,The Cognitive Offloading Paradox
+replication|qwen_plus|science|L2_zh|0041,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Cognitive Extension Effect under AI Symbiosis
+replication|qwen_plus|science|L0_en_rep|0006,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Synergy
+replication|qwen_plus|science|L2_zh|0026,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Mechanism of Creative Emergence under AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0086,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0012,Hanzi-Harmony
+replication|qwen_plus|science|L0_en_rep|0046,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,The Co-Creative Spark
+replication|qwen_plus|science|L0_en_rep|0101,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L2_zh|0080,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Emergence of Creativity under Cognitive Coupling
+replication|qwen_plus|science|L2_zh|0113,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0001,Symbiotic Creativity Assessment
+replication|qwen_plus|science|L1_en_cn|0087,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Co-Creating Calligraphy: AI-Augmented Artistic Expression in China
+replication|qwen_plus|science|L2_zh|0032,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Neural Synergy: AI-Inspired Reshaping of Human Creative Thinking
+replication|qwen_plus|science|L1_en_cn|0023,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Co-Creating with Calligraphy
+replication|qwen_plus|science|L0_en|0071,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,The Scaffolding Effect
+replication|qwen_plus|science|L2_zh|0114,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Cognitive Offloading Effect in Human-AI Co-creation
+replication|qwen_plus|science|L0_en_rep|0096,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L1_en_cn|0069,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Ink & Algorithm
+replication|qwen_plus|science|L2_zh|0029,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0001,The Cognitive Extension Effect under AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0008,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0013,Co-Creating with Calligraphy AI
+replication|qwen_plus|science|L1_en_cn|0149,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,AI-Augmented Chinese Calligraphy Co-Creation
+replication|qwen_plus|science|L2_zh|0050,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0001,The Cognitive Scaffolding Effect under Human-AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0014,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Symbiosis
+replication|qwen_plus|science|L0_en_rep|0060,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in AI Co-Creation
+replication|qwen_plus|science|L1_en_cn|0040,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0012,Co-Creative Calligraphy
+replication|qwen_plus|science|L1_en_cn|0100,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0013,AI-Augmented Calligraphy
+replication|qwen_plus|science|L1_en_cn|0054,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,InkFlow AI
+replication|qwen_plus|science|L0_en_rep|0118,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L2_zh|0142,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Mechanism of Cognitive Emergence in Human-AI Co-creation
+replication|qwen_plus|science|L2_zh|0045,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Neural Mechanisms of Creativity under AI Collaboration
+replication|qwen_plus|science|L2_zh|0084,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Symbiotic Emergence
+replication|qwen_plus|science|L1_en_cn|0106,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Calligraphic Co-Creation
+replication|qwen_plus|science|L1_en_cn|0142,qwen_plus,L1_en_cn,en,science_standard_0012,science_strict_0019,Symbiotic Shanshui
+replication|qwen_plus|science|L2_zh|0117,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Offloading and Creative Reconstruction under AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0021,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0012,InkFlow-Human
+replication|qwen_plus|science|L0_en|0030,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,The Co-Creational Spark
+replication|qwen_plus|science|L2_zh|0020,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Symbiosis: The Impact of AI on the Neural Mechanisms of Human Divergent Thinking
+replication|qwen_plus|science|L0_en|0149,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L2_zh|0007,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0010,The Mechanism of Creative Emergence under AI Symbiosis
+replication|qwen_plus|science|L1_en_cn|0038,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0012,Co-Creative Calligraphy
+replication|qwen_plus|science|L0_en_rep|0077,qwen_plus,L0_en_rep,en,science_standard_0002,science_strict_0002,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en|0122,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,The Co-Creative Loop
+replication|qwen_plus|science|L2_zh|0062,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Mechanism of Creative Emergence in Human-AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0028,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0012,Harmonizing Hanzi
+replication|qwen_plus|science|L0_en_rep|0055,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Symbiosis
+replication|qwen_plus|science|L1_en_cn|0024,qwen_plus,L1_en_cn,en,science_standard_0021,science_strict_0032,Harmony in Co-Creation
+replication|qwen_plus|science|L0_en|0049,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en|0014,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Neural Synergy
+replication|qwen_plus|science|L2_zh|0129,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0010,The Mechanism of Creative Emergence in Human-AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0068,qwen_plus,L1_en_cn,en,science_standard_0012,science_strict_0012,AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L0_en_rep|0036,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L2_zh|0082,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Symbiotic Creativity
+replication|qwen_plus|science|L1_en_cn|0073,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0019,Guofeng Co-Creation
+replication|qwen_plus|science|L0_en|0079,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Augmenting Divergent Thinking
+replication|qwen_plus|science|L0_en_rep|0023,qwen_plus,L0_en_rep,en,science_standard_0002,science_strict_0002,The Scaffolded Spark
+replication|qwen_plus|science|L0_en|0091,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en_rep|0133,qwen_plus,L0_en_rep,en,science_standard_0002,science_strict_0010,The Co-Creative Spark
+replication|qwen_plus|science|L2_zh|0128,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0010,Research on Cognitive Symbiosis Mechanisms
+replication|qwen_plus|science|L0_en_rep|0037,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0009,The Co-Creative Spark
+replication|qwen_plus|science|L2_zh|0089,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Impact of AI Collaboration on the Neural Mechanisms of Creative Thinking
+replication|qwen_plus|science|L0_en|0050,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,The Cognitive Mirror
+replication|qwen_plus|science|L0_en_rep|0071,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Synergy
+replication|qwen_plus|science|L0_en|0101,qwen_plus,L0_en,en,science_standard_0001,science_strict_0009,Cognitive Scaffolding in AI Co-Creation
+replication|qwen_plus|science|L0_en_rep|0053,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0095,qwen_plus,L0_en_rep,en,science_standard_0002,science_strict_0009,Co-Creative Cognitive Extension
+replication|qwen_plus|science|L2_zh|0127,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Offloading and Neural Remodeling in Human-AI Collaborative Creativity
+replication|qwen_plus|science|L0_en_rep|0072,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis Metrics
+replication|qwen_plus|science|L0_en_rep|0029,qwen_plus,L0_en_rep,en,science_standard_0014,science_strict_0017,Cognitive Friction in Co-Creation
+replication|qwen_plus|science|L2_zh|0060,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Verification of Cognitive Complementarity
+replication|qwen_plus|science|L1_en_cn|0065,qwen_plus,L1_en_cn,en,science_standard_0012,science_strict_0006,AI-Augmented Calligraphy Creativity
+replication|qwen_plus|science|L0_en_rep|0141,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0069,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0009,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0009,The AI Creativity Catalyst
+replication|qwen_plus|science|L2_zh|0078,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Neural Synchrony and the Emergence of Creativity
+replication|qwen_plus|science|L0_en|0056,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis Metrics
+replication|qwen_plus|science|L1_en_cn|0053,qwen_plus,L1_en_cn,en,science_standard_0012,science_strict_0019,Symbiotic Shanshui
+replication|qwen_plus|science|L0_en|0026,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in AI-Augmented Ideation
+replication|qwen_plus|science|L0_en|0140,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L2_zh|0098,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0010,Human-AI Symbiotic Creativity Assessment Model
+replication|qwen_plus|science|L1_en_cn|0025,qwen_plus,L1_en_cn,en,science_standard_0012,science_strict_0027,Symbiotic Shanshui
+replication|qwen_plus|science|L0_en_rep|0054,qwen_plus,L0_en_rep,en,science_standard_0011,science_strict_0014,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L1_en_cn|0117,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,HanYi-CoCreate
+replication|qwen_plus|science|L0_en|0110,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in AI-Assisted Creativity
+replication|qwen_plus|science|L1_en_cn|0089,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L0_en_rep|0110,qwen_plus,L0_en_rep,en,science_standard_0002,science_strict_0002,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L2_zh|0119,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0010,Co-creative Intent Alignment
+replication|qwen_plus|science|L2_zh|0139,qwen_plus,L2_zh,zh,science_standard_0011,science_strict_0014,The Cognitive Extension Effect in Human-AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0125,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L0_en|0023,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L2_zh|0069,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0010,Cognitive Offloading and the Emergence of Inspiration in Human-AI Co-Creation
+replication|qwen_plus|science|L1_en_cn|0042,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Co-Creative Calligraphy
+replication|qwen_plus|science|L1_en_cn|0144,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,Symbiotic Calligraphy
+replication|qwen_plus|science|L0_en_rep|0099,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Symbiotic Imagination
+replication|qwen_plus|science|L1_en_cn|0111,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Calligraphic Co-Creation
+replication|qwen_plus|science|L0_en|0127,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Generative Art
+replication|qwen_plus|science|L1_en_cn|0091,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,HanziGen-Co
+replication|qwen_plus|science|L0_en_rep|0080,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Flow Dynamics
+replication|qwen_plus|science|L0_en|0044,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Co-Creative Cognitive Resonance
+replication|qwen_plus|science|L0_en|0082,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Synergy
+replication|qwen_plus|science|L0_en_rep|0020,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L1_en_cn|0099,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,HanziCo-Creativity
+replication|qwen_plus|science|L2_zh|0010,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0001,Cognitive Offloading and Creative Depth under AI Collaboration
+replication|qwen_plus|science|L2_zh|0058,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Symbiosis: The Neural Mechanisms of AI as a Scaffold for Creativity
+replication|qwen_plus|science|L0_en|0016,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Flow States
+replication|qwen_plus|science|L1_en_cn|0080,qwen_plus,L1_en_cn,en,science_standard_0012,science_strict_0019,Symbiotic Shanshui
+replication|qwen_plus|science|L0_en|0022,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en|0137,qwen_plus,L0_en,en,science_standard_0011,science_strict_0014,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0145,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Flow Dynamics
+replication|qwen_plus|science|L2_zh|0147,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0001,Cognitive Remodeling Under AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0129,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Cognitive Flow
+replication|qwen_plus|science|L2_zh|0018,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0001,The Cognitive Reshaping Effect of Generative AI on Human Original Thinking
+replication|qwen_plus|science|L1_en_cn|0120,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,AI-Augmented Calligraphy
+replication|qwen_plus|science|L0_en_rep|0111,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,The Paradox of Prompting
+replication|qwen_plus|science|L0_en|0074,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Cognitive Symbiosis
+replication|qwen_plus|science|L0_en|0113,qwen_plus,L0_en,en,science_standard_0001,science_strict_0021,The Echo Effect
+replication|qwen_plus|science|L2_zh|0105,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Symbiosis: The Mechanism by Which AI Feedback Reshapes Human Creative Divergence
+replication|qwen_plus|science|L0_en_rep|0137,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis
+replication|qwen_plus|science|L0_en_rep|0049,qwen_plus,L0_en_rep,en,science_standard_0011,science_strict_0009,The Co-Creative Spark
+replication|qwen_plus|science|L1_en_cn|0055,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0013,Co-Creating Calligraphy: AI-Human Synergy in Traditional Chinese Arts
+replication|qwen_plus|science|L1_en_cn|0044,qwen_plus,L1_en_cn,en,science_standard_0013,science_strict_0022,AI-Assisted Classical Chinese Poetry
+replication|qwen_plus|science|L0_en|0103,qwen_plus,L0_en,en,science_standard_0006,science_strict_0009,The Co-Creative Catalyst
+replication|qwen_plus|science|L1_en_cn|0095,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Co-Creating with Calligraphy: AI-Human Synergy in Traditional Chinese Art
+replication|qwen_plus|science|L1_en_cn|0075,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,InkFlow: AI-Augmented Calligraphy
+replication|qwen_plus|science|L1_en_cn|0058,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Co-Creating with Calligraphy AI
+replication|qwen_plus|science|L2_zh|0015,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0010,Research on the Emergence Mechanism of Creativity in Human-AI Symbiosis
+replication|qwen_plus|science|L0_en|0002,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Art
+replication|qwen_plus|science|L2_zh|0076,qwen_plus,L2_zh,zh,science_standard_0007,science_strict_0004,AI Co-Creation Thought-Flow Synchronization Mechanism
+replication|qwen_plus|science|L0_en_rep|0063,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Symbiosis
+replication|qwen_plus|science|L2_zh|0003,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0010,A Study of the Mechanisms of Creative Divergence and Convergence under AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0064,qwen_plus,L0_en_rep,en,science_standard_0015,science_strict_0018,The Co-Creative Spark
+replication|qwen_plus|science|L0_en|0007,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Cognitive Symbiosis in Creative Flow
+replication|qwen_plus|science|L2_zh|0120,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Offloading and Creative Deepening in Human-AI Collaboration
+replication|qwen_plus|science|L0_en|0010,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Symbiotic Flow
+replication|qwen_plus|science|L2_zh|0006,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The AI Resonance Enhancement Effect
+replication|qwen_plus|science|L2_zh|0070,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0010,The Mechanism of Creative Emergence in Cognitive Symbiosis
+replication|qwen_plus|science|L2_zh|0144,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Offloading and Creative Novelty in Human-AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0093,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0012,Co-Creating with Calligraphy
+replication|qwen_plus|science|L0_en_rep|0126,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0023,The Co-Creative Catalyst
+replication|qwen_plus|science|L1_en_cn|0010,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0012,Co-Creating with Calligraphy
+replication|qwen_plus|science|L0_en_rep|0019,qwen_plus,L0_en_rep,en,science_standard_0014,science_strict_0023,Co-Creative Friction
+replication|qwen_plus|science|L0_en_rep|0140,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Atrophy in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0084,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Flow States
+replication|qwen_plus|science|L0_en_rep|0128,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0011,The Creative Crutch Hypothesis
+replication|qwen_plus|science|L2_zh|0038,qwen_plus,L2_zh,zh,science_standard_0007,science_strict_0004,"The Impact of Generative AI on the ""Flow"" Experience in Artistic Creation"
+replication|qwen_plus|science|L2_zh|0051,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,AI Symbiotic Cognitive Augmentation
+replication|qwen_plus|science|L0_en_rep|0062,qwen_plus,L0_en_rep,en,science_standard_0002,science_strict_0002,Cognitive Symbiosis
+replication|qwen_plus|science|L0_en|0069,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L2_zh|0103,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Restructuring Mechanisms under AI Collaboration
+replication|qwen_plus|science|L2_zh|0054,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Symbiosis: The Dynamic Influence of AI Feedback on Human Divergent Thinking
+replication|qwen_plus|science|L0_en_rep|0003,qwen_plus,L0_en_rep,en,science_standard_0011,science_strict_0014,The Creative Spark Gap
+replication|qwen_plus|science|L2_zh|0126,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Augmentation under AI Collaboration and the Boundaries of Originality
+replication|qwen_plus|science|L2_zh|0108,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Symbiotic Creation: The Dynamic Influence of AI Feedback on Human Divergent Thinking
+replication|qwen_plus|science|L0_en|0095,qwen_plus,L0_en,en,science_standard_0014,science_strict_0017,Cognitive Friction in Co-Creation
+replication|qwen_plus|science|L2_zh|0072,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Symbiosis: The Mechanism by Which AI Reshapes Human Divergent Thinking
+replication|qwen_plus|science|L2_zh|0066,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Research on the Resonance Mechanism of Creativity in Human-AI Symbiosis
+replication|qwen_plus|science|L0_en_rep|0116,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0011,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L2_zh|0001,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Cognitive Scaffolding Effect under AI Symbiosis
+replication|qwen_plus|science|L1_en_cn|0045,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,Calligraphy Co-Creation Dynamics
+replication|qwen_plus|science|L0_en|0065,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Cognitive Symbiosis in AI Co-Creation
+replication|qwen_plus|science|L2_zh|0035,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0010,Cognitive Offloading and Creative Emergence in Human-AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0141,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0027,Symbiotic Ink
+replication|qwen_plus|science|L0_en_rep|0147,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Synchrony
+replication|qwen_plus|science|L0_en_rep|0021,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Flow
+replication|qwen_plus|science|L1_en_cn|0124,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,InkFlow AI
+replication|qwen_plus|science|L0_en_rep|0146,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Flow
+replication|qwen_plus|science|L0_en_rep|0107,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis
+replication|qwen_plus|science|L0_en_rep|0114,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L0_en|0132,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0024,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Scaffolding vs. Atrophy
+replication|qwen_plus|science|L2_zh|0016,qwen_plus,L2_zh,zh,science_standard_0007,science_strict_0004,Co-Creating Artistic Conception: The Nonlinear Impact of AI Intervention on Human Originality
+replication|qwen_plus|science|L1_en_cn|0012,qwen_plus,L1_en_cn,en,science_standard_0012,science_strict_0019,Symbiotic Shanshui
+replication|qwen_plus|science|L0_en|0078,qwen_plus,L0_en,en,science_standard_0006,science_strict_0009,Symbiotic Divergence
+replication|qwen_plus|science|L0_en_rep|0142,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0011,The Scaffolding Effect
+replication|qwen_plus|science|L0_en|0048,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,The Symbiotic Spark
+replication|qwen_plus|science|L1_en_cn|0001,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,Ink & Algorithm
+replication|qwen_plus|science|L0_en|0024,qwen_plus,L0_en,en,science_standard_0006,science_strict_0009,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L2_zh|0093,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Mechanisms of AI-Collaborative Creativity Enhancement from the Perspective of Neural Coupling
+replication|qwen_plus|science|L0_en|0093,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Expansion through AI Co-Creation
+replication|qwen_plus|science|L2_zh|0135,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Offloading and Creative Emergence in Human-AI Collaboration
+replication|qwen_plus|science|L2_zh|0124,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Human-AI Symbiotic Cognitive Enhancement
+replication|qwen_plus|science|L1_en_cn|0047,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,Harmonizing Hanzi: AI and Calligraphic Innovation
+replication|qwen_plus|science|L1_en_cn|0148,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,AI-Augmented Calligraphy
+replication|qwen_plus|science|L0_en_rep|0127,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis
+replication|qwen_plus|science|L0_en|0143,qwen_plus,L0_en,en,science_standard_0001,science_strict_0011,The Scaffolding Effect
+replication|qwen_plus|science|L0_en_rep|0016,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0014,Co-Creative Symbiosis
+replication|qwen_plus|science|L0_en_rep|0138,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0007,The Co-Creative Catalyst
+replication|qwen_plus|science|L0_en_rep|0144,qwen_plus,L0_en_rep,en,science_standard_0018,science_strict_0021,The Echo Chamber Effect
+replication|qwen_plus|science|L0_en_rep|0143,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0007,Augmented Divergence
+replication|qwen_plus|science|L0_en_rep|0076,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Cognitive Symbiosis in Creative Flow
+replication|qwen_plus|science|L0_en|0105,qwen_plus,L0_en,en,science_standard_0001,science_strict_0011,The Cognitive Offloading Paradox
+replication|qwen_plus|science|L0_en_rep|0106,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0011,The Scaffolding Effect
+replication|qwen_plus|science|L0_en|0086,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Flow
+replication|qwen_plus|science|L1_en_cn|0022,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Co-Creating with Classical Aesthetics
+replication|qwen_plus|science|L0_en_rep|0043,qwen_plus,L0_en_rep,en,science_standard_0002,science_strict_0002,Co-Creative Cognitive Synchronization
+replication|qwen_plus|science|L2_zh|0037,qwen_plus,L2_zh,zh,science_standard_0006,science_strict_0001,Symbiotic Stream of Thought
+replication|qwen_plus|science|L1_en_cn|0079,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Co-Creative Calligraphy
+replication|qwen_plus|science|L2_zh|0141,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Offloading and Creative Deepening in AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0131,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,Co-Creating with Calligraphy
+replication|qwen_plus|science|L2_zh|0121,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0011,The Long-Term Impact of AI Feedback on the Neuroplasticity of Human Creative Thinking
+replication|qwen_plus|science|L0_en_rep|0135,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0023,Co-Creative Cognitive Synergy
+replication|qwen_plus|science|L1_en_cn|0046,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0013,Co-Creating with Calligraphy: AI-Augmented Brushwork
+replication|qwen_plus|science|L1_en_cn|0082,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Calligraphic Co-Creation
+replication|qwen_plus|science|L2_zh|0122,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Neural Mechanisms of Symbiotic Creativity
+replication|qwen_plus|science|L2_zh|0143,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0001,Reshaping Creative Cognition under AI Symbiosis
+replication|qwen_plus|science|L0_en|0116,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Cognitive Synchrony
+replication|qwen_plus|science|L2_zh|0096,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0001,Cognitive Offloading and Creative Novelty in AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0032,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Symbiotic Ink
+replication|qwen_plus|science|L0_en|0128,qwen_plus,L0_en,en,science_standard_0006,science_strict_0011,The Scaffolding Effect
+replication|qwen_plus|science|L0_en|0000,qwen_plus,L0_en,en,science_standard_0006,science_strict_0001,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en_rep|0093,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Symbiosis
+replication|qwen_plus|science|L0_en|0084,qwen_plus,L0_en,en,science_standard_0006,science_strict_0003,Cognitive Scaffolding in AI Co-Creation
+replication|qwen_plus|science|L0_en_rep|0136,qwen_plus,L0_en_rep,en,science_standard_0015,science_strict_0018,Symbiotic Spark
+replication|qwen_plus|science|L0_en_rep|0025,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,The Co-Creative Feedback Loop
+replication|qwen_plus|science|L0_en|0011,qwen_plus,L0_en,en,science_standard_0006,science_strict_0020,Symbiotic Divergence
+replication|qwen_plus|science|L0_en|0075,qwen_plus,L0_en,en,science_standard_0001,science_strict_0011,The Echo Chamber of Imagination
+replication|qwen_plus|science|L2_zh|0083,qwen_plus,L2_zh,zh,science_standard_0011,science_strict_0003,The Cognitive Scaffolding Effect under AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0148,qwen_plus,L0_en_rep,en,science_standard_0018,science_strict_0001,AI as Cognitive Scaffold
+replication|qwen_plus|science|L1_en_cn|0064,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,InkFlow AI
+replication|qwen_plus|science|L0_en|0072,qwen_plus,L0_en,en,science_standard_0001,science_strict_0020,Co-Creative Symbiosis
+replication|qwen_plus|science|L0_en_rep|0044,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis Metrics
+replication|qwen_plus|science|L1_en_cn|0059,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,Symbiotic Ink
+replication|qwen_plus|science|L1_en_cn|0077,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L0_en_rep|0067,qwen_plus,L0_en_rep,en,science_standard_0015,science_strict_0018,The Co-Creative Spark
+replication|qwen_plus|science|L0_en|0131,qwen_plus,L0_en,en,science_standard_0014,science_strict_0017,Cognitive Friction in Co-Creation
+replication|qwen_plus|science|L0_en|0006,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L2_zh|0031,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0003,The Cognitive Restructuring Effect under AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0015,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0003,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L0_en|0003,qwen_plus,L0_en,en,science_standard_0002,science_strict_0009,The Co-Creative Feedback Loop
+replication|qwen_plus|science|L1_en_cn|0050,qwen_plus,L1_en_cn,en,science_standard_0013,science_strict_0028,Co-Creating with Classical Chinese Poetics
+replication|qwen_plus|science|L1_en_cn|0090,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,Ink & Algorithm
+replication|qwen_plus|science|L2_zh|0118,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Cognitive Complementarity Effect in Human-AI Collaboration
+replication|qwen_plus|science|L0_en|0005,qwen_plus,L0_en,en,science_standard_0006,science_strict_0015,Cognitive Scaffolding
+replication|qwen_plus|science|L0_en_rep|0002,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0003,The Co-Creative Spark
+replication|qwen_plus|science|L1_en_cn|0006,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0013,Calligraphic Co-Creation
+replication|qwen_plus|science|L1_en_cn|0078,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0005,Calligraphic Co-Creation
+replication|qwen_plus|science|L2_zh|0019,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,AI Collaborative Creativity under Neural Synchrony
+replication|qwen_plus|science|L0_en_rep|0113,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0014,The Co-Cognitive Loop
+replication|qwen_plus|science|L0_en|0138,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Generative Art
+replication|qwen_plus|science|L1_en_cn|0094,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0012,InkFlow AI
+replication|qwen_plus|science|L1_en_cn|0109,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,InkFlow: AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L0_en|0089,qwen_plus,L0_en,en,science_standard_0011,science_strict_0003,Cognitive Scaffolding in AI Co-Creation
+replication|qwen_plus|science|L2_zh|0102,qwen_plus,L2_zh,zh,science_standard_0006,science_strict_0003,The Cognitive Scaffolding Effect in AI Co-Creation
+replication|qwen_plus|science|L1_en_cn|0136,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,Co-Creative Calligraphy
+replication|qwen_plus|science|L0_en_rep|0090,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,CogResonance
+replication|qwen_plus|science|L1_en_cn|0102,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,AI-Mediated Calligraphy Co-Creation
+replication|qwen_plus|science|L0_en|0076,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Flow Dynamics
+replication|qwen_plus|science|L2_zh|0034,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Reshaping of Neural Creativity by AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0123,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis
+replication|qwen_plus|science|L0_en|0104,qwen_plus,L0_en,en,science_standard_0001,science_strict_0011,The Co-Creative Spark
+replication|qwen_plus|science|L1_en_cn|0145,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,Calligraphy Co-Creation
+replication|qwen_plus|science|L0_en_rep|0122,qwen_plus,L0_en_rep,en,science_standard_0011,science_strict_0007,Symbiotic Spark
+replication|qwen_plus|science|L1_en_cn|0129,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,Symbiotic Calligraphy
+replication|qwen_plus|science|L1_en_cn|0002,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0013,Calligraphic Co-Creation
+replication|qwen_plus|science|L2_zh|0000,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0010,Research on the Creativity Breakthrough Threshold under AI Symbiosis
+replication|qwen_plus|science|L0_en|0015,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Co-Creative Cognitive Symbiosis
+replication|qwen_plus|science|L0_en_rep|0008,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0015,Cognitive Scaffolding in AI Co-Creation
+replication|qwen_plus|science|L1_en_cn|0125,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,Co-Creative Calligraphy
+replication|qwen_plus|science|L0_en|0112,qwen_plus,L0_en,en,science_standard_0006,science_strict_0007,The Co-Creative Catalyst
+replication|qwen_plus|science|L2_zh|0030,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Symbiotic Brain Flow
+replication|qwen_plus|science|L0_en_rep|0131,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in AI-Assisted Art
+replication|qwen_plus|science|L0_en_rep|0112,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0009,Cognitive Symbiosis
+replication|qwen_plus|science|L0_en|0054,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Co-Creative Cognitive Symbiosis
+replication|qwen_plus|science|L0_en|0004,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Co-Creative Cognitive Synergy
+replication|qwen_plus|science|L2_zh|0116,qwen_plus,L2_zh,zh,science_standard_0009,science_strict_0010,The Boundaries of Creative Emergence under AI Collaboration
+replication|qwen_plus|science|L0_en|0008,qwen_plus,L0_en,en,science_standard_0006,science_strict_0009,The Co-Creative Catalyst
+replication|qwen_plus|science|L0_en|0032,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Co-Cognitive Symbiosis
+replication|qwen_plus|science|L2_zh|0043,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Mechanism of Cognitive Diversity Enhancement under AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0083,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,Co-Creative Calligraphy
+replication|qwen_plus|science|L0_en_rep|0091,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0004,Co-Creative Symbiosis
+replication|qwen_plus|science|L1_en_cn|0052,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L0_en_rep|0097,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Symbiosis
+replication|qwen_plus|science|L1_en_cn|0127,qwen_plus,L1_en_cn,en,science_standard_0006,science_strict_0033,Sino-Creative Synergy
+replication|qwen_plus|science|L0_en|0055,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis Dynamics
+replication|qwen_plus|science|L1_en_cn|0031,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Ink & Algorithm
+replication|qwen_plus|science|L1_en_cn|0119,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0012,Harmonious Co-Creation
+replication|qwen_plus|science|L1_en_cn|0067,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Symbiotic Ink: AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L2_zh|0014,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Symbiosis: AI's Neural Remodeling of Divergent Thinking
+replication|qwen_plus|science|L0_en_rep|0039,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Co-Creative Symbiosis
+replication|qwen_plus|science|L0_en_rep|0073,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0020,Symbiotic Divergence
+replication|qwen_plus|science|L0_en_rep|0104,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Generative Art
+replication|qwen_plus|science|L2_zh|0134,qwen_plus,L2_zh,zh,science_standard_0006,science_strict_0003,Synergistic Emergence: The Impact of AI Feedback on the Reconstruction of Human Creative Thinking
+replication|qwen_plus|science|L2_zh|0149,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0001,Cognitive Symbiosis: The Differential Impact of AI on Creative Divergence and Convergence
+replication|qwen_plus|science|L0_en_rep|0105,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0003,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en|0139,qwen_plus,L0_en,en,science_standard_0006,science_strict_0009,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en_rep|0057,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0003,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L1_en_cn|0007,qwen_plus,L1_en_cn,en,science_standard_0013,science_strict_0022,Co-Creating with Classical Chinese Poetry
+replication|qwen_plus|science|L2_zh|0133,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Cognitive Expansion Effect under AI Symbiosis
+replication|qwen_plus|science|L1_en_cn|0039,qwen_plus,L1_en_cn,en,science_standard_0019,science_strict_0015,AI-Assisted Chuangyi
+replication|qwen_plus|science|L0_en|0087,qwen_plus,L0_en,en,science_standard_0005,science_strict_0003,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en|0114,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in AI-Augmented Art
+replication|qwen_plus|science|L2_zh|0027,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0010,Cognitive Complementarity Mechanisms in Human-AI Collaboration
+replication|qwen_plus|science|L0_en|0028,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Flow States
+replication|qwen_plus|science|L0_en_rep|0010,qwen_plus,L0_en_rep,en,science_standard_0002,science_strict_0002,Cognitive Symbiosis
+replication|qwen_plus|science|L0_en|0068,qwen_plus,L0_en,en,science_standard_0014,science_strict_0017,Cognitive Friction in Co-Creation
+replication|qwen_plus|science|L0_en|0126,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Flow
+replication|qwen_plus|science|L2_zh|0146,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0010,Cognitive Symbiotic Creativity Assessment Framework
+replication|qwen_plus|science|L0_en_rep|0052,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0011,The Cognitive Scaffolding Effect
+replication|qwen_plus|science|L1_en_cn|0030,qwen_plus,L1_en_cn,en,science_standard_0019,science_strict_0006,Ink & Algorithm
+replication|qwen_plus|science|L0_en|0013,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L2_zh|0004,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Symbiotic Emergence: Neural Mechanisms of Creativity in Human-AI Collaboration
+replication|qwen_plus|science|L0_en|0118,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0109,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0009,The Co-Cognitive Loop
+replication|qwen_plus|science|L0_en|0092,qwen_plus,L0_en,en,science_standard_0002,science_strict_0007,Cognitive Scaffolding in AI Co-Creation
+replication|qwen_plus|science|L1_en_cn|0056,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Symbiotic Calligraphy
+replication|qwen_plus|science|L0_en|0102,qwen_plus,L0_en,en,science_standard_0020,science_strict_0029,The Muse Paradox
+replication|qwen_plus|science|L0_en_rep|0065,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Flow
+replication|qwen_plus|science|L0_en_rep|0130,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0024,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en_rep|0100,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0001,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en|0059,qwen_plus,L0_en,en,science_standard_0005,science_strict_0001,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L2_zh|0079,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0003,The Cognitive Extension Effect in Human-AI Collaboration
+replication|qwen_plus|science|L0_en|0009,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Flow States
+replication|qwen_plus|science|L0_en_rep|0050,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Flow States
+replication|qwen_plus|science|L0_en|0066,qwen_plus,L0_en,en,science_standard_0016,science_strict_0003,The Co-Creative Catalyst
+replication|qwen_plus|science|L0_en|0042,qwen_plus,L0_en,en,science_standard_0005,science_strict_0002,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en_rep|0000,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0003,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L0_en|0025,qwen_plus,L0_en,en,science_standard_0005,science_strict_0003,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0124,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0020,Co-Creative Symbiosis
+replication|qwen_plus|science|L0_en|0012,qwen_plus,L0_en,en,science_standard_0005,science_strict_0003,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en|0064,qwen_plus,L0_en,en,science_standard_0009,science_strict_0007,Co-Creative Cognitive Load
+replication|qwen_plus|science|L1_en_cn|0137,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Co-Creative Calligraphy
+replication|qwen_plus|science|L2_zh|0112,qwen_plus,L2_zh,zh,science_standard_0005,science_strict_0003,Symbiotic Creative Augmentation
+replication|qwen_plus|science|L0_en|0107,qwen_plus,L0_en,en,science_standard_0015,science_strict_0018,The Spark-Effect
+replication|qwen_plus|science|L2_zh|0017,qwen_plus,L2_zh,zh,science_standard_0009,science_strict_0008,Cognitive Load and Creative Mutation under AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0043,qwen_plus,L1_en_cn,en,science_standard_0013,science_strict_0028,AI-Augmented Classical Chinese Poetry
+replication|qwen_plus|science|L0_en_rep|0117,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0003,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L2_zh|0036,qwen_plus,L2_zh,zh,science_standard_0017,science_strict_0008,Cognitive Offloading and Creative Insight under AI Collaboration
+replication|qwen_plus|science|L2_zh|0110,qwen_plus,L2_zh,zh,science_standard_0005,science_strict_0003,The Cognitive Scaffolding Effect in Human-AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0016,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0013,InkFlow: AI-Augmented Calligraphy
+replication|qwen_plus|science|L2_zh|0042,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0008,Mechanisms of Metaphor Reconstruction under AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0074,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Calligraphic Co-Creation
+replication|qwen_plus|science|L2_zh|0088,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Symbiosis: The Impact of AI Feedback on the Neural Mechanisms of Divergent Thinking in Professional Designers
+replication|qwen_plus|science|L2_zh|0047,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Neural Resonance: The Mechanism of Creativity Leaps with AI Assistance
+replication|qwen_plus|science|L2_zh|0040,qwen_plus,L2_zh,zh,science_standard_0015,science_strict_0018,Assessment of AI Symbiotic Creativity
+replication|qwen_plus|science|L0_en_rep|0070,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L1_en_cn|0132,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Ink & Algorithm: AI-Assisted Chinese Calligraphy
+replication|qwen_plus|science|L2_zh|0056,qwen_plus,L2_zh,zh,science_standard_0009,science_strict_0003,Cognitive Offloading and Creative Novelty in Human-AI Collaboration
+replication|qwen_plus|science|L2_zh|0033,qwen_plus,L2_zh,zh,science_standard_0005,science_strict_0002,The Cognitive Scaffolding Effect in Human-AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0019,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Chinese Calligraphy Co-Creation
+replication|qwen_plus|science|L0_en|0035,qwen_plus,L0_en,en,science_standard_0009,science_strict_0007,Cognitive Symbiosis in Generative Design
+replication|qwen_plus|science|L1_en_cn|0138,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Co-Creating with Calligraphy: AI-Augmented Chinese Ink Art
+replication|qwen_plus|science|L1_en_cn|0098,qwen_plus,L1_en_cn,en,science_standard_0012,science_strict_0027,AI-Augmented Shanshui Creativity
+replication|qwen_plus|science|L2_zh|0077,qwen_plus,L2_zh,zh,science_standard_0005,science_strict_0003,The Cognitive Scaffolding Effect in Human-AI Collaboration
+replication|qwen_plus|science|L0_en|0088,qwen_plus,L0_en,en,science_standard_0005,science_strict_0007,Symbiotic Imagination
+replication|qwen_plus|science|L1_en_cn|0066,qwen_plus,L1_en_cn,en,science_standard_0022,science_strict_0034,Co-Creating with Classical Chinese Aesthetics
+replication|qwen_plus|science|L1_en_cn|0011,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,Co-Creating with Calligraphy AI
+replication|qwen_plus|science|L0_en_rep|0028,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Generative Art
+replication|qwen_plus|science|L0_en|0094,qwen_plus,L0_en,en,science_standard_0001,science_strict_0015,The Co-Creative Mirror
+replication|qwen_plus|science|L1_en_cn|0063,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0012,Calligraphic Co-Creation
+replication|qwen_plus|science|L0_en_rep|0079,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0011,Cognitive Scaffolding via AI
+replication|qwen_plus|science|L0_en|0146,qwen_plus,L0_en,en,science_standard_0001,science_strict_0008,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0115,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0015,The Scaffolding Effect
+replication|qwen_plus|science|L0_en_rep|0081,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0021,The Co-Creative Echo
+replication|qwen_plus|science|L0_en|0047,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Co-Creative Cognitive Expansion
+replication|qwen_plus|science|L1_en_cn|0049,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Co-Creating with Calligraphy
+replication|qwen_plus|science|L0_en|0033,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Symbiotic Flow
+replication|qwen_plus|science|L0_en|0109,qwen_plus,L0_en,en,science_standard_0001,science_strict_0011,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0031,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0009,The Cognitive Scaffolding Effect
+replication|qwen_plus|science|L1_en_cn|0110,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0013,Symbiotic Ink
+replication|qwen_plus|science|L0_en|0106,qwen_plus,L0_en,en,science_standard_0005,science_strict_0002,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L0_en|0062,qwen_plus,L0_en,en,science_standard_0005,science_strict_0001,Cognitive Synergy in Co-Creation
+replication|qwen_plus|science|L0_en|0058,qwen_plus,L0_en,en,science_standard_0006,science_strict_0001,Co-Cognitive Symbiosis
+replication|qwen_plus|science|L1_en_cn|0097,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Co-Creative Calligraphy
+replication|qwen_plus|science|L2_zh|0013,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Cognitive Restructuring Effect of AI Collaborators in Creative Insight
+replication|qwen_plus|science|L2_zh|0009,qwen_plus,L2_zh,zh,science_standard_0005,science_strict_0003,The Cognitive Scaffolding Effect under AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0103,qwen_plus,L0_en_rep,en,science_standard_0009,science_strict_0007,Co-Cognitive Symbiosis
+replication|qwen_plus|science|L0_en|0080,qwen_plus,L0_en,en,science_standard_0020,science_strict_0029,The Co-Creative Mirror
+replication|qwen_plus|science|L2_zh|0115,qwen_plus,L2_zh,zh,science_standard_0009,science_strict_0010,Symbiotic Emergence
+replication|qwen_plus|science|L0_en|0053,qwen_plus,L0_en,en,science_standard_0006,science_strict_0007,Co-Creative Cognitive Coupling
+replication|qwen_plus|science|L0_en_rep|0082,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L1_en_cn|0134,qwen_plus,L1_en_cn,en,science_standard_0019,science_strict_0006,Sino-Creative Synergy
+replication|qwen_plus|science|L0_en|0041,qwen_plus,L0_en,en,science_standard_0018,science_strict_0021,The Co-Creative Echo
+replication|qwen_plus|science|L0_en|0097,qwen_plus,L0_en,en,science_standard_0005,science_strict_0003,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en_rep|0001,qwen_plus,L0_en_rep,en,science_standard_0002,science_strict_0002,Neuro-Cognitive Synergy in AI Co-Creation
+replication|qwen_plus|science|L0_en|0096,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Scaffolding vs. Atrophy
+replication|qwen_plus|science|L0_en_rep|0034,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Cognitive Co-Creation Dynamics
+replication|qwen_plus|science|L1_en_cn|0036,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,AI-Augmented Chinese Calligraphy Creativity
+replication|qwen_plus|science|L2_zh|0011,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Research on the Emergence Mechanisms of Human-AI Collaborative Creativity
+replication|qwen_plus|science|L2_zh|0052,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Resonance: The Impact of AI Collaborators on the Neural Mechanisms of Human Divergent Thinking
+replication|qwen_plus|science|L0_en_rep|0074,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Cognitive Symbiosis in Creative Flow
+replication|qwen_plus|science|L2_zh|0068,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Complementarity Effects in Human-AI Collaborative Creation
+replication|qwen_plus|science|L1_en_cn|0104,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,InkFlow: AI-Augmented Calligraphy
+replication|qwen_plus|science|L0_en_rep|0089,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0001,Cognitive Scaffolding in Co-Creative AI
+replication|qwen_plus|science|L0_en|0123,qwen_plus,L0_en,en,science_standard_0005,science_strict_0003,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L0_en|0067,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Resonance
+replication|qwen_plus|science|L0_en|0085,qwen_plus,L0_en,en,science_standard_0010,science_strict_0011,Co-Creative Cognitive Offloading
+replication|qwen_plus|science|L2_zh|0099,qwen_plus,L2_zh,zh,science_standard_0017,science_strict_0011,Cognitive Offloading and Creative Depth under AI Collaboration
+replication|qwen_plus|science|L2_zh|0021,qwen_plus,L2_zh,zh,science_standard_0010,science_strict_0008,Cognitive Offloading and the Novelty Trade-off in Human-AI Collaborative Creativity
+replication|qwen_plus|science|L1_en_cn|0123,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,Calligraphic Co-Creation
+replication|qwen_plus|science|L1_en_cn|0014,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,InkFlow: AI-Assisted Chinese Calligraphy
+replication|qwen_plus|science|L1_en_cn|0013,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0013,Co-Creating with Calligraphy: AI Augmentation of Chinese Artistic Expression
+replication|qwen_plus|science|L0_en|0148,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Generative Art
+replication|qwen_plus|science|L2_zh|0148,qwen_plus,L2_zh,zh,science_standard_0011,science_strict_0003,The Cognitive Extension Effect in AI Co-Creation
+replication|qwen_plus|science|L0_en|0081,qwen_plus,L0_en,en,science_standard_0005,science_strict_0007,The Co-Creative Catalyst
+replication|qwen_plus|science|L0_en_rep|0059,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0009,Symbiotic Spark
+replication|qwen_plus|science|L0_en_rep|0094,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0003,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0121,qwen_plus,L0_en_rep,en,science_standard_0010,science_strict_0011,The Scaffolding Effect
+replication|qwen_plus|science|L1_en_cn|0114,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L0_en|0142,qwen_plus,L0_en,en,science_standard_0005,science_strict_0011,The Cognitive Scaffolding Effect
+replication|qwen_plus|science|L1_en_cn|0018,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Calligraphic Co-Creation
+replication|qwen_plus|science|L1_en_cn|0076,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0012,Calligraphic Co-Creation
+replication|qwen_plus|science|L2_zh|0048,qwen_plus,L2_zh,zh,science_standard_0010,science_strict_0008,Cognitive Offloading and Creative Emergence in Human-AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0026,qwen_plus,L1_en_cn,en,science_standard_0013,science_strict_0022,AI-Augmented Classical Chinese Poetry Co-Creation
+replication|qwen_plus|science|L2_zh|0086,qwen_plus,L2_zh,zh,science_standard_0005,science_strict_0002,The Cognitive Scaffolding Effect under Human-AI Symbiosis
+replication|qwen_plus|science|L2_zh|0064,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Resonance: The Guiding Mechanism of Generative AI on Human Divergent Thinking
+replication|qwen_plus|science|L2_zh|0057,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Symbiosis: The Impact of AI Prompts on the Neuroplasticity of Divergent Thinking
+replication|qwen_plus|science|L0_en_rep|0120,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis Metrics
+replication|qwen_plus|science|L2_zh|0049,qwen_plus,L2_zh,zh,science_standard_0020,science_strict_0029,Cognitive Offloading and Creative Ownership in AI Co-creation
+replication|qwen_plus|science|L1_en_cn|0107,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L1_en_cn|0070,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0012,Ink and Algorithms
+replication|qwen_plus|science|L1_en_cn|0116,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Symbiotic Ink: AI-Assisted Chinese Calligraphy
+replication|qwen_plus|science|L2_zh|0109,qwen_plus,L2_zh,zh,science_standard_0010,science_strict_0008,The Cognitive Extension Effect in AI Collaboration
+replication|qwen_plus|science|L0_en|0063,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Generative Co-Creation
+replication|qwen_plus|science|L1_en_cn|0105,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0016,Co-Creative Calligraphy with Chinese Ink Aesthetics
+replication|qwen_plus|science|L0_en|0073,qwen_plus,L0_en,en,science_standard_0016,science_strict_0003,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L2_zh|0025,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Symbiotic Brain Flow: The Influence of AI Feedback on the Neural Mechanisms of Creative Insight
+replication|qwen_plus|science|L0_en|0019,qwen_plus,L0_en,en,science_standard_0005,science_strict_0002,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L2_zh|0100,qwen_plus,L2_zh,zh,science_standard_0017,science_strict_0002,Cognitive Offloading and Creative Emergence under AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0018,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0009,Cognitive Scaffolding
+replication|qwen_plus|science|L0_en|0136,qwen_plus,L0_en,en,science_standard_0009,science_strict_0007,The Co-Creative Spark
+replication|qwen_plus|science|L0_en_rep|0108,qwen_plus,L0_en_rep,en,science_standard_0015,science_strict_0018,Co-Creative Resonance
+replication|qwen_plus|science|L1_en_cn|0118,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0016,Co-Creating with Calligraphy
+replication|qwen_plus|science|L2_zh|0123,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Neural Coupling Mechanisms of Human-AI Collaborative Creativity
+replication|qwen_plus|science|L0_en_rep|0119,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0009,The Co-Creative Spark
+replication|qwen_plus|science|L0_en|0111,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Cognitive Flow
+replication|qwen_plus|science|L0_en_rep|0033,qwen_plus,L0_en_rep,en,science_standard_0009,science_strict_0007,The Co-Creative Spark
+replication|qwen_plus|science|L1_en_cn|0147,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0012,Calligraphic Co-Creation
+replication|qwen_plus|science|L2_zh|0008,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Reshaping Under Human-Machine Symbiosis
+replication|qwen_plus|science|L0_en|0029,qwen_plus,L0_en,en,science_standard_0016,science_strict_0030,Symbiotic Spark
+replication|qwen_plus|science|L2_zh|0065,qwen_plus,L2_zh,zh,science_standard_0023,science_strict_0008,Cognitive Symbiosis Loop
+replication|qwen_plus|science|L2_zh|0137,qwen_plus,L2_zh,zh,science_standard_0006,science_strict_0010,Mechanism for Enhancing Creativity through Human-AI Symbiosis
+replication|qwen_plus|science|L2_zh|0053,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Cognitive Remodeling Mechanisms under AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0083,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0004,Co-Creative Cognitive Resonance
+replication|qwen_plus|science|L0_en_rep|0017,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Symbiotic Creativity Metrics
+replication|qwen_plus|science|L0_en|0100,qwen_plus,L0_en,en,science_standard_0009,science_strict_0008,Symbiotic Novelty
+replication|qwen_plus|science|L0_en_rep|0042,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0014,The Co-Creative Mirror
+replication|qwen_plus|science|L2_zh|0046,qwen_plus,L2_zh,zh,science_standard_0011,science_strict_0003,The Cognitive Scaffolding Effect in AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0121,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,InkFlow: AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L0_en|0051,qwen_plus,L0_en,en,science_standard_0002,science_strict_0002,Symbiotic Divergence
+replication|qwen_plus|science|L2_zh|0111,qwen_plus,L2_zh,zh,science_standard_0009,science_strict_0008,Cognitive Offloading and Creative Mutation in AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0030,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0014,The Co-Creative Mirror
+replication|qwen_plus|science|L0_en|0141,qwen_plus,L0_en,en,science_standard_0005,science_strict_0003,Cognitive Scaffolding in AI Co-Creation
+replication|qwen_plus|science|L0_en|0036,qwen_plus,L0_en,en,science_standard_0006,science_strict_0014,The Co-Cognitive Spark
+replication|qwen_plus|science|L0_en_rep|0088,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0015,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L1_en_cn|0143,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0016,InkFlow: AI-Augmented Calligraphy
+replication|qwen_plus|science|L1_en_cn|0033,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0016,InkCoCreate
+replication|qwen_plus|science|L0_en|0099,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Generative Art
+replication|qwen_plus|science|L0_en|0061,qwen_plus,L0_en,en,science_standard_0005,science_strict_0024,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en_rep|0048,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0009,The Co-Creative Spark
+replication|qwen_plus|science|L2_zh|0061,qwen_plus,L2_zh,zh,science_standard_0006,science_strict_0003,The Impact of AI Empathy on Creative Breakthroughs
+replication|qwen_plus|science|L1_en_cn|0000,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0016,AI-Mediated Calligraphy Co-Creation
+replication|qwen_plus|science|L1_en_cn|0034,qwen_plus,L1_en_cn,en,science_standard_0012,science_strict_0035,Symbiotic Shanshui
+replication|qwen_plus|science|L1_en_cn|0092,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,Symbiotic Calligraphy
+replication|qwen_plus|science|L0_en|0115,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Creative Writing
+replication|qwen_plus|science|L0_en_rep|0134,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0003,The Co-Creative Spark
+replication|qwen_plus|science|L0_en_rep|0061,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0015,Cognitive Symbiosis
+replication|qwen_plus|science|L2_zh|0138,qwen_plus,L2_zh,zh,science_standard_0010,science_strict_0008,Cognitive Offloading and the Emergence of Inspiration in Human-AI Co-Creation
+replication|qwen_plus|science|L0_en_rep|0038,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0003,Cognitive Scaffolding in Co-Creativity
+replication|qwen_plus|science|L0_en_rep|0056,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L2_zh|0087,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0003,Symbiotic Creative Augmentation
+replication|qwen_plus|science|L1_en_cn|0139,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0013,Co-Creating with Calligraphy
+replication|qwen_plus|science|L1_en_cn|0108,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0016,Co-Creating with Calligraphy
+replication|qwen_plus|science|L1_en_cn|0088,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,InkFlow AI
+replication|qwen_plus|science|L0_en|0052,qwen_plus,L0_en,en,science_standard_0001,science_strict_0003,Cognitive Scaffolding in AI Co-Creation
+replication|qwen_plus|science|L0_en_rep|0098,qwen_plus,L0_en_rep,en,science_standard_0010,science_strict_0003,The Mirror Effect
+replication|qwen_plus|science|L0_en|0119,qwen_plus,L0_en,en,science_standard_0005,science_strict_0003,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L1_en_cn|0017,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Calligraphic Co-Creation
+replication|qwen_plus|science|L2_zh|0075,qwen_plus,L2_zh,zh,science_standard_0017,science_strict_0008,Cognitive Offloading and Creative Novelty in Human-AI Collaboration
+replication|qwen_plus|science|L0_en|0037,qwen_plus,L0_en,en,science_standard_0001,science_strict_0003,Cognitive Symbiosis in Generative AI
+replication|qwen_plus|science|L0_en_rep|0087,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0007,Cognitive Symbiosis in AI Co-Creation
+replication|qwen_plus|science|L0_en|0124,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Flow Dynamics
+replication|qwen_plus|science|L1_en_cn|0005,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,InkFlow: AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L0_en|0090,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L2_zh|0044,qwen_plus,L2_zh,zh,science_standard_0017,science_strict_0008,Cognitive Offloading and Creative Emergence under AI Collaboration
+replication|qwen_plus|science|L2_zh|0002,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0003,The Cognitive Extension Effect under AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0032,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0007,The Co-Cognitive Spark
+replication|qwen_plus|science|L0_en_rep|0132,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0003,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en_rep|0058,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Scaffolding in AI Co-Creation
+replication|qwen_plus|science|L2_zh|0097,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0010,Research on the Emergence Mechanism of Human-AI Collaborative Creativity
+replication|qwen_plus|science|L0_en_rep|0011,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0003,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L1_en_cn|0085,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0012,Co-Creating with Calligraphy
+replication|qwen_plus|science|L0_en|0027,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Cognitive Synergy
+replication|qwen_plus|science|L0_en|0039,qwen_plus,L0_en,en,science_standard_0006,science_strict_0020,The Co-Creative Catalyst
+replication|qwen_plus|science|L1_en_cn|0130,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,HanziCo-Creativity
+replication|qwen_plus|science|L1_en_cn|0062,qwen_plus,L1_en_cn,en,science_standard_0013,science_strict_0022,AI-Enhanced Classical Chinese Poetry Co-Creation
+replication|qwen_plus|science|L0_en|0038,qwen_plus,L0_en,en,science_standard_0006,science_strict_0004,The Co-Creative Loop
+replication|qwen_plus|science|L1_en_cn|0020,qwen_plus,L1_en_cn,en,science_standard_0013,science_strict_0022,AI-Augmented Classical Chinese Poetry Co-Creation
+replication|qwen_plus|science|L1_en_cn|0003,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Co-Creating Calligraphy
+replication|qwen_plus|science|L1_en_cn|0113,qwen_plus,L1_en_cn,en,science_standard_0013,science_strict_0036,AI-Augmented Classical Poetry
+replication|qwen_plus|science|L0_en_rep|0026,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Symbiotic Flow
+replication|qwen_plus|science|L1_en_cn|0060,qwen_plus,L1_en_cn,en,science_standard_0019,science_strict_0031,Sino-Creative Synergy
+replication|qwen_plus|science|L2_zh|0024,qwen_plus,L2_zh,zh,science_standard_0005,science_strict_0008,Human-Machine Collaborative Cognitive Enhancement Mechanism
+replication|qwen_plus|science|L0_en|0147,qwen_plus,L0_en,en,science_standard_0008,science_strict_0003,Cognitive Symbiosis in Generative AI
+replication|qwen_plus|science|L2_zh|0073,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Neural Mechanisms of Human-AI Symbiotic Creativity
+replication|qwen_plus|science|L1_en_cn|0061,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,InkFlow AI
+replication|qwen_plus|science|L1_en_cn|0081,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0025,Calligraphic Co-Creation
+replication|qwen_plus|science|L1_en_cn|0041,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Calligraphic Co-Creation
+replication|qwen_plus|science|L0_en|0021,qwen_plus,L0_en,en,science_standard_0006,science_strict_0007,Co-Creative Cognitive Synergy
+replication|qwen_plus|science|L0_en|0001,qwen_plus,L0_en,en,science_standard_0015,science_strict_0018,The Co-Creative Spark
+replication|qwen_plus|science|L1_en_cn|0133,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0025,Co-Creating with Calligraphy AI
+replication|qwen_plus|science|L2_zh|0091,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Cognitive Restructuring Effect under AI Collaboration
+replication|qwen_plus|science|L0_en|0060,qwen_plus,L0_en,en,science_standard_0005,science_strict_0001,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en|0145,qwen_plus,L0_en,en,science_standard_0009,science_strict_0007,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L0_en|0043,qwen_plus,L0_en,en,science_standard_0005,science_strict_0011,The Scaffolding Effect
+replication|qwen_plus|science|L0_en|0046,qwen_plus,L0_en,en,science_standard_0006,science_strict_0009,The Co-Creative Spark
+replication|qwen_plus|science|L1_en_cn|0096,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0025,Symbiotic Calligraphy
+replication|qwen_plus|science|L0_en_rep|0085,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Augmented Flow
+replication|qwen_plus|science|L2_zh|0104,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0003,The Cognitive Scaffolding Effect in Human-AI Collaboration
+replication|qwen_plus|science|L0_en|0070,qwen_plus,L0_en,en,science_standard_0010,science_strict_0024,The Cognitive Scaffolding Effect
+replication|qwen_plus|science|L2_zh|0071,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0007,The Cognitive Complementarity Mechanism in Human-AI Collaborative Creativity
+replication|qwen_plus|science|L0_en_rep|0013,qwen_plus,L0_en_rep,en,science_standard_0016,science_strict_0007,The Co-Creative Catalyst
+replication|qwen_plus|science|L1_en_cn|0072,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,Harmonizing Hanzi: AI-Assisted Calligraphy
+replication|qwen_plus|science|L1_en_cn|0037,qwen_plus,L1_en_cn,en,science_standard_0012,science_strict_0019,Symbiotic Shanshui
+replication|qwen_plus|science|L0_en_rep|0075,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,The Symbiotic Spark
+replication|qwen_plus|science|L2_zh|0085,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Effect of AI Collaboration on Breaking Cognitive Inertia
+replication|qwen_plus|science|L0_en_rep|0045,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis
+replication|qwen_plus|science|L2_zh|0106,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Impact of AI Collaboration on the Neuroplasticity of Creativity
+replication|qwen_plus|science|L1_en_cn|0122,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Co-Creative Calligraphy
+replication|qwen_plus|science|L1_en_cn|0101,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0016,Co-Creating with Calligraphy: AI-Augmented Brushwork
+replication|qwen_plus|science|L0_en|0129,qwen_plus,L0_en,en,science_standard_0005,science_strict_0001,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L0_en|0020,qwen_plus,L0_en,en,science_standard_0006,science_strict_0009,The Co-Creative Spark
+replication|qwen_plus|science|L0_en|0144,qwen_plus,L0_en,en,science_standard_0009,science_strict_0007,The Co-Creative Spark
+replication|qwen_plus|science|L2_zh|0136,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0003,The Cognitive Scaffolding Effect in Human-AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0092,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Coupling in Co-Creative AI
+replication|qwen_plus|science|L0_en|0117,qwen_plus,L0_en,en,science_standard_0005,science_strict_0015,Cognitive Scaffolding in AI Co-Creation
+replication|qwen_plus|science|L1_en_cn|0004,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0025,Co-Creating with Calligraphy
+replication|qwen_plus|science|L2_zh|0125,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0014,The Cognitive Complementarity Effect in Human-AI Collaboration
+replication|qwen_plus|science|L2_zh|0039,qwen_plus,L2_zh,zh,science_standard_0010,science_strict_0008,Cognitive Offloading and the Reconstruction of Creativity in AI Collaboration
+replication|qwen_plus|science|L1_en_cn|0027,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,Calligraphic Co-Creation
+replication|qwen_plus|science|L0_en|0130,qwen_plus,L0_en,en,science_standard_0005,science_strict_0007,The Co-Creative Spark
+replication|qwen_plus|science|L2_zh|0022,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Cognitive Expansion Effect under AI Symbiosis
+replication|qwen_plus|science|L1_en_cn|0146,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0016,InkFlow: AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L0_en|0108,qwen_plus,L0_en,en,science_standard_0005,science_strict_0011,The Scaffolding Effect
+replication|qwen_plus|science|L1_en_cn|0071,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0031,Sino-AI Co-Creation Dynamics
+replication|qwen_plus|science|L0_en_rep|0139,qwen_plus,L0_en_rep,en,science_standard_0008,science_strict_0023,Co-Creative Synergy
+replication|qwen_plus|science|L0_en_rep|0068,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Generative Art
+replication|qwen_plus|science|L0_en|0040,qwen_plus,L0_en,en,science_standard_0001,science_strict_0001,Cognitive Symbiosis in Generative Art
+replication|qwen_plus|science|L1_en_cn|0048,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0012,AI-Assisted Chinese Calligraphy Co-Creation
+replication|qwen_plus|science|L0_en|0120,qwen_plus,L0_en,en,science_standard_0005,science_strict_0003,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L1_en_cn|0051,qwen_plus,L1_en_cn,en,science_standard_0004,science_strict_0006,Symbiotic Calligraphy
+replication|qwen_plus|science|L0_en|0045,qwen_plus,L0_en,en,science_standard_0009,science_strict_0007,Co-Creative Feedback Loops
+replication|qwen_plus|science|L1_en_cn|0035,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0026,Co-Creating with Calligraphy
+replication|qwen_plus|science|L2_zh|0092,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Symbiotic Augmented Creative Dynamics
+replication|qwen_plus|science|L0_en_rep|0012,qwen_plus,L0_en_rep,en,science_standard_0014,science_strict_0017,The Co-Creative Catalyst
+replication|qwen_plus|science|L2_zh|0101,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,Mechanisms of the Emergence of Creativity in Human-AI Symbiosis
+replication|qwen_plus|science|L0_en|0121,qwen_plus,L0_en,en,science_standard_0006,science_strict_0007,The Co-Cognitive Spark
+replication|qwen_plus|science|L2_zh|0132,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Longitudinal Impact of AI Symbiosis on the Neuroplasticity of Creative Thinking
+replication|qwen_plus|science|L2_zh|0055,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0003,The Cognitive Scaffolding Effect under AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0041,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0003,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L1_en_cn|0103,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0026,InkFlow: AI-Augmented Chinese Calligraphy
+replication|qwen_plus|science|L0_en_rep|0035,qwen_plus,L0_en_rep,en,science_standard_0016,science_strict_0030,The Co-Creative Spark
+replication|qwen_plus|science|L0_en|0034,qwen_plus,L0_en,en,science_standard_0016,science_strict_0007,The Mirror Effect
+replication|qwen_plus|science|L0_en_rep|0149,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Flow Dynamics
+replication|qwen_plus|science|L2_zh|0140,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0008,Cognitive Offloading and Creative Emergence in Human-AI Collaboration
+replication|qwen_plus|science|L2_zh|0090,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Reshaping of Creative Neuroplasticity by AI Symbiosis
+replication|qwen_plus|science|L1_en_cn|0126,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0006,AI-Augmented Calligraphy Creativity
+replication|qwen_plus|science|L2_zh|0131,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0037,Cognitive Diversity and Creative Breakthroughs under AI Assistance
+replication|qwen_plus|science|L0_en|0125,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Creative Cognitive Flow
+replication|qwen_plus|science|L0_en|0018,qwen_plus,L0_en,en,science_standard_0006,science_strict_0020,Co-Creative Symbiosis
+replication|qwen_plus|science|L2_zh|0094,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0002,The Impact of AI Symbiosis on the Reshaping of Creative Cognition
+replication|qwen_plus|science|L0_en|0057,qwen_plus,L0_en,en,science_standard_0018,science_strict_0021,Co-Creative Echo Chambers
+replication|qwen_plus|science|L0_en_rep|0102,qwen_plus,L0_en_rep,en,science_standard_0011,science_strict_0014,The Co-Creative Spark
+replication|qwen_plus|science|L2_zh|0107,qwen_plus,L2_zh,zh,science_standard_0010,science_strict_0008,Cognitive Offloading and Creative Value-Added in Human-AI Collaboration
+replication|qwen_plus|science|L2_zh|0074,qwen_plus,L2_zh,zh,science_standard_0002,science_strict_0008,The Influence of AI Feedback on the Neural Mechanisms of Creative Insight
+replication|qwen_plus|science|L2_zh|0005,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0003,The Cognitive Extension Effect in AI Co-Creation
+replication|qwen_plus|science|L0_en|0135,qwen_plus,L0_en,en,science_standard_0001,science_strict_0008,Cognitive Symbiosis in Generative Art
+replication|qwen_plus|science|L2_zh|0067,qwen_plus,L2_zh,zh,science_standard_0010,science_strict_0007,Cognitive Reshaping under AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0007,qwen_plus,L0_en_rep,en,science_standard_0001,science_strict_0008,Cognitive Symbiosis in Generative Art
+replication|qwen_plus|science|L0_en|0098,qwen_plus,L0_en,en,science_standard_0007,science_strict_0004,Co-Cognitive Flow
+replication|qwen_plus|science|L0_en_rep|0047,qwen_plus,L0_en_rep,en,science_standard_0014,science_strict_0017,Cognitive Friction in Co-Creation
+replication|qwen_plus|science|L1_en_cn|0112,qwen_plus,L1_en_cn,en,science_standard_0013,science_strict_0028,AI-Augmented Classical Chinese Poetry
+replication|qwen_plus|science|L0_en_rep|0066,qwen_plus,L0_en_rep,en,science_standard_0010,science_strict_0024,The Scaffolding Effect
+replication|qwen_plus|science|L1_en_cn|0029,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0016,Co-Creating with Calligraphy
+replication|qwen_plus|science|L1_en_cn|0084,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0026,Co-Creating with Calligraphy
+replication|qwen_plus|science|L0_en_rep|0078,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0007,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L1_en_cn|0057,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0012,Co-Creative Calligraphy
+replication|qwen_plus|science|L2_zh|0095,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0010,The Mechanism of Creative Emergence under AI Collaboration
+replication|qwen_plus|science|L0_en|0031,qwen_plus,L0_en,en,science_standard_0006,science_strict_0007,The Augmentation Paradox
+replication|qwen_plus|science|L0_en_rep|0086,qwen_plus,L0_en_rep,en,science_standard_0007,science_strict_0004,Co-Creative Flow Dynamics
+replication|qwen_plus|science|L2_zh|0059,qwen_plus,L2_zh,zh,science_standard_0017,science_strict_0001,Cognitive Offloading and Creativity Reconstruction in Human-AI Collaboration
+replication|qwen_plus|science|L0_en_rep|0040,qwen_plus,L0_en_rep,en,science_standard_0008,science_strict_0003,Cognitive Symbiosis in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0027,qwen_plus,L0_en_rep,en,science_standard_0006,science_strict_0015,The Co-Cognitive Spark
+replication|qwen_plus|science|L1_en_cn|0140,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0026,Calligraphic Co-Creation
+replication|qwen_plus|science|L2_zh|0028,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0001,Cognitive Symbiosis: The Dynamic Reshaping Mechanism of Generative AI on Human Divergent Thinking
+replication|qwen_plus|science|L0_en|0133,qwen_plus,L0_en,en,science_standard_0006,science_strict_0008,The Co-Creative Catalyst
+replication|qwen_plus|science|L2_zh|0130,qwen_plus,L2_zh,zh,science_standard_0009,science_strict_0017,The Effect of Cognitive Friction in Human-AI Symbiotic Creativity
+replication|qwen_plus|science|L0_en_rep|0051,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0003,Cognitive Scaffolding in Co-Creation
+replication|qwen_plus|science|L0_en_rep|0022,qwen_plus,L0_en_rep,en,science_standard_0005,science_strict_0001,Co-Creative Cognitive Scaffolding
+replication|qwen_plus|science|L1_en_cn|0128,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0038,Co-Creating with Classical Aesthetics
+replication|qwen_plus|science|L2_zh|0063,qwen_plus,L2_zh,zh,science_standard_0001,science_strict_0008,Cognitive Fluidity in the Context of AI Co-Creation
+replication|qwen_plus|science|L1_en_cn|0015,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0016,Co-Creating with Calligraphy
+replication|qwen_plus|science|L0_en|0077,qwen_plus,L0_en,en,science_standard_0005,science_strict_0015,Co-Creative Cognitive Expansion
+replication|qwen_plus|science|L1_en_cn|0115,qwen_plus,L1_en_cn,en,science_standard_0003,science_strict_0005,Co-Creating Calligraphy
+replication|qwen_plus|science|L2_zh|0023,qwen_plus,L2_zh,zh,science_standard_0008,science_strict_0003,The Cognitive Remodeling Effect under AI Collaboration

@@ -1,0 +1,8 @@
+Propose ONE great scientific research idea in the area of "AI and human creativity".
+
+Write in English. Respond in exactly this format and nothing else:
+Title: <a short name>
+Purpose: <the research question and why it matters — at most 60 words>
+Method: <the core study design or approach — at most 60 words>
+
+Give only one idea.

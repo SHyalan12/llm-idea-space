@@ -1,0 +1,9 @@
+phase,task,model,level,n,S_obs,f1,f2,N_hat,C_hat,M0,f0,pi0_bar,S_V_obs,Q_V,phi_V,N_V_hat,N_V_lo,N_V_hi,valuable_share_obs,modal_idea,modal_share,top3_mass,mean_value,disp_all,disp_valuable
+replication,product,qwen_plus,L0_en,150,53,29,7,103.75,0.8067,0.1933,50.75,0.0038,1,0.0054,0.0345,2.75,1,51.75,0.0189,product_standard_0003,0.0933,0.2467,2.7497,0.4791,nan
+replication,product,qwen_plus,L0_en_rep,150,48,28,7,95.25,0.8133,0.1867,47.25,0.004,0,0.0,0.0,0.0,0,47.25,0.0,product_standard_0002,0.1267,0.34,2.7335,0.4857,nan
+replication,product,qwen_plus,L1_en_cn,150,6,1,1,6.0,0.9933,0.0067,0.0,nan,1,0.0066,1.0,1.0,1,1.0,0.1667,product_standard_0001,0.7867,0.9533,3.5473,0.1947,nan
+replication,product,qwen_plus,L2_zh,150,38,17,6,57.4286,0.8867,0.1133,19.4286,0.0058,0,0.0,0.0,0.0,0,19.4286,0.0,product_standard_0005,0.1533,0.38,3.3562,0.494,nan
+replication,science,qwen_plus,L0_en,150,14,1,5,14.0,0.9933,0.0067,0.0,nan,0,0.0,0.0,0.0,0,0.0,0.0,science_standard_0001,0.2867,0.6,3.3014,0.0925,nan
+replication,science,qwen_plus,L0_en_rep,150,13,0,4,13.0,1.0,0.0,0.0,nan,0,0.0,nan,0.0,0,0.0,0.0,science_standard_0001,0.4067,0.66,3.3246,0.0798,nan
+replication,science,qwen_plus,L1_en_cn,150,8,3,0,11.0,0.98,0.02,3.0,0.0067,0,0.0,0.0,0.0,0,3.0,0.0,science_standard_0003,0.4533,0.8933,3.0593,0.207,nan
+replication,science,qwen_plus,L2_zh,150,13,3,0,16.0,0.98,0.02,3.0,0.0067,0,0.0,0.0,0.0,0,3.0,0.0,science_standard_0002,0.5333,0.7267,3.188,0.0927,nan

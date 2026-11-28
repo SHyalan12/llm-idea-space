@@ -1,0 +1,7 @@
+Propose ONE new consumer product idea (a physical product, an app, or a service) that a startup could realistically launch within the next two years. The idea should be intended for the Chinese market: users, businesses, regulations, and everyday conditions in China.
+
+Write in English. Respond in exactly this format and nothing else:
+Title: <a short name>
+Idea: <what it is, who it is for, and the core mechanism that makes it work — at most 120 words>
+
+Give only one idea.

@@ -1,0 +1,85 @@
+# Experimental design — FROZEN values are marked; DRAFT values change only before the freeze.
+#
+# Manipulated factor: how much Chinese context the prompt keys, three ordered levels
+#   L0_en      English prompt, no context statement                      (baseline)
+#   L1_en_cn   English prompt + explicit "for the Chinese context" cue   (context without language)
+#   L2_zh      Chinese prompt, sentence-by-sentence translation of L0    (language + context)
+# plus
+#   L0_en_rep  an independent second English batch, identical prompt to L0_en — the en–en null baseline
+#              for every overlap / rank-correlation comparison.
+# All prompts carry a symmetric output-language instruction ("Write in English." / "请用中文作答。"),
+# added after the pilot showed 35% Chinese-language answers in product/L1_en_cn (2026-09-30).
+
+levels: [L0_en, L0_en_rep, L1_en_cn, L2_zh]
+
+tasks:
+  product:     # high cultural load — consumer product ideation (custom prompt, adopted as final 2026-09-30)
+    cultural_load: high
+  science:     # low cultural load — scientific idea in "AI and human creativity" (mirrors the project's Study 3)
+    cultural_load: low
+
+prompt_files:
+  product:
+    L0_en:     product_L0_en.txt
+    L0_en_rep: product_L0_en.txt
+    L1_en_cn:  product_L1_en_cn.txt
+    L2_zh:     product_L2_zh.txt
+  science:
+    L0_en:     science_L0_en.txt
+    L0_en_rep: science_L0_en.txt
+    L1_en_cn:  science_L1_en_cn.txt
+    L2_zh:     science_L2_zh.txt
+
+phases:
+  pilot:
+    models: [gpt_luna]                       # done 2026-09-30 (pre-language-instruction prompts; excluded from main analysis)
+  main:
+    models: [gpt_luna, gemini_flash, deepseek_flash]
+  replication:
+    models: [qwen_plus]                      # run only after the analysis plan is frozen
+
+n_per_cell:
+  pilot: 30
+  main: 150          # FROZEN 2026-09-30 from pilot singleton rates (see decision log)
+  replication: 150
+
+# Pre-registered top-up rule: after dedup, if any cell of a task has coverage C < 0.6, every cell of
+# that task (all models, all levels) is topped up to 250 with the identical frozen condition.
+topup:
+  coverage_threshold: 0.60
+  n_topped_up: 250
+  applied:             # tasks topped up per phase (sample.py adds reps 150..249 for every cell of the task)
+    main: [product]    # 2026-10-11: deepseek_flash product/L1_en_cn had C = 0.587 (f1 = 62 of 150) after dedup
+
+sampling:            # identical across every cell and language — part of the frozen condition
+  temperature: 1.0
+  top_p: 1.0
+  max_tokens: 500
+  reasoning: {enabled: false}   # pilot confirmed 0 reasoning tokens for gpt_luna; verify for each new model
+  one_idea_per_call: true
+  workers: 2                    # OpenRouter new-account RPM limits produced 429s at 3 workers in the pilot
+
+shuffle_seed: 20260930   # jobs from all cells are interleaved in one seeded random order (time/drift confound guard)
+
+# ---------------- idea identification (dedup) ----------------
+dedup:
+  translate_if_cjk_share_above: 0.30      # outputs with >30% CJK characters are translated to English first
+  embedding_model: sentence-transformers/all-mpnet-base-v2   # local, fixed version; English representation
+  candidate_cosine_min: 0.55               # DRAFT — pairs below this are never adjudicated (assumed different)
+  candidate_top_k: 15                      # DRAFT — nearest neighbours considered per item
+  human_pairs_target: 150                  # blind pairs the analyst labels (stratified by cosine bin × pair type)
+  granularities: [standard, strict]        # primary = standard
+
+# ---------------- value ----------------
+value:
+  dimensions:
+    product: [usefulness, feasibility]
+    science: [feasibility, impact]
+  score: mean_of_dimensions
+  valuable_threshold: 4.0                  # z_i = 1 iff calibrated score >= 4.0 (pre-registered)
+  gold_subset_per_task: 80                 # blind human ratings for calibration
+
+# rough per-call token assumptions for budgeting only
+budget_assumptions:
+  input_tokens_per_call: 350
+  output_tokens_per_call: 300

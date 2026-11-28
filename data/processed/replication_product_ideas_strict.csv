@@ -1,0 +1,106 @@
+idea_id,size,canonical_title,canonical_sample,n[qwen_plus|L0_en],n[qwen_plus|L0_en_rep],n[qwen_plus|L1_en_cn],n[qwen_plus|L2_zh]
+product_strict_0001,103,SilverSync Companion,replication|qwen_plus|product|L1_en_cn|0009,0,0,101,2
+product_strict_0002,60,Silver Companion,replication|qwen_plus|product|L2_zh|0012,0,0,8,52
+product_strict_0003,32,SilverSync,replication|qwen_plus|product|L1_en_cn|0144,0,0,30,2
+product_strict_0004,30,FreshTrace,replication|qwen_plus|product|L0_en_rep|0129,14,15,0,1
+product_strict_0005,29,NutriScan Lens,replication|qwen_plus|product|L0_en_rep|0096,11,17,0,1
+product_strict_0006,22,FitLeftover,replication|qwen_plus|product|L2_zh|0145,5,14,0,3
+product_strict_0007,21,SmartLabel,replication|qwen_plus|product|L0_en|0056,10,11,0,0
+product_strict_0008,15,FreshLock,replication|qwen_plus|product|L0_en|0083,7,8,0,0
+product_strict_0009,12,FreshTrace,replication|qwen_plus|product|L0_en_rep|0004,6,6,0,0
+product_strict_0010,12,FitPlate Smart Nutrition Scale,replication|qwen_plus|product|L2_zh|0062,5,0,0,7
+product_strict_0011,12,PantryPal,replication|qwen_plus|product|L0_en|0062,8,4,0,0
+product_strict_0012,11,Lüji Biaoqian,replication|qwen_plus|product|L2_zh|0081,4,5,0,2
+product_strict_0013,11,Zhiyi Tag,replication|qwen_plus|product|L2_zh|0001,4,1,0,6
+product_strict_0014,10,FitFridge AI,replication|qwen_plus|product|L2_zh|0014,5,0,0,5
+product_strict_0015,10,FreshTrack,replication|qwen_plus|product|L0_en_rep|0042,2,8,0,0
+product_strict_0016,9,FreshPrint,replication|qwen_plus|product|L0_en|0017,5,4,0,0
+product_strict_0017,9,Wardrobe Butler AI,replication|qwen_plus|product|L2_zh|0007,2,0,0,7
+product_strict_0018,8,Silver-Hair Smart Care Glasses,replication|qwen_plus|product|L2_zh|0060,2,2,2,2
+product_strict_0019,8,ReWear Hub,replication|qwen_plus|product|L0_en|0110,4,0,0,4
+product_strict_0020,8,NutriScan,replication|qwen_plus|product|L0_en_rep|0143,3,5,0,0
+product_strict_0021,7,FreshPrint Labels,replication|qwen_plus|product|L0_en_rep|0054,4,3,0,0
+product_strict_0022,7,NutriScan AR,replication|qwen_plus|product|L0_en_rep|0099,4,3,0,0
+product_strict_0023,6,SilverSync,replication|qwen_plus|product|L1_en_cn|0149,0,0,5,1
+product_strict_0024,6,Silver-Haired Smart Companion Mirror,replication|qwen_plus|product|L2_zh|0078,0,0,3,3
+product_strict_0025,6,FitPantry,replication|qwen_plus|product|L2_zh|0110,1,2,0,3
+product_strict_0026,5,Silver-Haired Reading Companion AI Photo Frame,replication|qwen_plus|product|L2_zh|0041,0,0,0,5
+product_strict_0027,5,EcoLoop Smart Lunch Box,replication|qwen_plus|product|L2_zh|0045,2,1,0,2
+product_strict_0028,5,FreshLoop,replication|qwen_plus|product|L0_en|0030,2,3,0,0
+product_strict_0029,5,智伴药盒 (SmartPill),replication|qwen_plus|product|L2_zh|0020,0,0,0,5
+product_strict_0030,4,LoopLabel,replication|qwen_plus|product|L0_en|0071,3,1,0,0
+product_strict_0031,4,SkillSwap,replication|qwen_plus|product|L2_zh|0050,0,0,0,4
+product_strict_0032,4,RePlate,replication|qwen_plus|product|L0_en_rep|0084,0,1,0,3
+product_strict_0033,4,EcoLoop Bin,replication|qwen_plus|product|L0_en_rep|0043,1,2,0,1
+product_strict_0034,3,鲜刻 (FreshPrint),replication|qwen_plus|product|L2_zh|0129,0,0,0,3
+product_strict_0035,3,BloomBox,replication|qwen_plus|product|L0_en|0079,1,2,0,0
+product_strict_0036,3,SkillSwap Local,replication|qwen_plus|product|L0_en_rep|0069,0,2,0,1
+product_strict_0037,3,FitCheck AI,replication|qwen_plus|product|L0_en|0140,3,0,0,0
+product_strict_0038,3,FitCycle Circular Subscription Platform,replication|qwen_plus|product|L2_zh|0098,0,0,0,3
+product_strict_0039,3,FreshPrint,replication|qwen_plus|product|L0_en|0082,1,2,0,0
+product_strict_0040,3,ReWear,replication|qwen_plus|product|L0_en|0007,1,1,0,1
+product_strict_0041,3,EchoPatch,replication|qwen_plus|product|L0_en|0143,2,1,0,0
+product_strict_0042,2,忆录AI,replication|qwen_plus|product|L2_zh|0117,0,1,0,1
+product_strict_0043,2,FreshPrint,replication|qwen_plus|product|L0_en|0122,1,1,0,0
+product_strict_0044,2,Wardrobe Loop Station,replication|qwen_plus|product|L2_zh|0003,0,0,0,2
+product_strict_0045,2,FitMate AI Personal Trainer Mirror,replication|qwen_plus|product|L2_zh|0144,0,0,0,2
+product_strict_0046,2,FreshPrint,replication|qwen_plus|product|L0_en_rep|0147,0,2,0,0
+product_strict_0047,2,SmartSoil,replication|qwen_plus|product|L0_en|0084,1,1,0,0
+product_strict_0048,2,FreshPrint,replication|qwen_plus|product|L0_en|0011,2,0,0,0
+product_strict_0049,2,LoopLock,replication|qwen_plus|product|L0_en_rep|0010,1,1,0,0
+product_strict_0050,2,ReFit Mirror,replication|qwen_plus|product|L0_en|0126,1,1,0,0
+product_strict_0051,2,SmartPatch,replication|qwen_plus|product|L0_en|0118,2,0,0,0
+product_strict_0052,2,绿历 (GreenCal),replication|qwen_plus|product|L2_zh|0077,0,0,0,2
+product_strict_0053,2,ReFillable,replication|qwen_plus|product|L0_en_rep|0012,0,2,0,0
+product_strict_0054,1,FitPrint,replication|qwen_plus|product|L0_en_rep|0005,0,1,0,0
+product_strict_0055,1,智适筷,replication|qwen_plus|product|L2_zh|0032,0,0,0,1
+product_strict_0056,1,静界 (ZenScope),replication|qwen_plus|product|L2_zh|0142,0,0,0,1
+product_strict_0057,1,Zhijing Xihuzhan,replication|qwen_plus|product|L2_zh|0084,0,0,0,1
+product_strict_0058,1,ChillPatch,replication|qwen_plus|product|L0_en|0149,1,0,0,0
+product_strict_0059,1,QuietNest,replication|qwen_plus|product|L0_en|0050,1,0,0,0
+product_strict_0060,1,PatchPal,replication|qwen_plus|product|L0_en|0137,1,0,0,0
+product_strict_0061,1,EcoPrint,replication|qwen_plus|product|L0_en_rep|0145,0,1,0,0
+product_strict_0062,1,FitPrint 3D-Printed Insole Customization Service Station,replication|qwen_plus|product|L2_zh|0018,0,0,0,1
+product_strict_0063,1,FitCycle Ingredient Circular Subscription,replication|qwen_plus|product|L2_zh|0076,0,0,0,1
+product_strict_0064,1,EcoTag,replication|qwen_plus|product|L0_en_rep|0064,0,1,0,0
+product_strict_0065,1,ChillPill,replication|qwen_plus|product|L0_en_rep|0140,0,1,0,0
+product_strict_0066,1,PatchPilot,replication|qwen_plus|product|L0_en_rep|0107,0,1,0,0
+product_strict_0067,1,职通AI,replication|qwen_plus|product|L2_zh|0135,0,0,0,1
+product_strict_0068,1,SnapShade,replication|qwen_plus|product|L0_en|0105,1,0,0,0
+product_strict_0069,1,SkillSwap AI,replication|qwen_plus|product|L2_zh|0096,0,0,0,1
+product_strict_0070,1,FreshPrint,replication|qwen_plus|product|L0_en|0000,1,0,0,0
+product_strict_0071,1,FreshPrint,replication|qwen_plus|product|L0_en_rep|0113,0,1,0,0
+product_strict_0072,1,EcoLoop Smart Packaging Recycling Station,replication|qwen_plus|product|L2_zh|0034,0,0,0,1
+product_strict_0073,1,PatchPrint,replication|qwen_plus|product|L0_en|0112,1,0,0,0
+product_strict_0074,1,ChillPatch,replication|qwen_plus|product|L0_en_rep|0105,0,1,0,0
+product_strict_0075,1,EcoLock,replication|qwen_plus|product|L0_en|0087,1,0,0,0
+product_strict_0076,1,LoopLens,replication|qwen_plus|product|L0_en_rep|0109,0,1,0,0
+product_strict_0077,1,LoopLens,replication|qwen_plus|product|L0_en|0092,1,0,0,0
+product_strict_0078,1,FreshPrint,replication|qwen_plus|product|L0_en|0012,1,0,0,0
+product_strict_0079,1,FreshTrack Smart Clip,replication|qwen_plus|product|L0_en|0107,1,0,0,0
+product_strict_0080,1,Yuliangbao,replication|qwen_plus|product|L2_zh|0047,0,0,0,1
+product_strict_0081,1,FreshTrace Sticker,replication|qwen_plus|product|L0_en|0033,1,0,0,0
+product_strict_0082,1,LoopLens,replication|qwen_plus|product|L0_en|0058,1,0,0,0
+product_strict_0083,1,FridgeSense,replication|qwen_plus|product|L0_en_rep|0034,0,1,0,0
+product_strict_0084,1,Silver Smart Connect Box,replication|qwen_plus|product|L2_zh|0068,0,0,0,1
+product_strict_0085,1,FreshPrint,replication|qwen_plus|product|L0_en|0067,1,0,0,0
+product_strict_0086,1,SkillSwap,replication|qwen_plus|product|L2_zh|0099,0,0,0,1
+product_strict_0087,1,LoopTag,replication|qwen_plus|product|L0_en_rep|0120,0,1,0,0
+product_strict_0088,1,ReUseLoop,replication|qwen_plus|product|L0_en_rep|0119,0,1,0,0
+product_strict_0089,1,EcoLoop Bottle,replication|qwen_plus|product|L0_en|0111,1,0,0,0
+product_strict_0090,1,SilverSync,replication|qwen_plus|product|L1_en_cn|0143,0,0,1,0
+product_strict_0091,1,PatchPal,replication|qwen_plus|product|L0_en|0061,1,0,0,0
+product_strict_0092,1,FreshPrint,replication|qwen_plus|product|L0_en_rep|0032,0,1,0,0
+product_strict_0093,1,ReWear Hub,replication|qwen_plus|product|L0_en_rep|0132,0,1,0,0
+product_strict_0094,1,FitCycle Smart Fresh Produce Recycling Station,replication|qwen_plus|product|L2_zh|0097,0,0,0,1
+product_strict_0095,1,EchoTag,replication|qwen_plus|product|L0_en|0147,1,0,0,0
+product_strict_0096,1,智享订阅管家,replication|qwen_plus|product|L2_zh|0071,0,0,0,1
+product_strict_0097,1,FreshPrint,replication|qwen_plus|product|L0_en_rep|0013,0,1,0,0
+product_strict_0098,1,EchoLoop,replication|qwen_plus|product|L0_en|0144,1,0,0,0
+product_strict_0099,1,EchoPatch,replication|qwen_plus|product|L0_en_rep|0139,0,1,0,0
+product_strict_0100,1,EcoTag Smart Label,replication|qwen_plus|product|L0_en|0125,1,0,0,0
+product_strict_0101,1,PatchPort,replication|qwen_plus|product|L0_en|0018,1,0,0,0
+product_strict_0102,1,SmartPatch,replication|qwen_plus|product|L0_en|0057,1,0,0,0
+product_strict_0103,1,ShelfScan,replication|qwen_plus|product|L0_en_rep|0078,0,1,0,0
+product_strict_0104,1,SmartPatch,replication|qwen_plus|product|L0_en_rep|0040,0,1,0,0
+product_strict_0105,1,FitCycle Circular Fitness Wear,replication|qwen_plus|product|L2_zh|0023,0,0,0,1

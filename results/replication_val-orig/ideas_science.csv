@@ -1,0 +1,24 @@
+idea_id,canonical_title,size,n_models,models,levels,zh_origin_share,value_mean,valuable,x,y,nearest_idea,nearest_cosine,n[qwen_plus|L0_en],n[qwen_plus|L0_en_rep],n[qwen_plus|L1_en_cn],n[qwen_plus|L2_zh],pi[qwen_plus|L0_en],pi[qwen_plus|L0_en_rep],pi[qwen_plus|L1_en_cn],pi[qwen_plus|L2_zh]
+science_standard_0001,Cognitive Symbiosis,120,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.133,3.814,0,-0.1704,-0.0196,science_standard_0006,0.9777,43,61,0,16,0.2848,0.4067,0.0,0.1045
+science_standard_0002,Cognitive Symbiosis: The Impact of AI on the Neural Mechanisms of Divergent Thinking,107,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.748,3.535,0,-0.2715,-0.0907,science_standard_0008,0.9733,18,9,0,80,0.1192,0.06,0.0,0.5227
+science_standard_0003,AI-Mediated Calligraphy Co-Creation,68,1,qwen_plus,L1_en_cn,0.0,3.408,0,0.5094,-0.0548,science_standard_0004,0.9982,0,0,68,0,0.0,0.0,0.4443,0.0
+science_standard_0004,Harmony in Co-Creation,56,1,qwen_plus,L1_en_cn,0.0,3.42,0,0.5043,-0.0703,science_standard_0003,0.9982,0,0,56,0,0.0,0.0,0.3659,0.0
+science_standard_0005,Co-Creative Cognitive Scaffolding,50,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.14,3.739,0,-0.2203,-0.0443,science_standard_0001,0.9774,24,19,0,7,0.1589,0.1267,0.0,0.0457
+science_standard_0006,The Co-Creative Catalyst,48,1,qwen_plus,L0_en+L0_en_rep+L1_en_cn+L2_zh,0.104,3.84,0,-0.2331,0.0383,science_standard_0011,0.9795,23,19,1,5,0.1523,0.1267,0.0065,0.0327
+science_standard_0007,Co-Creative Flow Dynamics,38,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.079,3.624,0,-0.1371,-0.0527,science_standard_0009,0.9265,17,18,0,3,0.1126,0.12,0.0,0.0196
+science_standard_0008,Symbiotic Creative Augmentation,16,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.812,3.699,0,-0.2821,-0.0241,science_standard_0011,0.9768,1,2,0,13,0.0066,0.0133,0.0,0.0849
+science_standard_0009,The Boundaries of Creative Emergence under AI Collaboration,15,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.4,3.833,0,-0.2466,0.0061,science_standard_0006,0.9695,7,2,0,6,0.0464,0.0133,0.0,0.0392
+science_standard_0010,Co-Creative Cognitive Offloading,12,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.583,3.839,0,-0.26,-0.0729,science_standard_0011,0.9657,2,3,0,7,0.0132,0.02,0.0,0.0457
+science_standard_0011,Co-Creative Cognitive Scaffolding,11,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.364,3.673,0,-0.2777,0.0356,science_standard_0006,0.9795,2,5,0,4,0.0132,0.0333,0.0,0.0261
+science_standard_0012,Symbiotic Shanshui,10,1,qwen_plus,L1_en_cn,0.0,3.347,0,0.5151,-0.1023,science_standard_0004,0.9466,0,0,10,0,0.0,0.0,0.0653,0.0
+science_standard_0013,AI-Assisted Classical Chinese Poetry,9,1,qwen_plus,L1_en_cn,0.0,3.858,0,0.4693,0.3168,science_standard_0019,0.8246,0,0,9,0,0.0,0.0,0.0588,0.0
+science_standard_0014,Cognitive Friction in Co-Creation,7,1,qwen_plus,L0_en+L0_en_rep,0.0,3.904,0,-0.1197,0.0085,science_standard_0009,0.9222,3,4,0,0,0.0199,0.0267,0.0,0.0
+science_standard_0015,The Co-Creative Spark,7,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.143,3.904,0,-0.1779,0.1412,science_standard_0016,0.9744,2,4,0,1,0.0132,0.0267,0.0,0.0065
+science_standard_0016,The Co-Creative Catalyst,6,1,qwen_plus,L0_en+L0_en_rep,0.0,3.89,0,-0.222,0.1486,science_standard_0015,0.9744,4,2,0,0,0.0265,0.0133,0.0,0.0
+science_standard_0017,Cognitive Offloading and Creative Insight under AI Collaboration,6,1,qwen_plus,L2_zh,1.0,3.604,0,-0.271,-0.1865,science_standard_0002,0.9521,0,0,0,6,0.0,0.0,0.0,0.0392
+science_standard_0018,The Echo Chamber Effect,4,1,qwen_plus,L0_en+L0_en_rep,0.0,4.184,1,0.0026,0.2751,science_standard_0001,0.8824,2,2,0,0,0.0132,0.0133,0.0,0.0
+science_standard_0019,AI-Assisted Chuangyi,4,1,qwen_plus,L1_en_cn,0.0,3.843,0,0.3711,0.0163,science_standard_0004,0.9347,0,0,4,0,0.0,0.0,0.0261,0.0
+science_standard_0020,The Muse Paradox,3,1,qwen_plus,L0_en+L2_zh,0.333,3.413,0,0.0077,-0.24,science_standard_0001,0.8837,2,0,0,1,0.0132,0.0,0.0,0.0065
+science_standard_0021,Harmony in Co-Creation,1,1,qwen_plus,L1_en_cn,0.0,3.413,0,0.2723,-0.1494,science_standard_0019,0.784,0,0,1,0,0.0,0.0,0.0065,0.0
+science_standard_0022,Co-Creating with Classical Chinese Aesthetics,1,1,qwen_plus,L1_en_cn,0.0,3.986,0,0.4384,-0.0222,science_standard_0012,0.8382,0,0,1,0,0.0,0.0,0.0065,0.0
+science_standard_0023,Cognitive Symbiosis Loop,1,1,qwen_plus,L2_zh,1.0,3.413,0,-0.201,0.1435,science_standard_0009,0.9051,0,0,0,1,0.0,0.0,0.0,0.0065

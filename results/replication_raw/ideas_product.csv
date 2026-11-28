@@ -1,0 +1,101 @@
+idea_id,canonical_title,size,n_models,models,levels,zh_origin_share,value_mean,valuable,x,y,nearest_idea,nearest_cosine,n[qwen_plus|L0_en],n[qwen_plus|L0_en_rep],n[qwen_plus|L1_en_cn],n[qwen_plus|L2_zh],pi[qwen_plus|L0_en],pi[qwen_plus|L0_en_rep],pi[qwen_plus|L1_en_cn],pi[qwen_plus|L2_zh]
+product_standard_0001,SilverSync Companion,132,1,qwen_plus,L1_en_cn+L2_zh,0.106,3.549,0,-0.5212,-0.142,product_standard_0008,0.9664,0,0,118,14,0.0,0.0,0.7814,0.0828
+product_standard_0002,FitLeftover,43,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.256,2.988,0,0.2593,0.0283,product_standard_0020,0.9333,13,19,0,11,0.0699,0.103,0.0,0.065
+product_standard_0003,FreshTrace,30,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.033,2.417,0,0.3178,0.1569,product_standard_0010,0.9552,14,15,0,1,0.0753,0.0813,0.0,0.0059
+product_standard_0004,NutriScan Lens,25,1,qwen_plus,L0_en+L0_en_rep,0.0,2.08,0,0.1627,0.3574,product_standard_0011,0.9443,8,17,0,0,0.043,0.0922,0.0,0.0
+product_standard_0005,Yinfa Zhiban,23,1,qwen_plus,L2_zh,1.0,3.87,0,-0.58,-0.1046,product_standard_0007,0.9882,0,0,0,23,0.0,0.0,0.0,0.136
+product_standard_0006,SmartLabel,21,1,qwen_plus,L0_en+L0_en_rep,0.0,2.833,0,0.2828,0.1031,product_standard_0012,0.9744,10,11,0,0,0.0538,0.0596,0.0,0.0
+product_standard_0007,Silver-Haired Reading Companion AI Photo Frame,20,1,qwen_plus,L2_zh,1.0,3.8,0,-0.5682,-0.1098,product_standard_0005,0.9882,0,0,0,20,0.0,0.0,0.0,0.1182
+product_standard_0008,SilverSync,20,1,qwen_plus,L1_en_cn,0.0,3.425,0,-0.5349,-0.1906,product_standard_0001,0.9664,0,0,20,0,0.0,0.0,0.1324,0.0
+product_standard_0009,FreshLock,15,1,qwen_plus,L0_en+L0_en_rep,0.0,2.6,0,0.3335,0.2207,product_standard_0003,0.9184,7,8,0,0,0.0376,0.0434,0.0,0.0
+product_standard_0010,FreshTrace,14,1,qwen_plus,L0_en+L0_en_rep,0.0,2.679,0,0.3283,0.1351,product_standard_0003,0.9552,8,6,0,0,0.043,0.0325,0.0,0.0
+product_standard_0011,NutriScan Lens,13,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.231,2.385,0,0.1816,0.3423,product_standard_0004,0.9443,5,5,0,3,0.0269,0.0271,0.0,0.0177
+product_standard_0012,FrescoTag,12,1,qwen_plus,L0_en+L0_en_rep,0.0,3.0,0,0.2989,0.1022,product_standard_0006,0.9744,4,8,0,0,0.0215,0.0434,0.0,0.0
+product_standard_0013,Lüji Biaoqian,11,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.182,2.682,0,0.2635,-0.1879,product_standard_0096,0.8928,4,5,0,2,0.0215,0.0271,0.0,0.0118
+product_standard_0014,FitPlate Smart Nutrition Scale,11,1,qwen_plus,L0_en+L2_zh,0.455,2.909,0,0.1329,0.2418,product_standard_0011,0.8554,6,0,0,5,0.0323,0.0,0.0,0.0296
+product_standard_0015,Silver-Haired Smart Companion Mirror,11,1,qwen_plus,L1_en_cn+L2_zh,0.636,3.864,0,-0.5429,-0.085,product_standard_0005,0.9199,0,0,4,7,0.0,0.0,0.0265,0.0414
+product_standard_0016,Zhiyi Tag,11,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.545,2.682,0,0.0564,-0.2147,product_standard_0036,0.8318,4,1,0,6,0.0215,0.0054,0.0,0.0355
+product_standard_0017,FreshPrint,9,1,qwen_plus,L0_en+L0_en_rep,0.0,2.722,0,0.2613,-0.1551,product_standard_0049,0.9608,5,4,0,0,0.0269,0.0217,0.0,0.0
+product_standard_0018,SkillSwap,9,1,qwen_plus,L0_en_rep+L2_zh,0.778,3.389,0,-0.2221,-0.4025,product_standard_0086,0.6423,0,2,0,7,0.0,0.0108,0.0,0.0414
+product_standard_0019,Wardrobe Butler AI,9,1,qwen_plus,L0_en+L2_zh,0.778,3.056,0,-0.0209,-0.3162,product_standard_0022,0.8983,2,0,0,7,0.0108,0.0,0.0,0.0414
+product_standard_0020,FreshPrint Labels,9,1,qwen_plus,L0_en+L0_en_rep,0.0,2.889,0,0.3381,0.1202,product_standard_0012,0.9437,5,4,0,0,0.0269,0.0217,0.0,0.0
+product_standard_0021,Silver-Hair Smart Care Glasses,8,1,qwen_plus,L0_en+L0_en_rep+L1_en_cn+L2_zh,0.25,3.5,0,-0.5077,0.0504,product_standard_0015,0.8815,2,2,2,2,0.0108,0.0108,0.0132,0.0118
+product_standard_0022,ReWear Hub,8,1,qwen_plus,L0_en+L2_zh,0.5,3.0,0,0.1226,-0.4701,product_standard_0036,0.9132,4,0,0,4,0.0215,0.0,0.0,0.0236
+product_standard_0023,NutriScan AR,7,1,qwen_plus,L0_en+L0_en_rep,0.0,3.5,0,0.1746,0.291,product_standard_0011,0.8975,4,3,0,0,0.0215,0.0163,0.0,0.0
+product_standard_0024,SilverSync,6,1,qwen_plus,L1_en_cn+L2_zh,0.167,3.667,0,-0.4489,-0.278,product_standard_0001,0.9088,0,0,5,1,0.0,0.0,0.0331,0.0059
+product_standard_0025,EcoLoop Smart Lunch Box,5,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.4,2.8,0,0.329,-0.2703,product_standard_0049,0.8773,2,1,0,2,0.0108,0.0054,0.0,0.0118
+product_standard_0026,FreshLoop,5,1,qwen_plus,L0_en+L0_en_rep,0.0,3.2,0,0.2739,-0.1887,product_standard_0025,0.784,2,3,0,0,0.0108,0.0163,0.0,0.0
+product_standard_0027,智伴药盒 (SmartPill),5,1,qwen_plus,L2_zh,1.0,3.8,0,-0.2711,0.0246,product_standard_0021,0.756,0,0,0,5,0.0,0.0,0.0,0.0296
+product_standard_0028,LoopLabel,4,1,qwen_plus,L0_en+L0_en_rep,0.0,2.875,0,0.2987,-0.1875,product_standard_0030,0.8762,3,1,0,0,0.0161,0.0054,0.0,0.0
+product_standard_0029,RePlate,4,1,qwen_plus,L0_en_rep+L2_zh,0.75,3.5,0,0.3541,-0.2275,product_standard_0031,0.8261,0,1,0,3,0.0,0.0054,0.0,0.0177
+product_standard_0030,EcoLoop Bin,4,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.25,2.875,0,0.2031,-0.1846,product_standard_0028,0.8762,1,2,0,1,0.0054,0.0108,0.0,0.0059
+product_standard_0031,鲜刻 (FreshPrint),3,1,qwen_plus,L2_zh,1.0,3.0,0,0.2688,-0.1579,product_standard_0002,0.8569,0,0,0,3,0.0,0.0,0.0,0.0177
+product_standard_0032,BloomBox,3,1,qwen_plus,L0_en+L0_en_rep,0.0,3.5,0,0.1148,0.0078,product_standard_0043,0.8256,1,2,0,0,0.0054,0.0108,0.0,0.0
+product_standard_0033,FitCheck AI,3,1,qwen_plus,L0_en,0.0,3.0,0,-0.0976,-0.0215,product_standard_0046,0.8153,3,0,0,0,0.0161,0.0,0.0,0.0
+product_standard_0034,FitCycle Circular Subscription Platform,3,1,qwen_plus,L2_zh,1.0,3.167,0,0.0597,-0.4256,product_standard_0022,0.807,0,0,0,3,0.0,0.0,0.0,0.0177
+product_standard_0035,FreshPrint,3,1,qwen_plus,L0_en+L0_en_rep,0.0,2.167,0,0.1906,0.323,product_standard_0075,0.8681,1,2,0,0,0.0054,0.0108,0.0,0.0
+product_standard_0036,ReWear,3,1,qwen_plus,L0_en+L0_en_rep+L2_zh,0.333,3.5,0,0.0453,-0.3724,product_standard_0022,0.9132,1,1,0,1,0.0054,0.0054,0.0,0.0059
+product_standard_0037,EchoPatch,3,1,qwen_plus,L0_en+L0_en_rep,0.0,3.5,0,-0.4964,0.1253,product_standard_0021,0.8355,2,1,0,0,0.0108,0.0054,0.0,0.0
+product_standard_0038,忆录AI,2,1,qwen_plus,L0_en_rep+L2_zh,0.5,3.0,0,-0.5286,0.0116,product_standard_0007,0.7982,0,1,0,1,0.0,0.0054,0.0,0.0059
+product_standard_0039,FreshPrint,2,1,qwen_plus,L0_en+L0_en_rep,0.0,2.25,0,0.4434,0.265,product_standard_0044,0.9189,1,1,0,0,0.0054,0.0054,0.0,0.0
+product_standard_0040,Wardrobe Loop Station,2,1,qwen_plus,L2_zh,1.0,3.0,0,0.0063,-0.3799,product_standard_0053,0.8573,0,0,0,2,0.0,0.0,0.0,0.0118
+product_standard_0041,FitMate AI Personal Trainer Mirror,2,1,qwen_plus,L2_zh,1.0,3.5,0,-0.3368,0.0073,product_standard_0046,0.6617,0,0,0,2,0.0,0.0,0.0,0.0118
+product_standard_0042,FreshPrint,2,1,qwen_plus,L0_en_rep,0.0,2.5,0,0.2988,0.349,product_standard_0075,0.8906,0,2,0,0,0.0,0.0108,0.0,0.0
+product_standard_0043,SmartSoil,2,1,qwen_plus,L0_en+L0_en_rep,0.0,3.25,0,0.0126,0.0505,product_standard_0032,0.8256,1,1,0,0,0.0054,0.0054,0.0,0.0
+product_standard_0044,FreshPrint,2,1,qwen_plus,L0_en,0.0,2.25,0,0.3363,0.3161,product_standard_0039,0.9189,2,0,0,0,0.0108,0.0,0.0,0.0
+product_standard_0045,LoopLock,2,1,qwen_plus,L0_en+L0_en_rep,0.0,3.0,0,-0.1908,0.0645,product_standard_0083,0.7597,1,1,0,0,0.0054,0.0054,0.0,0.0
+product_standard_0046,ReFit Mirror,2,1,qwen_plus,L0_en+L0_en_rep,0.0,2.5,0,-0.1388,-0.0921,product_standard_0033,0.8153,1,1,0,0,0.0054,0.0054,0.0,0.0
+product_standard_0047,绿历 (GreenCal),2,1,qwen_plus,L2_zh,1.0,2.75,0,0.1249,-0.2842,product_standard_0013,0.7956,0,0,0,2,0.0,0.0,0.0,0.0118
+product_standard_0048,SmartPatch Hydration,2,1,qwen_plus,L0_en,0.0,2.75,0,-0.1365,0.391,product_standard_0071,0.8148,2,0,0,0,0.0108,0.0,0.0,0.0
+product_standard_0049,ReFillable,2,1,qwen_plus,L0_en_rep,0.0,2.5,0,0.2634,-0.1812,product_standard_0017,0.9608,0,2,0,0,0.0,0.0108,0.0,0.0
+product_standard_0050,FitPrint,1,1,qwen_plus,L0_en_rep,0.0,3.0,0,-0.1175,0.1522,product_standard_0100,0.647,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0051,智适筷,1,1,qwen_plus,L2_zh,1.0,2.5,0,-0.1671,0.1508,product_standard_0014,0.679,0,0,0,1,0.0,0.0,0.0,0.0059
+product_standard_0052,静界 (ZenScope),1,1,qwen_plus,L2_zh,1.0,3.0,0,-0.472,0.1146,product_standard_0079,0.7342,0,0,0,1,0.0,0.0,0.0,0.0059
+product_standard_0053,Zhijing Xihuzhan,1,1,qwen_plus,L2_zh,1.0,3.0,0,-0.0318,-0.3465,product_standard_0040,0.8573,0,0,0,1,0.0,0.0,0.0,0.0059
+product_standard_0054,ChillPatch,1,1,qwen_plus,L0_en,0.0,3.0,0,-0.1892,0.3211,product_standard_0069,0.8113,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0055,QuietNest,1,1,qwen_plus,L0_en,0.0,2.5,0,-0.309,0.0718,product_standard_0052,0.7133,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0056,PatchPal,1,1,qwen_plus,L0_en,0.0,2.5,0,-0.1813,0.226,product_standard_0071,0.7881,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0057,EcoPrint,1,1,qwen_plus,L0_en_rep,0.0,1.5,0,0.2879,0.0513,product_standard_0039,0.7574,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0058,FitPrint 3D-Printed Insole Customization Service Station,1,1,qwen_plus,L2_zh,1.0,3.0,0,-0.1592,0.1938,product_standard_0100,0.619,0,0,0,1,0.0,0.0,0.0,0.0059
+product_standard_0059,FitCycle Ingredient Circular Subscription,1,1,qwen_plus,L2_zh,1.0,3.0,0,0.3229,-0.1666,product_standard_0090,0.8019,0,0,0,1,0.0,0.0,0.0,0.0059
+product_standard_0060,EcoTag,1,1,qwen_plus,L0_en_rep,0.0,2.5,0,0.2597,-0.0765,product_standard_0006,0.8594,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0061,ChillPill,1,1,qwen_plus,L0_en_rep,0.0,3.5,0,-0.1896,0.3393,product_standard_0069,0.7444,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0062,PatchPilot,1,1,qwen_plus,L0_en_rep,0.0,2.0,0,-0.0936,-0.0642,product_standard_0036,0.7514,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0063,职通AI,1,1,qwen_plus,L2_zh,1.0,3.5,0,-0.299,-0.1412,product_standard_0008,0.5051,0,0,0,1,0.0,0.0,0.0,0.0059
+product_standard_0064,SnapShade,1,1,qwen_plus,L0_en,0.0,2.5,0,-0.1451,0.0414,product_standard_0097,0.6318,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0065,FreshPrint,1,1,qwen_plus,L0_en,0.0,2.0,0,0.1077,0.2123,product_standard_0035,0.7905,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0066,FreshPrint,1,1,qwen_plus,L0_en_rep,0.0,2.5,0,0.3006,0.2032,product_standard_0039,0.7762,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0067,EcoLoop Smart Packaging Recycling Station,1,1,qwen_plus,L2_zh,1.0,2.0,0,0.2772,-0.3168,product_standard_0025,0.8747,0,0,0,1,0.0,0.0,0.0,0.0059
+product_standard_0068,PatchPrint,1,1,qwen_plus,L0_en,0.0,2.5,0,0.0697,0.0399,product_standard_0087,0.8717,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0069,ChillPatch,1,1,qwen_plus,L0_en_rep,0.0,3.0,0,-0.1917,0.3288,product_standard_0054,0.8113,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0070,EcoLock,1,1,qwen_plus,L0_en,0.0,2.5,0,0.2403,-0.1636,product_standard_0025,0.8115,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0071,SmartPatch,1,1,qwen_plus,L0_en,0.0,2.5,0,-0.2006,0.3186,product_standard_0048,0.8148,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0072,LoopLens,1,1,qwen_plus,L0_en_rep,0.0,3.0,0,-0.5375,0.1662,product_standard_0079,0.8427,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0073,LoopLens,1,1,qwen_plus,L0_en,0.0,3.0,0,-0.3528,0.1054,product_standard_0072,0.7476,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0074,FreshCheck Clip,1,1,qwen_plus,L0_en,0.0,3.0,0,0.2808,0.2666,product_standard_0010,0.8654,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0075,FreshPrint,1,1,qwen_plus,L0_en,0.0,2.5,0,0.3184,0.3461,product_standard_0042,0.8906,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0076,FreshTrack Smart Clip,1,1,qwen_plus,L0_en,0.0,2.0,0,0.2822,0.052,product_standard_0006,0.8096,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0077,Yuliangbao,1,1,qwen_plus,L2_zh,1.0,3.5,0,0.1222,-0.3631,product_standard_0029,0.7295,0,0,0,1,0.0,0.0,0.0,0.0059
+product_standard_0078,FreshTrace Sticker,1,1,qwen_plus,L0_en,0.0,3.0,0,0.4069,-0.0204,product_standard_0020,0.8281,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0079,LoopLens,1,1,qwen_plus,L0_en,0.0,3.5,0,-0.5366,0.1339,product_standard_0072,0.8427,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0080,FridgeSense,1,1,qwen_plus,L0_en_rep,0.0,3.5,0,0.1476,0.1218,product_standard_0003,0.8488,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0081,Silver Smart Connect Box,1,1,qwen_plus,L2_zh,1.0,3.5,0,-0.3151,-0.0783,product_standard_0015,0.757,0,0,0,1,0.0,0.0,0.0,0.0059
+product_standard_0082,FreshPrint,1,1,qwen_plus,L0_en,0.0,2.5,0,0.4876,0.135,product_standard_0039,0.8563,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0083,LoopTag,1,1,qwen_plus,L0_en_rep,0.0,3.5,0,-0.0495,-0.1343,product_standard_0045,0.7597,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0084,ReUseLoop,1,1,qwen_plus,L0_en_rep,0.0,3.0,0,0.1926,-0.4648,product_standard_0022,0.8371,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0085,EcoLoop Bottle,1,1,qwen_plus,L0_en,0.0,2.5,0,0.207,-0.1862,product_standard_0017,0.8306,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0086,SilverSync,1,1,qwen_plus,L1_en_cn,0.0,4.0,1,-0.3562,-0.3632,product_standard_0024,0.8335,0,0,1,0,0.0,0.0,0.0066,0.0
+product_standard_0087,PatchPal,1,1,qwen_plus,L0_en,0.0,2.0,0,-0.0179,0.0024,product_standard_0068,0.8717,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0088,FreshPrint,1,1,qwen_plus,L0_en_rep,0.0,2.0,0,0.4117,0.3128,product_standard_0039,0.8408,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0089,ReWear Hub,1,1,qwen_plus,L0_en_rep,0.0,3.0,0,0.1155,-0.4301,product_standard_0022,0.8403,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0090,FitCycle Smart Fresh Produce Recycling Station,1,1,qwen_plus,L2_zh,1.0,2.0,0,0.324,-0.1286,product_standard_0059,0.8019,0,0,0,1,0.0,0.0,0.0,0.0059
+product_standard_0091,EchoTag,1,1,qwen_plus,L0_en,0.0,4.0,1,-0.3174,0.0752,product_standard_0037,0.7765,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0092,智享订阅管家,1,1,qwen_plus,L2_zh,1.0,3.0,0,-0.231,-0.363,product_standard_0086,0.6303,0,0,0,1,0.0,0.0,0.0,0.0059
+product_standard_0093,FreshPrint,1,1,qwen_plus,L0_en_rep,0.0,3.0,0,0.1629,0.2898,product_standard_0075,0.7917,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0094,EchoLoop,1,1,qwen_plus,L0_en,0.0,3.5,0,-0.5116,0.1535,product_standard_0037,0.8088,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0095,EchoPatch,1,1,qwen_plus,L0_en_rep,0.0,3.0,0,-0.3717,0.3286,product_standard_0099,0.6502,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0096,EcoTag Smart Label,1,1,qwen_plus,L0_en,0.0,2.0,0,0.2779,-0.0858,product_standard_0013,0.8928,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0097,PatchPort,1,1,qwen_plus,L0_en,0.0,2.0,0,-0.1472,-0.0446,product_standard_0064,0.6318,1,0,0,0,0.0054,0.0,0.0,0.0
+product_standard_0098,ShelfScan,1,1,qwen_plus,L0_en_rep,0.0,3.0,0,0.3263,-0.0757,product_standard_0013,0.856,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0099,SmartPatch,1,1,qwen_plus,L0_en_rep,0.0,3.0,0,-0.3408,0.349,product_standard_0048,0.7355,0,1,0,0,0.0,0.0054,0.0,0.0
+product_standard_0100,FitCycle Circular Fitness Wear,1,1,qwen_plus,L2_zh,1.0,2.0,0,-0.0922,-0.0452,product_standard_0034,0.6896,0,0,0,1,0.0,0.0,0.0,0.0059

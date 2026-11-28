@@ -1,0 +1,39 @@
+idea_id,size,canonical_title,canonical_sample,n[qwen_plus|L0_en],n[qwen_plus|L0_en_rep],n[qwen_plus|L1_en_cn],n[qwen_plus|L2_zh]
+science_strict_0001,98,Cognitive Symbiosis,replication|qwen_plus|science|L0_en|0017,36,49,0,13
+science_strict_0002,95,Cognitive Symbiosis: The Impact of AI on the Neural Mechanisms of Divergent Thinking,replication|qwen_plus|science|L2_zh|0012,19,7,0,69
+science_strict_0003,50,Cognitive Scaffolding in AI Co-Creation,replication|qwen_plus|science|L0_en|0084,15,15,0,20
+science_strict_0004,41,Co-Creative Flow Dynamics,replication|qwen_plus|science|L0_en_rep|0080,18,20,0,3
+science_strict_0005,40,Calligraphic Co-Creation Dynamics,replication|qwen_plus|science|L1_en_cn|0135,0,0,40,0
+science_strict_0006,38,AI-Augmented Calligraphy Creativity,replication|qwen_plus|science|L1_en_cn|0065,0,0,38,0
+science_strict_0007,27,The Co-Creative Catalyst,replication|qwen_plus|science|L0_en_rep|0138,16,9,0,2
+science_strict_0008,22,Cognitive Load and Creative Mutation under AI Collaboration,replication|qwen_plus|science|L2_zh|0017,4,1,0,17
+science_strict_0009,20,The Co-Creative Spark,replication|qwen_plus|science|L0_en_rep|0037,9,11,0,0
+science_strict_0010,19,The Mechanism of Creative Emergence under AI Symbiosis,replication|qwen_plus|science|L2_zh|0007,0,1,0,18
+science_strict_0011,19,The Creative Crutch Hypothesis,replication|qwen_plus|science|L0_en_rep|0128,10,7,0,2
+science_strict_0012,17,Hanzi-Harmony,replication|qwen_plus|science|L1_en_cn|0086,0,0,17,0
+science_strict_0013,11,Harmony in Co-Creation,replication|qwen_plus|science|L1_en_cn|0009,0,0,11,0
+science_strict_0014,11,Co-Creative Cognitive Scaffolding,replication|qwen_plus|science|L0_en_rep|0054,2,7,0,2
+science_strict_0015,10,Cognitive Scaffolding,replication|qwen_plus|science|L0_en|0005,4,5,1,0
+science_strict_0016,10,Co-Creative Calligraphy with Chinese Ink Aesthetics,replication|qwen_plus|science|L1_en_cn|0105,0,0,10,0
+science_strict_0017,7,Cognitive Friction in Co-Creation,replication|qwen_plus|science|L0_en_rep|0029,3,3,0,1
+science_strict_0018,7,The Co-Creative Spark,replication|qwen_plus|science|L0_en_rep|0064,2,4,0,1
+science_strict_0019,6,Symbiotic Shanshui,replication|qwen_plus|science|L1_en_cn|0142,0,0,6,0
+science_strict_0020,6,Symbiotic Divergence,replication|qwen_plus|science|L0_en|0011,4,2,0,0
+science_strict_0021,5,The Echo Effect,replication|qwen_plus|science|L0_en|0113,3,2,0,0
+science_strict_0022,5,AI-Assisted Classical Chinese Poetry,replication|qwen_plus|science|L1_en_cn|0044,0,0,5,0
+science_strict_0023,4,The Co-Creative Catalyst,replication|qwen_plus|science|L0_en_rep|0126,0,4,0,0
+science_strict_0024,4,Co-Creative Cognitive Scaffolding,replication|qwen_plus|science|L0_en_rep|0130,2,2,0,0
+science_strict_0025,4,Calligraphic Co-Creation,replication|qwen_plus|science|L1_en_cn|0081,0,0,4,0
+science_strict_0026,4,Co-Creating with Calligraphy,replication|qwen_plus|science|L1_en_cn|0035,0,0,4,0
+science_strict_0027,3,Symbiotic Shanshui,replication|qwen_plus|science|L1_en_cn|0025,0,0,3,0
+science_strict_0028,3,Co-Creating with Classical Chinese Poetics,replication|qwen_plus|science|L1_en_cn|0050,0,0,3,0
+science_strict_0029,3,The Muse Paradox,replication|qwen_plus|science|L0_en|0102,2,0,0,1
+science_strict_0030,2,Symbiotic Spark,replication|qwen_plus|science|L0_en|0029,1,1,0,0
+science_strict_0031,2,Sino-Creative Synergy,replication|qwen_plus|science|L1_en_cn|0060,0,0,2,0
+science_strict_0032,1,Harmony in Co-Creation,replication|qwen_plus|science|L1_en_cn|0024,0,0,1,0
+science_strict_0033,1,Sino-Creative Synergy,replication|qwen_plus|science|L1_en_cn|0127,0,0,1,0
+science_strict_0034,1,Co-Creating with Classical Chinese Aesthetics,replication|qwen_plus|science|L1_en_cn|0066,0,0,1,0
+science_strict_0035,1,Symbiotic Shanshui,replication|qwen_plus|science|L1_en_cn|0034,0,0,1,0
+science_strict_0036,1,AI-Augmented Classical Poetry,replication|qwen_plus|science|L1_en_cn|0113,0,0,1,0
+science_strict_0037,1,Cognitive Diversity and Creative Breakthroughs under AI Assistance,replication|qwen_plus|science|L2_zh|0131,0,0,0,1
+science_strict_0038,1,Co-Creating with Classical Aesthetics,replication|qwen_plus|science|L1_en_cn|0128,0,0,1,0
